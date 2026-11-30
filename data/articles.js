@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T16:44:03+09:00",
- "runCount": 4947,
+ "generatedAt": "2026-11-30T17:04:41+09:00",
+ "runCount": 4948,
  "price": {
   "price": "31,450",
   "pct": "+1.29",
-  "at": "2026-11-30T16:44:04+09:00"
+  "at": "2026-11-30T17:04:44+09:00"
  },
  "articles": [
   {
@@ -58242,6 +58242,78 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-11-30T16:44:03+09:00"
+  },
+  {
+   "id": "8e2633571a457c39",
+   "title": "[카카오, 잃어버린 3년]① 막혔던 인허가·M&A, 금융 영토 다시 넓힌다",
+   "outlet": "디지털데일리",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSMW1PX25tTXRNMXRwRFV6d1BtZmwyaHZlM25Pa1pSaHJrRWoxZU5CVmY1NjlYR0REZG5MYmlHbkFpMk5BOERNRjdCT2p4azVlQVNNNUl6Y3FpMFkwdDFEZDdn?oc=5",
+   "publishedAt": "2026-11-30T16:20:27+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T17:04:41+09:00"
+  },
+  {
+   "id": "1d770f027b1ff6f5",
+   "title": "'3년 7개월' 사법리스크 벗어난 김범수…카카오 재도약 속도 : 네이버 블로그",
+   "outlet": "Naver Blog",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX05DeURfaUMzZXNJdDBPakE4VmFFWUhXTW5XTHYtRU5GcG82R3ZqNUxkeGxKbE9TelZtc1BqMFpkYjdWUnQ1VWdEWTBUV0NXQmtwSGJQbGJ3d1JGZ2JzSUZiNHBjLUUwc0pWSFdDTlFUSWRpaWJkVGxWejQ3aTBBM2s0OWJzR2dhdXQ5eVh2bw?oc=5",
+   "publishedAt": "2026-11-30T10:57:22+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T17:04:41+09:00"
+  },
+  {
+   "id": "043c8a48dfad4724",
+   "title": "[김범수 사법리스크 ③] '무죄 확정' 김범수···카카오 AI·신사업 성장성 입증 시험대",
+   "outlet": "서울파이낸스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQjAxeUxzQWNDZVpKRG1MWWhfVDNJTDFfSEIwSWtubGZweHd4MGNJU2FidmNwM0hqeDIxR1NGUWUwRWhLcGNxV1hFSkNPaXJzd1Z2VHpvd2NTUnVpU2E5UDU2NkZIVTExQXc?oc=5",
+   "publishedAt": "2026-11-30T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T17:04:41+09:00"
   }
  ]
 };
