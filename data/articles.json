@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T06:12:29+09:00",
- "runCount": 4963,
+ "generatedAt": "2026-12-01T06:32:56+09:00",
+ "runCount": 4964,
  "price": {
   "price": "31,450",
   "pct": "+1.29",
-  "at": "2026-12-01T06:12:30+09:00"
+  "at": "2026-12-01T06:32:57+09:00"
  },
  "articles": [
   {
@@ -58399,6 +58399,58 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-01T06:12:29+09:00"
+  },
+  {
+   "id": "af61f9addb1b19a0",
+   "title": "김범수 무죄에도 싸늘한 투심…카카오 분할에 3.8조 증발",
+   "outlet": "한스경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uSE1uREtIbmVSVEFKS0NDZ1ZvakFMbFJldlhIRk9nSTJLcE1qNlBEQWZ5Umk2ZGltTDd3a082VGQ1dVd3V2RkcHgyMHA2NHRNNTdhODdUOEF6Y2x3dWZNaWNuR01Cdl9yRk5F0gFvQVVfeXFMT1RBcEFmdDBZODkxaThYY05uS0ZZWUlVWVNaZ2FTRnJJbm9kQXNYNlRvWUZnZ28xWWFENEhJX2syalJ3QjZGdDFfd2UzbWdfempxam1TX2dGQk5UQ2t3aXZHN2NnbnhmTnZiTDFPa2dr?oc=5",
+   "publishedAt": "2026-12-01T06:10:00+09:00",
+   "tone": "우려",
+   "toneScore": -9.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:에도",
+    "적대어:싸늘",
+    "적대어:증발"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "싸늘",
+     "증발"
+    ]
+   },
+   "firstSeenAt": "2026-12-01T06:32:56+09:00"
+  },
+  {
+   "id": "a8b7ebe8c59f7230",
+   "title": "김범수 카카오 창업자 무죄 확정, AI 사업 및 인적분할 가속화 주목",
+   "outlet": "한국소비자경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aRWlFN0ZNcXQxWEdCckQ5UXJkTjE0TnBRZGl0VmF5MjFoSGVPVjJpZWc4Qm43azA1ZnVlVldWMEkwVGdRMlZHTUkyXzI3MlZxczdUYWZsWGpjVXozOTlIYkd4c091U2pYU2kw0gFvQVVfeXFMT3J2a2Vfdlk1SFh3Z0tVbVFkQkp2c012dHBXemp2REtVT2cxa04wZlpLLWdiOVN0X0VfY2libVhNcDVlLTljQjNaeUJmd0dQUEI3VE5qc2QwZEVWV3FCRlRoUWMwWFIwMXZOM1NIQWFj?oc=5",
+   "publishedAt": "2026-11-29T21:00:06+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T06:32:56+09:00"
   }
  ]
 }
