@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T10:30:58+09:00",
- "runCount": 4929,
+ "generatedAt": "2026-11-30T10:52:03+09:00",
+ "runCount": 4930,
  "price": {
-  "price": "31,100",
-  "pct": "+0.16",
-  "at": "2026-11-30T10:31:00+09:00"
+  "price": "30,900",
+  "pct": "-0.48",
+  "at": "2026-11-30T10:52:06+09:00"
  },
  "articles": [
   {
@@ -57918,6 +57918,32 @@
     "neg": []
    },
    "firstSeenAt": "2026-11-30T10:30:58+09:00"
+  },
+  {
+   "id": "4221b67f645e5d45",
+   "title": "김범수 무죄 확정, 카카오 SM 리스크 벗고 AI 재도약",
+   "outlet": "kmjournal",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tN2M5Rk1Sa2tiMUc4QTF0RHpaMjAzT2RaZWxRZnNOVjMtYzk4dkwzR1k3Uk1xQ1VrM0Fab0dlSlZ6WjhFTi1WWWg1cm0yalZ2WlFOZ0htLS1VSlhtUTBoLUM1OUlXT182c3M0?oc=5",
+   "publishedAt": "2026-11-30T10:33:40+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T10:52:03+09:00"
   }
  ]
 }
