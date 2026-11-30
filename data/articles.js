@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T10:09:27+09:00",
- "runCount": 4928,
+ "generatedAt": "2026-11-30T10:30:58+09:00",
+ "runCount": 4929,
  "price": {
   "price": "31,100",
   "pct": "+0.16",
-  "at": "2026-11-30T10:09:30+09:00"
+  "at": "2026-11-30T10:31:00+09:00"
  },
  "articles": [
   {
@@ -57897,6 +57897,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-11-30T10:09:27+09:00"
+  },
+  {
+   "id": "d1c511df51577988",
+   "title": "[산업썰전] 3년 족쇄 벗은 김범수…이제 카카오의 잃어버린 기업가치 되찾을 때",
+   "outlet": "핀포인트뉴스",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Sc3ZWa1FBbEkyWVFaRmd0REp0S184WFF3OC1uQUJNMmV0LVVIeGQzcFFqeTBacFl4eGV5RVJ1SnRnVzNJdVJObUlESHpzanlQdHk0eEhwaFVPTUtzbG1BVjB1YTgyaWlDNExPc3FPVy01M2vSAXdBVV95cUxNQjlZZ1hqbzZlN3FROXBOWU54OVpiTVdqMFRKQ0NwV0REWHZHVGM5b1VSYzB5RTFycWZpeG9hbFYzaG54cHg5MGxiNllhR1dvX29JN0hIcVpseDV4bUpBRjI1VmFVNmJSUjA1ODhBQkNGT2RUSjJPcw?oc=5",
+   "publishedAt": "2026-11-30T09:57:51+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T10:30:58+09:00"
   }
  ]
 };
