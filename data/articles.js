@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T21:51:59+09:00",
- "runCount": 4962,
+ "generatedAt": "2026-12-01T06:12:29+09:00",
+ "runCount": 4963,
  "price": {
   "price": "31,450",
   "pct": "+1.29",
-  "at": "2026-11-30T21:52:00+09:00"
+  "at": "2026-12-01T06:12:30+09:00"
  },
  "articles": [
   {
@@ -58356,6 +58356,49 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-11-30T18:27:16+09:00"
+  },
+  {
+   "id": "d83e93ddc4ecf3e2",
+   "title": "김범수 창업자 2심 무죄에...\"카카오 재도약 위해 과감한 변화\"",
+   "outlet": "조선일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY181Y2p0bjdYMEY0V2ZKNmd2Y1dwRkV5bEQ1OGF0Yy1RRXFocGV1SUZEdF91T3I0ZmJQNy1QVDJhdnZfdS1nc3A0Q01NdUhnWW5HaVpObWVfVW9FelJyczJjaFc4LVNCMW1qYWR0RHVlVG14bXZsTFROVDRnZW9Hc1lNZw?oc=5",
+   "publishedAt": "2026-11-20T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T06:12:29+09:00"
+  },
+  {
+   "id": "7ae482b7638e72b1",
+   "title": "\"AI 시대 새로운 도전 힘 보탤 것\"…카카오 김범수, 2심도 무죄",
+   "outlet": "위키리크스한국",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wTWc1Yk5IMEpMaXRZaW5XUVEwdVBCLW1LNElXakdCWnF5bk9DdlVCdHM4SXAyUldXZldxZXNpaXFZa0RsR0R1TFhnMlY0RWxEOG5zbDVLd1NJakdldEhOUmJvOWhneC0yT00tMXJIMVY?oc=5",
+   "publishedAt": "2026-11-20T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T06:12:29+09:00"
   }
  ]
 };
