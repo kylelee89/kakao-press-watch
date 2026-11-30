@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T18:06:33+09:00",
- "runCount": 4951,
+ "generatedAt": "2026-11-30T18:27:16+09:00",
+ "runCount": 4952,
  "price": {
-  "price": "31,400",
-  "pct": "+1.13",
-  "at": "2026-11-30T18:06:36+09:00"
+  "price": "31,350",
+  "pct": "+0.97",
+  "at": "2026-11-30T18:27:17+09:00"
  },
  "articles": [
   {
@@ -58335,6 +58335,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-11-30T18:06:33+09:00"
+  },
+  {
+   "id": "d1ac14eca25e79a9",
+   "title": "무죄 확정 김범수, 카카오 경영 전면 나설까",
+   "outlet": "시사저널e",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iampGWVVkVTNJUnc2RFk0Z0FDeGpXU0hBUHF0eXFDNlNZLUItQkQ3eS0wdXdSbm9LaVBVRlI0STBXOUtCUzFoaVFUZHRMdW9UcmJXblBSekI3ajVORi1IbDMtZElPdTd4WGJnV3VadXdmd9IBdkFVX3lxTE5lZlRhbFhURUZLSmRQZk9wMG9BLTNnajFrRHc2dDUxaGpNX0J2Y2VmdnBKTVI4eGlKYXJpY09PWTloYkFReHpIOWJ1Vm95T0tFOHhlSUJETjlMNExxdDZDSWdUdGRZdGd0T01IQV9wUXU4SUZlWHc?oc=5",
+   "publishedAt": "2026-11-30T14:58:13+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T18:27:16+09:00"
   }
  ]
 };
