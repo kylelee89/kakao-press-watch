@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T14:39:52+09:00",
- "runCount": 4941,
+ "generatedAt": "2026-11-30T15:00:41+09:00",
+ "runCount": 4942,
  "price": {
-  "price": "31,450",
-  "pct": "+1.29",
-  "at": "2026-11-30T14:39:55+09:00"
+  "price": "31,350",
+  "pct": "+0.97",
+  "at": "2026-11-30T15:00:43+09:00"
  },
  "articles": [
   {
@@ -58065,6 +58065,32 @@
     "neg": []
    },
    "firstSeenAt": "2026-11-30T12:35:54+09:00"
+  },
+  {
+   "id": "40af96c55256d982",
+   "title": "'사법리스크' 털어낸 김범수, 카카오 상승 동력 된다",
+   "outlet": "스마트비즈",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1RHZJdXpKU3N1LVhkUElMYzN2X2VJSVIwVGU0VUIya3F5T2ZNdk9XOUVVMnRaRlZFMGJSQVA1cExTY1BkMTdmd2ZjY01VVUkwNGdGeG9JdGRrdi1mRHJ4c29ZLTd4NFpyZWZRLQ?oc=5",
+   "publishedAt": "2026-11-30T14:33:17+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T15:00:41+09:00"
   }
  ]
 }
