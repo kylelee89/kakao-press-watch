@@ -1,5 +1,5 @@
 window.KMW_PRICES = {
-  "generatedAt": "2026-11-30T17:25:39+09:00",
+  "generatedAt": "2026-11-30T17:46:11+09:00",
   "baseDate": "2026-08-20",
   "annDate": "2026-08-21",
   "dates": [
@@ -239,11 +239,11 @@ window.KMW_PRICES = {
         21900,
         22050,
         22400,
-        22650
+        22700
       ],
       "base": 21200,
-      "last": 22650,
-      "cumPct": 6.84,
+      "last": 22700,
+      "cumPct": 7.08,
       "annPct": 0.47,
       "error": null
     },
@@ -324,11 +324,11 @@ window.KMW_PRICES = {
         34400,
         32350,
         34200,
-        34150
+        34200
       ],
       "base": 44950,
-      "last": 34150,
-      "cumPct": -24.03,
+      "last": 34200,
+      "cumPct": -23.92,
       "annPct": -5.45,
       "error": null
     },
@@ -409,11 +409,11 @@ window.KMW_PRICES = {
         94700,
         103800,
         100400,
-        103600
+        103400
       ],
       "base": 74700,
-      "last": 103600,
-      "cumPct": 38.69,
+      "last": 103400,
+      "cumPct": 38.42,
       "annPct": -4.55,
       "error": null
     },
@@ -494,11 +494,11 @@ window.KMW_PRICES = {
         13230,
         13130,
         13430,
-        13250
+        13270
       ],
       "base": 8970,
-      "last": 13250,
-      "cumPct": 47.71,
+      "last": 13270,
+      "cumPct": 47.94,
       "annPct": -5.13,
       "error": null
     },
@@ -834,11 +834,11 @@ window.KMW_PRICES = {
         31950,
         32200,
         32250,
-        32000
+        32050
       ],
       "base": 37500,
-      "last": 32000,
-      "cumPct": -14.67,
+      "last": 32050,
+      "cumPct": -14.53,
       "annPct": -1.2,
       "error": null
     },
@@ -1089,11 +1089,11 @@ window.KMW_PRICES = {
         27900,
         28000,
         30300,
-        31250
+        31200
       ],
       "base": 32050,
-      "last": 31250,
-      "cumPct": -2.5,
+      "last": 31200,
+      "cumPct": -2.65,
       "annPct": 0.47,
       "error": null
     },
@@ -1344,11 +1344,11 @@ window.KMW_PRICES = {
         5176.09,
         5045.38,
         5232.88,
-        5453.76
+        5455.84
       ],
       "base": 6852.58,
-      "last": 5453.76,
-      "cumPct": -20.41,
+      "last": 5455.84,
+      "cumPct": -20.38,
       "annPct": -1.97,
       "error": null
     }
