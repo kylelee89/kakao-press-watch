@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T07:34:16+09:00",
- "runCount": 4967,
+ "generatedAt": "2026-12-01T07:54:40+09:00",
+ "runCount": 4968,
  "price": {
   "price": "31,450",
   "pct": "+1.29",
-  "at": "2026-12-01T07:34:16+09:00"
+  "at": "2026-12-01T07:54:40+09:00"
  },
  "articles": [
   {
@@ -58473,6 +58473,31 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-01T07:13:50+09:00"
+  },
+  {
+   "id": "54919e36a6f0a82d",
+   "title": "카카오 'AI 드라이브'… 사법리스크 풀고, 속도 올릴까",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1bVVKckhSRHd2a0pZaHNiQm5MbEQyZUJqRVVrZXF4d0d0RzRCYmZBd1JzX3RfZ2Job0R3cTJOQW5IZk5ZT2hyaGpPR0Fxa2J5U3BfVzhzeE82RVQxMXRJNS1uLWxUTVXSAWxBVV95cUxPcjltOXhBUE1EaDNkR2twTnpscFNmOTRnaXlaeFhNNDdvYWE2bWxoanlNcG1UcXZ6SnJIQTJVV1g4RnhJQWZEZjZCU3FicHFzUHVvdWctYVVqSXQyLTZDU0xvTjNUMV94RTBBMHk?oc=5",
+   "publishedAt": "2026-11-18T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-01T07:54:40+09:00"
   }
  ]
 }
