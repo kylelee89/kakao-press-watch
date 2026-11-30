@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T11:12:45+09:00",
- "runCount": 4931,
+ "generatedAt": "2026-11-30T11:33:51+09:00",
+ "runCount": 4932,
  "price": {
-  "price": "30,750",
-  "pct": "-0.97",
-  "at": "2026-11-30T11:12:47+09:00"
+  "price": "30,700",
+  "pct": "-1.13",
+  "at": "2026-11-30T11:33:53+09:00"
  },
  "articles": [
   {
@@ -57973,6 +57973,53 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-11-30T11:12:45+09:00"
+  },
+  {
+   "id": "26a1da241eb1585d",
+   "title": "카카오AI·카카오X 인적 분할 가속…‘제2 창업’ 수준 새판짜기 본궤도",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UeURjVTk2Ym51Xy15SlA3ZEJweWJRa3J5N09uRm1vOE52NDVuZlB5Y2NRNXgtV2dFOHVrMWZzcGloNlQ0YXFQUW1adHhPQkJxdFIwQnh3?oc=5",
+   "publishedAt": "2026-11-30T11:28:57+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T11:33:51+09:00"
+  },
+  {
+   "id": "18de51085ce940e5",
+   "title": "카카오, 홍콩·싱가포르서 글로벌 IR 돌입…인적분할 성장 전략 설명회 개최",
+   "outlet": "더페어",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OY3JQX09Ha0JmUWZ6bkQ3bUtJNTZjZE5sNDhoZVQwTE0wVWJqMi0tMEFvMWdfZ0J5MHdwNVlZSVYwRFRDNmV1eDl1SW5OZWJrNDNCUS03WUhBZ1BsZDRiQVppVXo4d2ZSeDBuRFdzSzfSAXRBVV95cUxOaWFZeDV4c3BseVVrcDV3T05iZUlpOUJ1SkJaRDkyOEdBRzhueTQtQXZiS2QtSUc2amk0WlhveFdRMk10VHFjTFlQS0xnOC1nV0hfQXdZaVVpX3hzSEZzcS1YUEJIc2JucHZHa2Frb3dGVHE0Uw?oc=5",
+   "publishedAt": "2026-11-11T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T11:33:51+09:00"
   }
  ]
 };
