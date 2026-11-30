@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-01T06:53:24+09:00",
- "runCount": 4965,
+ "generatedAt": "2026-12-01T07:13:50+09:00",
+ "runCount": 4966,
  "price": {
   "price": "31,450",
   "pct": "+1.29",
-  "at": "2026-12-01T06:53:25+09:00"
+  "at": "2026-12-01T07:13:51+09:00"
  },
  "articles": [
   {
@@ -58451,6 +58451,28 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-01T06:32:56+09:00"
+  },
+  {
+   "id": "2292fd4545b804fb",
+   "title": "카카오뱅크, AI 코칭 적용한 'AI 목표적금' 출시…최고 연 5.0%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRdUdPSHR0cTFzYU56NGhSeTA0XzYzdDU4SFJ0T1owTWo1SEZISERBTGxzUnhsb0ZxYjNaQURHMjBaUzRfZnNmajM2WllrdEx6V21kYmJxTGJtUTc3?oc=5",
+   "publishedAt": "2026-10-13T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T07:13:50+09:00"
   }
  ]
 };
