@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-20T16:54:00+09:00",
- "runCount": 4926,
+ "generatedAt": "2026-11-30T09:48:04+09:00",
+ "runCount": 4927,
  "price": {
-  "price": "30,800",
-  "pct": "-3.45",
-  "at": "2026-11-20T16:54:03+09:00"
+  "price": "31,150",
+  "pct": "+0.32",
+  "at": "2026-11-30T09:48:08+09:00"
  },
  "articles": [
   {
@@ -55995,6 +55995,1785 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-11-20T16:54:00+09:00"
+  },
+  {
+   "id": "93b74881edc0f873",
+   "title": "카카오 김범수, 사법 리스크 완화…AI·신사업 발굴, 인적분할 '속도'",
+   "outlet": "신아일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11dGgwbTk3VjNDSXR4YzJnTElkNEdFeVdUV09ucXgxUkYzRTVoUXF1NU8zaG5LTTBXZjFCU3hMMl9Icm9BTTE5UDhCQkNtWC1jVGtmYVgyeWlNWDZ4YmlmVS1nWGhJWGlCNnQtS2w4Nms?oc=5",
+   "publishedAt": "2026-11-30T07:10:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "88860b17a7c30954",
+   "title": "‘무죄 확정’ 김범수, 내년 2월 카카오 인적분할 앞 공개 행보 관심",
+   "outlet": "한겨레",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHUnpVZFU5ZlhZQjctNFRLNFREbFRFZm13RHdqdmZpSzNRWm9NM0V4OWNPb1FwYXFGeVRGTHpiT3ZfX0RzcnFzd204aXJtWkNSV09ldzZ1YzJRbTJqRXJYeg?oc=5",
+   "publishedAt": "2026-11-29T13:19:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "660bdcb946ecfe55",
+   "title": "사법 리스크 털어낸 카카오 김범수…인적분할 앞두고 역할 주목",
+   "outlet": "경향신문",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSlFnaDZyeWJKcHdDUVlUeXJZRXg5Sk5BUEdyazdrd3RTVWFkeEtNQ3JubHBCdG5XcUdwS0Q3WTR0ZWNoamlna2t5dnJyMTU3alNDQ1JBOVh6d9IBX0FVX3lxTFB5QWpoamJld1pqdDkwSXV5T2hiVVVMSVRkbnJmNUNYOUxyVnR2dFFXQ1BqY2NZaEFMenFvZzF4b194SGpUY3RmRExoNnd2T2RDaFdDTk81Sk12R2V3RGk4?oc=5",
+   "publishedAt": "2026-11-29T15:02:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "57684850496b5ef2",
+   "title": "[단독] 카카오 인적분할 또 암초…이번엔 카카오엔터 ‘연예인 주주’ 반발",
+   "outlet": "Chosunbiz",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlpYWjNfRkRlN3ZyWmxfX3hHMFhSZG43ZC11R0ZPcFpfeU5aaGJ5RmdodmtISUY2WVRqX3U1Zk1uT1FlWWZvNzNoNmFOTkZCOEdISmlUY2xkUWd0NktvQzRlWGl0MXBlLXgxYjdzemtqOXJPTGk0THB6bkRQMEZFcXhnanVyMVh10gGcAUFVX3lxTFBMcmRvZzBJU3ZWNzNQMjV6R3NkRkM3elF1azkyWkhsVm1DRUZJR25Dd2JMNjFvYkY3MEJZclpzOWpweGdqcjQ0cWVuMXg3eWRRNWZOQnpCM3ZQQXNhUEI4MEVJZHZjOHRmWi1pdy1rNVZZa3hXYzhTQlBlMU9JdU81SkNqX1c4TFNER3ZWOUR0a1RDLVlGdkJyZjhNbg?oc=5",
+   "publishedAt": "2026-11-27T11:51:00+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:반발"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "반발"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "f7195ac0aa3c9481",
+   "title": "“카카오는 화장실까지 분할하나”…인적분할 추진 역풍, 책임은 누가",
+   "outlet": "인베스트조선",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFpweEFwLUR4bXhuYWlhT1ZzSTZRRnB0VW1EQU1XSTZGUWxieEJVd3RmeWYwTEN0NzkzZnRhSmo3Z09KampnN0swbUxxTDVETE5qdmJ3ZzV0M2JJWkpOQnBTekpzOWxSMUd2SGZoRWNEblhFVjkzS3g0Z1BFTGtKcDU2TQ?oc=5",
+   "publishedAt": "2026-11-23T07:03:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "98f7f1ab56d7f90f",
+   "title": "카카오 노조, 인적분할 앞두고 관련 기관들 접촉···공식 민원도 추진",
+   "outlet": "시사저널e",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFVzVaeUJjdXZ0QjdqX25VSzNhdGJWOHlfMm5CdDZnTkZNZWl5aVRRUjdMVENVRFIydnNuQjFGcW9pYnJmN2JnN2VZVGM0YXNOOHlDRzZLRl94YS1IS2Npc2xuV2pmU0ZJNXlBanM3STQ4Z9IBdkFVX3lxTE1oY0hReVJYMXNGN0RxWTE1THdnQ21NZnlnUGtKaWFJNGNuT3FfeXJ4X1JFZXd6aWxJanE4ZS1QWVFOVFRxRWN3OEZWLVRTUUkwVnFMU21McTkxWUswTUpuajExWkVNS20zLVhYTVVxeGxxN08wSFE?oc=5",
+   "publishedAt": "2026-11-27T11:25:09+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "7fd43d052c06e1a5",
+   "title": "김범수 무죄 확정에 새출발 다짐한 카카오…AI 사업 가속화할까",
+   "outlet": "연합뉴스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kQlVla0JaZkpMM2FVbFRYN3Y4czhkX21YUExOQTFNYnhCNnNiajF6YzlNdFBqcnQxOFNURTdBV0RlZ0g4QjlaazhkenpSUFE2Vnhqa1NpbW1uUUo2eEpiM9IBYEFVX3lxTE5kQlVla0JaZkpMM2FVbFRYN3Y4czhkX21YUExOQTFNYnhCNnNiajF6YzlNdFBqcnQxOFNURTdBV0RlZ0g4QjlaazhkenpSUFE2Vnhqa1NpbW1uUUo2eEpiMw?oc=5",
+   "publishedAt": "2026-11-29T06:30:02+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "수사의문:할까"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "할까"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "d476b769ae13f798",
+   "title": "뿔난 카카오엔터 연예인 주주들…“카카오 분할 막아달라”",
+   "outlet": "매일경제 마켓",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Lb2dJb1V2T213SUxqVy1jc2IyWngwcHczMk80V1c5Y1pNam10TjZkNHp6Qm42M1JDcXE3WnRWNE9pQ0V3bEhJUWxLY0VBc3YzQ0E?oc=5",
+   "publishedAt": "2026-11-27T16:46:23+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:뿔난"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "뿔난"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "adbec5da2866d0a9",
+   "title": "[카카오, 다시 뛴다②] 인적분할 앞두고 불확실성 덜었다...새 도약 앞둔 카카오AI·카카오X",
+   "outlet": "테크M",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YSkI0bEE1azQ1bmRGUklpNC1oenhfdVBVQm5iNFlzRkFheFc0YjUxQTRQNnlabF9ZNlBybHFCS0l1Unk5RnV5TFcxLXpJaDlab08wRUx2YTVsVU5vdXFIajNjSkVwd9IBakFVX3lxTE1jdmViUm9Pd2JxaHNYT1JuRnFWSmZGUFlfTGNTWEhRcTZRYlFMYnowMG1KREZTQVhxQ1Jza2prYm0wTHpodFhQTXFxNElQZFpvQ19IcWM5SlYzbHk1N01wS0k0dEQyUkdIQVE?oc=5",
+   "publishedAt": "2026-11-27T10:01:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.5,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:불확실"
+   ],
+   "frames": [
+    "AI전략",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "불확실"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "5d7605c4f1bb17c1",
+   "title": "김범수 무죄 확정…카카오, 인적분할 앞두고 사법 리스크 해소",
+   "outlet": "아주경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EVEh5TzN0TUpDdGlwYWo0dGFFTnRodTZEODJYSzd3TWY5RkpTVEpWY09mNWFlbXg5QmE3bnN5WmF6Tm85d3VJUmJUaW5TMmNzdk1rZVgzQTNiZ9IBWEFVX3lxTE14T0ROTGVkZXZ4VWx0Uk5wMmFTNnNrbGRFT0JROXpwNWFyVDZ6SmU2bkpfamNlOTM1TkpoQ25tbWI0cGRqMmNFTU81dFhvREgwQWU5QmduZnU?oc=5",
+   "publishedAt": "2026-11-28T11:15:35+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "5e18122a1dd2a84c",
+   "title": "카카오 김범수, 3년 '사법 족쇄'서 해방…인적분할·AI 전환 속도",
+   "outlet": "노컷뉴스",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGb2FSRy03UGRoY2k4cTh5THhiSUp6SnlzdFZ5aWZHb0ZyUEdici12THE3b1hNaWdyeEd3S2JOb3FhRWZabTJtdXFDeERzN1MzNkE?oc=5",
+   "publishedAt": "2026-11-28T05:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "f7292633ceb97101",
+   "title": "주주행동 대표 \"카카오, 인적분할 소통 거부…불통 계속되면 감사 선임 카드 꺼낼 것\"",
+   "outlet": "조선일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTm95VGhMS3N1OXZ6OXoxQktrdFAtTzlUb2p4d0YxQzNLX1hydnVURThlMVlZRW05dEt5VGEwQksyWnlyV2x3clZkX2ZfWHlDWmtyeG9OYU1zNTV2c285d3ZCTjZ3S0RySXFZcWVGU3o4SGlNY1JYUGJJTzJpU09NYzNabw?oc=5",
+   "publishedAt": "2026-11-26T15:47:34+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "509e52311ef34c56",
+   "title": "3년 만에 사법 리스크 벗은 김범수…카카오 AI 사업 속도 낼까",
+   "outlet": "경향신문",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fT3VLQnY5VjBPSzNpQ1VVby1RN3hiMmtoM1FadlQ3UGxsVW1scnN4MnlxcmdqM09LMjUzRkZSdkdNTmZvLVY0aFpfcG93WFV2OFFjVi1sS25HTjlXQXVj0gFfQVVfeXFMTV9PdUtCdjlWME9LM2lDVVVvLVE3eGIya2gzUVp2VDdQbGxVbWxyc3gyeXFyZ2ozT0syNTNGRlJ2R01OZm8tVjRoWl9wb3dYVXY4UWNWLWxLbkdOOVdBdWM?oc=5",
+   "publishedAt": "2026-11-29T20:24:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "9547276b5e9e2192",
+   "title": "카카오 김범수 ‘ SM 시세조종’ 무죄 확정…인적분할·AI 탄력 기대",
+   "outlet": "파이낸셜투데이",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZ2NnYnBUaXQ3ZC14VkROLUFMSTRSY0xZM2RMSFhPYXlOOVVMNDhBNGQxenZmTDRlenRKMVprTUFjQUFVU21zelp5Sm93YURac0VNNmk5NVZ1Z1RTUDdlQ2VZcXVDQ2R1QnfSAW5BVV95cUxNZVliRWczNUxDbkdWQUNRZTJodjR5Y054ams4M2lVMkQzdVh0X2JrVG5yeVNiNWVwZjRoUy1RVjhmcGhlV3RQWXlvLTRrVi1CVUpnc1pOLUM0Z01hY2hEVVlVNUhQem9UZTI2aTRLQQ?oc=5",
+   "publishedAt": "2026-11-28T09:56:36+09:00",
+   "tone": "중립",
+   "toneScore": 1.2,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "호재어:기대"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [
+     "기대"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "92c2459d991062ce",
+   "title": "김범수 무죄 확정된 카카오, 인적분할로 성장 전략 재편 : 기업·산업",
+   "outlet": "재경일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRdmFGNVFWU3lQQUttSHdSdlBxODkzQWIzTWdlTDdSaE5lS3B4dlZiSFk3cGYtZVNnLTVQdjYyTG5NUDh5NV9WdVh5QQ?oc=5",
+   "publishedAt": "2026-11-29T06:53:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "fc01278d701d4a45",
+   "title": "카카오 인적분할 일정은?... 카카오AI·카카오X 상장일 보니",
+   "outlet": "금강일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZOS1MbGthbjNWaHE5Zy03Z3lHcDFNUFBYSk1OTjFyYS1JYk5pTWQ0bk1GbzlGNE81S3JhZnBzd0dKSXZxT1FyQm1raDdnSXFVdUpMXy1meTI1Z3liUXg3WW1qand6WUtBdVE?oc=5",
+   "publishedAt": "2026-11-23T21:34:28+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "AI전략",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "9c30d4f25ef501f8",
+   "title": "[김범수 사법리스크 ②] 경영 복귀 기로에 선 김범수···'두 개의 카카오' 역할은",
+   "outlet": "서울파이낸스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzenZFRXNlSGF3RzV4Ymtob3FNRnFGMFk0WlRMQmlTeTBIMUhqUHdKWkpBYVVsNlNPNGZLQkFSQnpQa1ZWTVRmQ1lfX0syamFJY0xtS2J6LXZicFV5RVY3OWc5cUNrdS0wVEE?oc=5",
+   "publishedAt": "2026-11-27T08:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "4cf666e92aa7ffb3",
+   "title": "'2심 무죄' 카카오뱅크 지배구조 리스크 최소화…카카오, 인적분할 통과 가능성 최대화",
+   "outlet": "필드뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85Mk5xTHg3SUVDRC1kbDFoR1lTNl9vQWlNWE1wYlpGSThhVVBLWjhOS3RTNkhTNWIwMURGT3NmcHNJMEdna1pTTDF5eERlWDl2RzlTVF9nLTJkRlMwdFRLZ1hzRzVNS1k30gFsQVVfeXFMTnlNVXZjQXIwR0tlTktfWTdQR2pXdVR2QzVRa1Eyb3p6b05hRjhsYkM1NTMzZjZMSGNxOG9fT2tSQ19iY2VweXpoMXRPLVFEdEdGV2VBR3d1ZXpuc0IwUEQwUVItaDFMQ3diYXRp?oc=5",
+   "publishedAt": "2026-11-23T16:07:33+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "ef497daaa9794eb5",
+   "title": "김범수 무죄 확정…카카오, AI 중심 대전환",
+   "outlet": "OBC 뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SVFpVajVYRXpHd0hJV08yX0ZOdkJLSGYxS2dRblNaSjBSd1BHall1bjVMcGRudGJHVExRbUd4ZVhoRVg1SnFseThIbXNrcVpTRUZpZlp6YVhnTFotajZybmthUmYwUmVZemc?oc=5",
+   "publishedAt": "2026-11-27T20:09:44+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "회사프레임",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "91b2ffe890baf240",
+   "title": "김범수 무죄에 카카오 '3년 족쇄' 풀렸다…AI전환 속도(종합)",
+   "outlet": "뉴스1",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RZkFIeGg3aGxENF9WT3A3eHNlUjZYb2hGNlR5OVlKYWdYQllnVnJ6ckFsdE9KVHF2VVFrR25ORVIzYVRYSFBMZmc4OUx4a1M2NHJWTHd2dHJ6MC0zaHRCU3BKVUo3aFE3?oc=5",
+   "publishedAt": "2026-11-27T18:49:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "a1e8a60e419b0235",
+   "title": "카카오 김범수, ‘SM 시세조종’ 무죄 확정…공소청 상고 포기",
+   "outlet": "서울경제TV",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzZ1ZjZFpDNzFGQnZGWHJ4V09YcHZCRFFDeFhneTJiNS1BRnZBODhSUlZYZmo1WXBpaVhvYTR0MG04RlJZVTJHWVRnRTlUM2o0TFJoVnFKZTVqYlVWc0JIOFU4ZWc?oc=5",
+   "publishedAt": "2026-11-27T19:06:36+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "436aa5b9f586b7ad",
+   "title": "사법 리스크 털어낸 카카오, 인적분할 후 지배구조는 [IT클로즈업]",
+   "outlet": "디지털데일리",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxQXZ3MWRrZ2N4V1JLdnlpQ19LNjhWRHhOQ0dEdEJ2QlotYXFpQ1hyTXRIZk5hVFdXQ1NKbkFVanlyZHRlaFItWUdrY0pFbkY3TldPS3JGLU9TOEJ6SWN6NWdR?oc=5",
+   "publishedAt": "2026-11-20T17:41:38+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "a34d1e091d200438",
+   "title": "김범수, SM 시세조종 2심도 무죄…카카오노조 \"인적분할 직접 답하라\" By EBN",
+   "outlet": "Investing.com 한국어",
+   "outletGroup": "증권투자",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NRGtmOFNuM0N4dS1DN2ViaXFnNUhUdnhQb25Wb05xQkVWQ2NzLU5fMFJxb3hJaXl5c1NSRTViNE5EaVpDcVdHcjExejYtLTJndVRHTWVyaWNULWJ0NWpicThUVG5XemdmUnF5REQtQUc?oc=5",
+   "publishedAt": "2026-11-20T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "a4cb5fd16a2982e4",
+   "title": "카카오 인적분할 앞두고 주주 반발…AI 적자에 자사주 소각도 시험대",
+   "outlet": "하이뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfa0hVa1J4cUZBZjV2M3ZTMXZwUmJ6OVpHXy1TMUZqY0gxMFR1aTdPOVlsbzJxY2ZCSnM5RGlTM2dSRmZKSHBLajk0U1VkN3ZHQUJYLU9hVXZubVdGdmNJWXdkenVtallIaFoxOXdFRXRzcmhDMWow?oc=5",
+   "publishedAt": "2026-11-20T23:42:22+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "비판프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "주주환원 정책"
+   ],
+   "signals": [
+    "적대어:반발"
+   ],
+   "frames": [
+    "중복상장/주주가치",
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "반발"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "d1b13980cc38ba2a",
+   "title": "카카오 김범수 '사법리스크' 완화…AI·인적분할 탄력받나",
+   "outlet": "글로벌이코노믹",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BQkd1cmZBV3k0LU5oalJGWk5DR1dhVkxVb1d2QnRHcjlONjQxVGwzeGhBTU5yNW1kRzBhcFI4WG1kSkRNM1VRWjJ0SEREMy1NRS1qcHhMcHY0SHA3NzhkbVpLR1VGMDFQNGJzcnlid1lWVDhpUnRUaHpySFRjWEk?oc=5",
+   "publishedAt": "2026-11-23T17:30:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "1357a73e1523081a",
+   "title": "카모 분쟁에 주주 반대까지…인적분할 앞둔 카카오 ‘내우외환’",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5faExEcXk5WklCUnVtNUttWHBZUTZHSVo2WmZHLWYwb0cxRTRpaDZWOTZ0eE9scE00M3NrLXNjbmlWUDV3emlkdTE4VW0tTzFTT2tmNi13?oc=5",
+   "publishedAt": "2026-11-24T09:48:10+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "9fdd466381a100d6",
+   "title": "‘SM 시세조종’ 2심도 무죄…카카오, 인적분할 탄력 받나",
+   "outlet": "서울경제TV",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wWFczWnl0MGVHSjhvZjJJRjg2U0FTRkdQTXp1aGQyX2hKQlFreGFFaXlGSnpVNUVTSl84VktlUW1pYnA3ZU02WGdVYnVwZDJMcXJ5SFQ2a2VhWHpEaEZRemNReE8?oc=5",
+   "publishedAt": "2026-11-20T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "638d0d51b4f4dc72",
+   "title": "카카오 인적분할, 김범수 항소심과 노조 반대 여론에 직면",
+   "outlet": "한국소비자경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZzE4VDZaTmFZM1o3aUVVc2YtT1Utd0hsMTFKZExqOWdtUk5WRmctZmxhRGRJMTNNY0g1RUdGbVVMbG53enRSZzRuc2x0dm5GemdYbHBadmNlUk8yZ3dSQk5CU1VYbWVhZ2JZ0gFvQVVfeXFMUDgwMU5ZR1FHUzJDLWp0LWJhcElZeUtjd242S1JxZHFKd3NDcTBzUzBSaUxKSWx5UWhCN0ZuMk1remthUmJmRkhLMTZ5elh2V1pTNlFDeU1vWXBkQjk3aFAzelNLVFp1eXNKbGFWWl9V?oc=5",
+   "publishedAt": "2026-11-17T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "9c598763745078c5",
+   "title": "카카오모빌리티 1조5000억대 분쟁…인적분할도 흔들…카카오 인적분할 앞두고 안팎 악재…TPG와 국제중재",
+   "outlet": "재경일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1UzVsd0VuajNFUm52ZnhLRlR5OWNUZkFoeko2d0NUUjVndTMzRS01azFYRGwwX0F6RnZhMGxSQ0E1S0RCdC1uenl0dw?oc=5",
+   "publishedAt": "2026-11-25T09:21:00+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:악재"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "악재"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "38adc0c29ac54e7b",
+   "title": "김범수 2심 무죄에 한숨 돌린 카카오…AI 사업 재편·인적분할 '탄력'",
+   "outlet": "더팩트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EbjlmeFVmbjgwc1pzNnJVY1owZ0dhSlc0REpBM3FEUlctcWppZUIzWkc1SURrUEhfUHRBZXJGLTVKQWZoWTgtMU55dnpjZjRQeFh0bHBfZzU2UdIBVEFVX3lxTE9nRU9wazlmMmFueDJGUi03d09wZXhKTURxNWZtbVA2ZHhKdGY5R1RyVHpuWkFMaWt0ZlFkNmxfOEFEd2VBY3VTcENtNENMUjhmV29Xcw?oc=5",
+   "publishedAt": "2026-11-21T00:00:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "ec0b1c2948d12285",
+   "title": "카카오 내년 2월 인적분할…AI 사업 중심 재편",
+   "outlet": "뉴스법률",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDU2gyck1yYjBFQzlYZ2phM0ZsUlBReDJjSDcwYVdDRk9kVklid19iRTVRNm5QRHg3dnRBelNIV1BtTnhzUElTN2tqWnAzTy1MejliN3JfSTE?oc=5",
+   "publishedAt": "2026-11-20T22:38:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "d8886f4dabf4c8e3",
+   "title": "카카오 김범수, SM 시세조종 항소심도 무죄…인적분할·AI 수익화 '총력'",
+   "outlet": "뉴시안",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzcS1DU200SWpLNlVYbGR0My05SFEzTk9HRkQ1dWVrd0o4V1Jzek53RkpmeUVqWEJIYi1fU194c1Zqek13eDdzcXZrRk85WkxXNFktRl8tZG5PTEtfa1JDMzRYTm00NjgzSV9NSw?oc=5",
+   "publishedAt": "2026-11-20T16:25:43+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "560acb02edf9261d",
+   "title": "카카오 주가 17만원→3만원…김범수, 요즘 사석서 꺼내는 말",
+   "outlet": "중앙일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4b203NGE1Zmh3c2tNTWQyOC1IM3V5NHhBY25LYTV0OWpOdURmek9XSnNwR0MwVXJRaG5iWnUzSU1HMER3M09NaDljQnBia2Ryb0d1NmZ3?oc=5",
+   "publishedAt": "2026-11-30T05:00:01+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "0306a6dc19e90a1c",
+   "title": "3년 리스크 턴 카카오⋯ 김범수 ‘무죄 날개’ 달고 AI 본궤도 오르나",
+   "outlet": "브릿지경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSVjZwZlZjZy1jaE5MT0lVdlBmT19yUWptVDRYczR5OVFKejRiTWg3Q1ZxUXpsdWJfQW54OTV1UmlwQXR0LTJjUXJFZ3VERGRkQV9yZEpSSVVPZw?oc=5",
+   "publishedAt": "2026-11-29T15:57:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "9d3b77aae1acb291",
+   "title": "김범수 족쇄 풀렸지만…카카오 '문어발 성장' 버리고 86개로 감량",
+   "outlet": "동행일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZDRldnV4eVRIR0ZYRFFnWmlJZzVWMUlvb0xSWEF3NzBJVlFNWTlmWXEtZ1ZWdThhYzQ4NEpqZmVfT19zVWtOTERQaW90dWFKbWVGNzN6bms1ejBoa1FFMFJKR21MUWlW?oc=5",
+   "publishedAt": "2026-11-28T13:31:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:지만"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "6f2c73cc0e744456",
+   "title": "사법리스크 털어낸 김범수…카카오 AI·신사업 성장동력 될까",
+   "outlet": "이투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RYUI1TUpWaTFoYk00NHhiZ05JZU5sbFRUYzFDMTl0bUVCMzA0amRmYmdpZDBQLTF6MEoxdmdmb2YxSXgybm1MZFBnTDBpZWNVQkszZQ?oc=5",
+   "publishedAt": "2026-11-29T09:45:00+09:00",
+   "tone": "우려",
+   "toneScore": -3.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "수사의문:될까",
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "될까",
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "5c50f539d9377fd4",
+   "title": "'3년 7개월' 사법리스크 벗어난 김범수…카카오 재도약 속도",
+   "outlet": "딜사이트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Ka2ZFVmY0VWZQZk81U0VWQ1BxNnE4X0hDT3hjODkxdmdXcGRzaUFvX1VlMDFLZVdkZnNVZ2I2ZlowVzlVVjM4VHdSVmtEUnc?oc=5",
+   "publishedAt": "2026-11-27T18:43:38+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "34ae9d2a05b9e2c5",
+   "title": "[韓 IT열전]⑤김범수와 카카오(하)…다시 돌아온 창업자의 시간",
+   "outlet": "이데일리",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjhaLVZNUDNZbjJIbnpaX2h6a3FVelJGWXEwSlA2Vzk5NDdTNVVVOHZwenVnN2c4MDZCZkxiUVprNjUzd2ZralBQaDU2dmNOQXZiNDNJQjF2UnI4b3dyNlNtNVBYYUc2UXBrQW80Y3pOZnlwUzlUOEtQcDNuQzllQw?oc=5",
+   "publishedAt": "2026-11-28T12:01:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "ea53dc9e7162c4cb",
+   "title": "주주행동대표 \"카카오, 인적 분할 소통 거부… 감사 선임 카드 꺼낼 것\"",
+   "outlet": "조선일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHRRNFQ2MGFGQ0d4cXlVdFZKY0ItSW1ySVdaMGtwamFYN3MzN1NGMUM1YjRQek1TbWtkRnRqQ25mekhiM3loLTk0WUl5ZnluX2F2V1BvV2kxT2sxck0yclcyZmZQM1dpWFFWeGQ5ZkExbEticzV5WUdQVmVUSERHT2FIVQ?oc=5",
+   "publishedAt": "2026-11-27T00:35:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "22b9704235d62b15",
+   "title": "김범수, '3년 사법 족쇄' 벗었다…카카오 재도약 속도",
+   "outlet": "뉴시스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qSFRMUXZzWktxZ1pWNzFfbk95MDFfcmNrekFGd0cwRjJ3dmFXRU9IWVB4cVVJZ1lMWEJpLTZ2SVMzaUNwdWZ3am9zd1M3dnh6T21LTmhrb1FIV0RlZDVXbtIBeEFVX3lxTE0wVnBxejNoNVhBdTFpb2pXSTNGYVRBcWo5YjJOR091aWZxS2lDSDZCUWd1Q3E4MFZ1VmFvRkZGSEdfeEloRHdRTVB6Q3dNN0NOTkxVSWhfSENOcHA0ZHFsNUhEUHdUVlBUZEdqWnVBaUpjUllITGh4Ng?oc=5",
+   "publishedAt": "2026-11-27T19:29:31+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "1e3b37bdc4dc4986",
+   "title": "카카오, 김범수 무죄에 \"사법적 불확실성 해소…더 큰 국민 사랑 받겠다\" - 머니투데이",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fV3oyT2JBbDh6ZkZWcjBSdEJvYVgydDZuazJwWUFzTUFxSFJlYmRYWXB5U0ZUTHFUMVg0TjUwd1g5UGRpd3BWOE85Y2dEeVNOLTNRZURtaXhmLUtoNS14bTdrYldfUjhNc3pubtIBbEFVX3lxTE1fV3oyT2JBbDh6ZkZWcjBSdEJvYVgydDZuazJwWUFzTUFxSFJlYmRYWXB5U0ZUTHFUMVg0TjUwd1g5UGRpd3BWOE85Y2dEeVNOLTNRZURtaXhmLUtoNS14bTdrYldfUjhNc3pubg?oc=5",
+   "publishedAt": "2026-11-27T18:30:12+09:00",
+   "tone": "중립",
+   "toneScore": -1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:불확실"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "불확실"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "b54d09b44ea342a9",
+   "title": "3년 사법 리스크 부담 던 카카오…AI 투자 드라이브 기대감 - 머니투데이",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82T0VrM2R6bzQyZ0VFOVJGZlJVRzQ4alFlNGZmclNYbkpLMkJjQzFsN3lEbUtUS0xLek5NRGFtUHF4WDAwRkJCdEZBR0NUUFMzVjQzOXgxZjRKV0g5bEhCRTFfSmRPQUHSAWxBVV95cUxOUktFT0JsQWpIWEN4eHVxVFp6NlBSSFpTNW83b0thYjJETkdXcktVZ256dWp4VVhmU01RUzVIMzMtWlF4b1c1WE40clYzYTE1RmYzN1A2TG5MMkNlTEVIYlVnN096VGlSdDBvVHA?oc=5",
+   "publishedAt": "2026-11-23T05:30:00+09:00",
+   "tone": "중립",
+   "toneScore": -0.2,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크",
+    "적대어:부담",
+    "호재어:기대감"
+   ],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [
+     "기대감"
+    ],
+    "neg": [
+     "리스크",
+     "부담"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "260dbe9f7fe08b51",
+   "title": "[카카오 리부트]〈하〉혁신 DNA 되살려야…재도약 3대 과제",
+   "outlet": "전자신문",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90bV9YVnNOS0lVNmtoSWkxbDN2X1RQak8zVlFFRFJQX3JLUWRlX0FWQTdHb3g1ZUFCXzM4SlZvUVduUmE2QXpqZFhzVmJaQQ?oc=5",
+   "publishedAt": "2026-11-23T15:30:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "회사프레임",
+   "messages": [],
+   "signals": [
+    "적대어:과제"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "과제"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "dff1b05b5ca10689",
+   "title": "카카오, AI·기존 사업 분리 추진…원화 스테이블코인 사업 확대 검토",
+   "outlet": "블루밍비트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nRmwyT3lCTVRqYWpTUWRZYWJITk5FQzlMMXhYdmIzR05hLTJndGV1VFJhVldDZUdJWjRsZEpnWlV2OE1pVGtkVDBDZEh6YVh1?oc=5",
+   "publishedAt": "2026-11-15T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "eea8bffc188df479",
+   "title": "3년 불확실성 걷어낸 카카오, ‘AI 수익화•신성장동력 확보’ 과제",
+   "outlet": "브릿지경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PZ0NkZGxiRnczVThnZDJ6Z1BaTEh5aTMyazJTX1gyVTBGRWNfRUFfNzdaYXJacFRlQlpiX2Zqek5pRTZUdjFyQ2FIRGUyYXRtaW9yRHhRMA?oc=5",
+   "publishedAt": "2026-11-22T15:51:00+09:00",
+   "tone": "우려",
+   "toneScore": -2.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:불확실",
+    "적대어:과제"
+   ],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "불확실",
+     "과제"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "20a59bac58af4411",
+   "title": "김범수 2심도 무죄…카카오 AI사업 날개달까 - 머니투데이",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TTzNmT3BEbWprMmhMLTktMmhROVJlVExEdHA0c3RQLVZ3WGt1Y1Q2Nl9TLTkwWmpQb3hpc0pyLUxXZmd0RWxjVFhYQ0hiaWtpd0NaQWRtSEYxc2RNbGlvVHBOeFlWR25aT0VQblo5ZzBCQl830gF6QVVfeXFMT09oUDdRRE14ZWI3NDRZaVFvTjdzcGpfVFFJeXdrMG1XX3ZRcVlOQVAtMmVhdlJOZjBWa2U4b25zYmZGZHJkSnBOTDB4RXk4YU1hVklnMmljSTVIMkZEWHM5WFM3V1ZqZ21wcERva0pZYjRuVmd2WHFkdkE?oc=5",
+   "publishedAt": "2026-11-22T08:30:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "4e57dbf373bef907",
+   "title": "항소심서도 무죄 받은 김범수…카카오, AI 사업 본격 속도 내나",
+   "outlet": "인사이트코리아",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JV3FWOG12X1YwT0N5elRmc21xbWtUSjVXN3Y1SWpfLWVBZ0RSem83OG5yOUxpcGY1Q2RLQTJmRzRlZ0N1NjJIQk9lOFVnd2JycjUyY0ZwQjZMc2FScTY5YzM4Z3BKRk40emVLN0lZT0tkbjDSAXdBVV95cUxORl9vVmxlOW1wQXRaOE5TbFJiTGwxOXA4Y0pHeVVLaHZoMW9CWUhpX0xidDNBdFcwSzV5MW9rSEUxX0JTSHNvX19oajlhandEZU85elJmbUFyVEhnUXp2bXZOTDJsUVUzQmQ1UVFDLUx4bUtIbmxfcw?oc=5",
+   "publishedAt": "2026-11-23T18:25:31+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "cc6ae9b8b6d5dbb4",
+   "title": "사법 리스크 덜어낸 김범수…카카오, AI 중심 대전환 시동",
+   "outlet": "아시아타임즈",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XaUdBY20zbVpVWEV5c3N5QlN0T2dlZzRFYmpYSmt4ZkxYeW9zc2NQTUJ1Sk52c0Q2MG5pa0N2c3VoRVlxaFF4RER5TXNVTGZaelNObTZCajR6SmMxX1E?oc=5",
+   "publishedAt": "2026-11-22T14:33:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "회사프레임",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "495854f4ca1553f1",
+   "title": "카카오 “‘3년치’ 사법 리스크 완전 해소”…김범수 경영 복귀 ‘초읽기’",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCR3VMRElWZktIU0hab1dqc2EyUjEtV09DTU9rVHlyQ2NnWW8yNEh0Yk1FOXFiQzZ5eHVwUl9RLW9pcUhnYnl5OExfUkVTel9leWRCd0Z3?oc=5",
+   "publishedAt": "2026-11-27T18:16:30+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "49dffb693025f79b",
+   "title": "카카오, 김범수 무죄 확정에 \"더 큰 사랑 받는 기업될 것\"(종합)",
+   "outlet": "이데일리",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHlSX2UxVU5fV0hndHdNcVB2WUVqcHU4VmYyM3pvMzNYaUtKSlYzc05ONHp0ZHFDT25zdUVPN1hpRTV1bHVxZVFrX3ltcHp6anVRVGlXcjVBck5VZ2VJOFZMd0JuN0MwT0VteWRNZ2JjT3RrT1ZfWlNDbkFrWndNZA?oc=5",
+   "publishedAt": "2026-11-27T18:36:09+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "543521b09909af0f",
+   "title": "중복상장 규제 후폭풍…1.5조 국제소송 당한 카카오",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03b2IwZDV5SlRmLVRZMTVTUnA1MHJpY19CemhFVmFvcVFFZUxOYklvbmVRVmhmcnU3ZktVUWJkY0pqYnFEZkc5NFlkNmFlZGRvUXMxVkJtMzE1UQ?oc=5",
+   "publishedAt": "2026-11-23T17:48:03+09:00",
+   "tone": "우려",
+   "toneScore": -4.0,
+   "frame": "비판프레임",
+   "messages": [],
+   "signals": [
+    "적대어:중복상장",
+    "적대어:후폭풍"
+   ],
+   "frames": [
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "중복상장",
+     "후폭풍"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "2a169cdf2b7fdce0",
+   "title": "영업익률 30% 내건 ‘카카오AI’… AI 적자는 분기마다 ‘눈덩이’",
+   "outlet": "대한경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0JhMUwxMzFZT2U0Wl9jbTA5NG54UHlQRW8ybWhPQlFNaW9MazhqLU5KbjB4WFBaUWlXb2dZcHd1UmR6Q0xvMmFvNHV0d0JqSEVRLUluZlUzaVExRGJqMmdUeVBBaVNSVXNnMFJ5NTVJQ0liTnhGNXhRa2UxQ1ltNDFWQy1ITkk?oc=5",
+   "publishedAt": "2026-11-06T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "e5d5788253871e24",
+   "title": "카카오, AI 적자 규모 1년 새 39% 확대···2028년 손익분기점 목표",
+   "outlet": "시사저널e",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PdjJKRzBLV3JGR1ZwdVBjMkpqRlhkOGlGcEtDMnZTTU1GZndnWmlOcXFYUUttVkRyNXlaYkFGdU16TEtIMGV1djI0TDJ4WU5EZWJvMXlwc0ZybW9mTTdpNXpzUmJXYmp0TmNFWTY1RFA3Z9IBdkFVX3lxTE1qVVVub2RZMmgtaG12VHk1U0ZEWlA2TXBlSTIyaGZ2NHViaEU4R01zUWpScmtINlduTGNnVFdXb05mNDFtV0lHQ25senNVZ25VWUhLczZpZnZZZk5Ocy1aQUN4anlXS3Q0UWprVTY1cnp6cU5jdmc?oc=5",
+   "publishedAt": "2026-11-05T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "f297e67d0fce9bc6",
+   "title": "사법 족쇄 푼 김범수…카카오 분할 표심 직접 챙기나",
+   "outlet": "Daum",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pd01SV2hXWU1WY3lzcHE2NXlZY1MyMnhldnZHejJoZWQ5QnkxeHhxVklBZi1JeTctVzVwbFRYaVhPRE84MkE?oc=5",
+   "publishedAt": "2026-11-20T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "a6744a835608a26e",
+   "title": "\"2심도 무죄\"…김범수 리스크 해소한 카카오, AI·투자 양날개 펼친다",
+   "outlet": "아시아경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DMjFRZmV2cFQ0Yy12SWw4Nk9UclRjeDFlc2J3LUFFZUNFRGFMajdqM045MUZfNFhjTVR5WG1JZm5YUjQtaDZySGNfT1M0ZUhYZmxoMzQ0SGpqQ1cwYmNiZg?oc=5",
+   "publishedAt": "2026-11-20T11:01:52+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "c5ec333a5e2b56a7",
+   "title": "사법리스크 '완전 탈피' 김범수, 카카오 반등 시험대 오른다(종합)",
+   "outlet": "데일리안",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNnBlXzUwbW0wVjFsQ1B1RXdkMmJ1el96WW1Nc3M4SXlSbTNGdEhjWFp2dGlJX21WeFZNMUVBbk1ZTkFucnJhbDJWVnp4b1Q4V0tGdll1ZTZUUXZLZ0RlV0VoejBqZTBtY29aQnM0SjZoLWVaUkFmZlBzR1ZYSW5wOEYyd3cwa2lWZzhVbU9YdTctS3pWaU1FbGxRZGJnWmZXRkVreGt2Y0ZldmplTTJwV01RaksySy1Id1ZQRUttM3Q0UmNXbU1BSmRLQmhOODJnVmdYdngyQUNsb0tNTloyQlNDemNBOG84N0pVTjF1S0hZODBOTjZ4X1BRbDhvUTNNdDNvRnp0M2VLNWdjMkxETTQ4UjZuSVE?oc=5",
+   "publishedAt": "2026-11-27T19:04:00+09:00",
+   "tone": "긍정",
+   "toneScore": 2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "등락:반등",
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [
+     "반등"
+    ],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "b28adb7a76fc1667",
+   "title": "‘2심 무죄’ 김범수 “카카오 재도약 위한 변화 필요”…AI 사업 재편 속도",
+   "outlet": "투데이신문",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zWE10blpxZll4QS1qa2ZYa21hbVJWZXdlcWh4Z3JSVjJkZVdPbVYzaE5sdHU1SFM4WmlKc0I3NFp5Rkk1SGNHeWxFZVdwTzMtVTU2UUVieEIxOVNMTHJ4UGsyYUw3aEZzMzVB0gFvQVVfeXFMTnJMWDRFWFN0ZDJNandKb1hRb2J5c1NzMEFiaTgtbllaTDZ5ek1ieXhSdUozR3F2RFBfVmpmeC1ya2J6dDBmdTlzVUVfN2xOSHR0bDMzeG8yUEdhUFVzRnhJTUU5VEdaeThtdEQ1NWRR?oc=5",
+   "publishedAt": "2026-11-20T12:08:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "719ed5c64f46ec91",
+   "title": "총수가 재판에 묶인 사이 ‘AI시대’…4년 멈춘 카카오, 성장시계 다시 돈다",
+   "outlet": "매일경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaZmJvM0NnajhpMkZjX1N2M0VaSjRiaThlVGRKY3hCQ2hEOW9wMHZqRGhRT2dSSlIyVVcxRWVPX0RodkJKUThVNXI0Vk5jUQ?oc=5",
+   "publishedAt": "2026-11-23T07:52:04+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "870f3f3b7c78ea60",
+   "title": "김범수 2심 무죄에 '도전 DNA' 재시동…카카오, AI 혁신 속도 낸다",
+   "outlet": "edaily.co.kr",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZEtQMnV2MXFxR1RzTnpVNlZNMzlKT1FtX1p0SE5RRFktc0NTdENSMjZabmVxVENyVTYtY3BSalNJWExkWDNZcXJNV1JmWGt3MTlrOGRvcjBkMEh4czMzRDU5UHVIR2pXWDAyMU05VFh3SWhqMkplTkZsSVpZa21EZA?oc=5",
+   "publishedAt": "2026-11-20T12:24:36+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "0a53ccd31882259f",
+   "title": "김범수 2심도 무죄, 카카오 AI사업 날개…'현금다발' 어디에?",
+   "outlet": "서플 뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50Q1JDQkhNYnlDYy1ORkF2MDhyMDQyZmZWU2hONDQ1Z1VWaDNrUmJoYzZWYWxvbkJ0eWQ3VEVhdXNVR040WFY0elNZaWNZUWpmQWl6WWFPNGw3N1h5?oc=5",
+   "publishedAt": "2026-11-20T11:20:05+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "388221975567d7d2",
+   "title": "김범수 카카오 창업자, SM주가 조정혐의 무죄 확정",
+   "outlet": "게임톡",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zenI4U0MxNThXRlJoZTlIYmd6Nmg0d1ZROFBWOGxmcUdTNC10QlJKSEVnNTVSbnRKMXN1ckdCV1B1WjFJU0lrSVVzT05CZ0NhNUV6RTZnNVlvQndjX1p5RG9TSE9pQUM1RVdISg?oc=5",
+   "publishedAt": "2026-11-29T20:55:31+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "91b8e68ed973c0f5",
+   "title": "[전문가 칼럼] 떨어지는 주가에 ‘속수무책’인 카카오·네이버 경영자들에게",
+   "outlet": "Chosunbiz",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGFOVjY4TkF5U1ptMWRXb2pUbnRYNGl4V3FaV0lQR3FDbGtFWXpYaXZmMk9uTUYwWGNrVVg2dGFzSThQLWpzamdXLU56SWdxRmxLb1BCaWIyZjBnT2pYdzlBcDQ4UGY0RjJNUFVBZ2JkNV95c19ISHNZMXZELTM5Sl9fRjdjTndncC1r0gGfAUFVX3lxTFBKTWlIdEljdmowcDd5VlBGanh1YnAwMUtNSEp0VXpLbldMRjhpMi1pZF92b1dEeFZqaFZqUUJuYlhkbTJyNUVDVGRMdk1rTDhPMkgzbEtodDIwc18yVzJ3NUJUUGF6NjNUZ3JBTENJbmZxcWV2ZnRIdjJNQUp1TGNFRkVmTzVxV3loTDI3LTFKUnY2dm1KOWpQdkY5STRXNA?oc=5",
+   "publishedAt": "2026-11-26T16:53:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "73a38e6286986a63",
+   "title": "[장중수급포착] 카카오, 외국인/기관 동시 순매수… 주가 +5.01%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DUFJtSW1PaGVrN0MzQlFIVWhiUzZvenZHMTl1LW5TckZrM21jTWtsc09yQ0VaVVNQZnhQM3N1Y3pUamZsaE1xay1FWTlSVkNDcWstSXdUWDQyeFlM?oc=5",
+   "publishedAt": "2026-11-24T10:30:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "c0053391deb0da49",
+   "title": "[장중수급포착] 카카오뱅크, 기관 5일 연속 순매수행진... 주가 +2.62%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfTFh3aG5xVk5mZXFnYW9WVXVFMFZxQ19OXzVqUzAtZ2FsVjhFcTdKUWRpclpteUpHV1p6NXBJaEhmMTh6YnlkRDVOY0dQd2FweDZoZU1iTUctakNP?oc=5",
+   "publishedAt": "2026-11-19T11:19:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "de218ca08acd2f80",
+   "title": "카카오뱅크, AI 목표적금 출시 한 달 만에 10만 좌 돌파",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JZW1DN2FvdEVCMWFBaEwxQ3k1TUQ1YUxkV2owcnBVeTlvMkEybWQ5QWFRV19DMEhoMVkwS2FmcFRXaU9MdEZERlRZSXgta0VJeWc4UHRDSTl3Ym5m?oc=5",
+   "publishedAt": "2026-11-17T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "22545f518b50dc12",
+   "title": "[모닝 리포트] \"카카오게임즈, 신작 기대에 목표가 상향…'매수' 유지\"",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYMmYyUHlPNEJTcjBiaFVuS3RKQVpLYTVDWFlJMXBrbHp4dHp5T20xWWdxS1EybmdvVHRDUGp6dF9JSm9iQU0tc0YxeHJIckNMckF2cVNPRHFSaVo3?oc=5",
+   "publishedAt": "2026-11-05T17:00:00+09:00",
+   "tone": "긍정",
+   "toneScore": 3.7,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:목표가 상향",
+    "호재어:기대"
+   ],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [
+     "목표가 상향",
+     "기대"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "0a441e5a4a649103",
+   "title": "[모닝 리포트] \"카카오, 3분기 실적 둔화에 목표가 5.7만→4.7만원 하향\"",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhbnBTSHMtZnh3NEJINzNfS25JYjBvLUc3U3NlWVRVQ05DMDhSTG53N3VFWHozYTYtbDF2SGNMdFlsbWdvT29abFh5d2JZbnJpMDBGbnZubkQ5Z3VX?oc=5",
+   "publishedAt": "2026-10-16T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "43736f022e477db8",
+   "title": "[모닝 리포트] \"카카오뱅크 3분기 실적 기대치 하회…4분기 성장 회복 전망\"",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CQlVHS2lWbG5kYnl5d1cxa284d3NSblM3aEdndUduRmpBRFdGSUMyYjlsLWRueUdLMWhmNS1NS2lpTlJNeDN2aXVsYVlzZTdmYXJJWllSRTlBUmZi?oc=5",
+   "publishedAt": "2026-10-07T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 1.2,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:기대"
+   ],
+   "frames": [
+    "규제/거래소",
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [
+     "기대"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "b9e3c4c38eaa4cdb",
+   "title": "[모닝 리포트] LS증권, 카카오페이 목표가 5만2000원…\"본업 성장세는 지속\"",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91Y0ZMTG9WVWlpbVVxZ1JVN2FNYkcyUjFubHFySzFyRm0taFZEakM3TGt4RGEwVDhTQkpaLVg3M0ZRN3BLUGdlc2sxYjlpMHNmeFpwRmMxdm1zZVVB?oc=5",
+   "publishedAt": "2026-11-04T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "4d8979ec70cbd976",
+   "title": "[모닝 리포트] \"카카오페이, 실적 쉬어가도 플랫폼 확장\"",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vWHJwdGhaV3YtcnJPOUtEZi1JeUdwOG52UmkzZzVRWThSMGEtMU1pbmVlN3Q1WXVfMjZMUGtSV05DYW9SSGNfaU9BX3NwS3VFTjJpc3hfY25iOFRT?oc=5",
+   "publishedAt": "2026-10-13T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "2fde6615903a4626",
+   "title": "카카오, 1500억 자사주 소각 결정…인적분할 일정 한 달 연기",
+   "outlet": "한국소비자경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93ZjZlMVI0QzhYS3BZNEtfMHA5bGdfRlZHNDJURlEybkJwd1NmMTExTFh1VVNUbVpERDJqNkNsUVBLUU41UENMa0xZSG1sVnJoeEJOSl82SEhhT0plcXB2R3RuNmRXZmxEa0N6TdIBb0FVX3lxTE1DNk9seG9tOVpvdXpVVGpqRVR4bFJxSi1pX2k4NlVUQUxaZzdGS2p1Sk9ZRm9DX0h6dVpmUjUxZGp5X2ljUXpyTVdBZWNYRXdEV2Y3ZHBPNWo3RXFfQWtHZmVCTXpIbmk3LWpCZjc3dw?oc=5",
+   "publishedAt": "2026-11-05T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "7154160a23beec7d",
+   "title": "[핀포인트] [카카오] 논란의 인적분할 김범수 '엑시트' 가능성 증폭",
+   "outlet": "DealSite경제TV",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUGQ1UTlGZHFleHVZWHdCYzFTVkE5SkU1anF1Nk56a3ZGTTUxZkZYLTFoQ0lUSWpVVXd6ZzFLTTVackQ2Wlh1OVpYY2FmU290YmpTc2Zn?oc=5",
+   "publishedAt": "2026-10-07T16:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:논란"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "논란"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "84054c860af6dcdf",
+   "title": "카카오, 1.5조원짜리 국제중재분쟁 휘말려....중복상장 논란 회피하려다",
+   "outlet": "moneystorm.kr",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xNWhXMWlDX0VCSk9mSnd6eGQ5SUtZUTRHdHdOcE16WUdSNndxUm9WeDMtMzFKaFRUSS1udWpnZ3E2TnM4TEl6RnZfQ0o5cUNLRUJfSTBQZEltRE0zZXZPRURoUmx2MG96LVE?oc=5",
+   "publishedAt": "2026-11-23T14:45:28+09:00",
+   "tone": "우려",
+   "toneScore": -4.0,
+   "frame": "비판프레임",
+   "messages": [],
+   "signals": [
+    "적대어:중복상장",
+    "적대어:논란"
+   ],
+   "frames": [
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "중복상장",
+     "논란"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T09:48:04+09:00"
   }
  ]
 };
