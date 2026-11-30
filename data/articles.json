@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T09:48:04+09:00",
- "runCount": 4927,
+ "generatedAt": "2026-11-30T10:09:27+09:00",
+ "runCount": 4928,
  "price": {
-  "price": "31,150",
-  "pct": "+0.32",
-  "at": "2026-11-30T09:48:08+09:00"
+  "price": "31,100",
+  "pct": "+0.16",
+  "at": "2026-11-30T10:09:30+09:00"
  },
  "articles": [
   {
@@ -57774,6 +57774,129 @@
     ]
    },
    "firstSeenAt": "2026-11-30T09:48:04+09:00"
+  },
+  {
+   "id": "a871b5a75c1b0f94",
+   "title": "탄력받는 인적 분할, ‘제2의 창업’ 새판짜기 본궤도 [다시 빨라진 카카오 시계]",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EMUdmRFJuTXlmWmRyZEZ4U3NmUmJZUTh6OUI4QmhSYjBNTUdhUEU5dVg2cTlDOGRnUWtBSWJkcHpldGtDMUNEdjhYaVJhSDlGV0EyeDhB?oc=5",
+   "publishedAt": "2026-11-30T09:30:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T10:09:27+09:00"
+  },
+  {
+   "id": "380ce5e364c64376",
+   "title": "김범수 무죄에도 카카오 주가 주춤…반등 조건은 'AI 성과' 입증[종목현미경]",
+   "outlet": "뉴스1",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13WlYtSTVlMzFXVGhVTEZvYW9mcU9TXzZVWnFSNzd1SUVjWThHalJfX2NKSUx2SjV6aFJPaU51ZXczc3VlQ1hBZFRhVkZJUGxUWkxtM25Cc1V4ZEMwd0ZN?oc=5",
+   "publishedAt": "2026-11-21T06:00:00+09:00",
+   "tone": "긍정",
+   "toneScore": 6.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:에도",
+    "등락:반등"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [
+     "반등"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T10:09:27+09:00"
+  },
+  {
+   "id": "5a486a9686105608",
+   "title": "[데스크시각] 카카오 이사회의 걱정, 상장 조건으로 바꿔라",
+   "outlet": "블로터",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hNVBJaGZMWllFbTR2THgwandEa2dCNWR1WG1Pd0JBY3o1aC12TzlkSkVMOVV0ZDBJdFpJbUdiV3NpZXpka21mY3AzRGxCUGUzdnhWZWVzbDJZeGk0MkJnNUctY05qWnV3X25yadIBbEFVX3lxTE9hNVBJaGZMWllFbTR2THgwandEa2dCNWR1WG1Pd0JBY3o1aC12TzlkSkVMOVV0ZDBJdFpJbUdiV3NpZXpka21mY3AzRGxCUGUzdnhWZWVzbDJZeGk0MkJnNUctY05qWnV3X25yaQ?oc=5",
+   "publishedAt": "2026-11-29T07:05:06+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T10:09:27+09:00"
+  },
+  {
+   "id": "a694a969ffe49239",
+   "title": "솔리다임 상장 철회, 카카오의 쓴 기억이 떠오른 이유",
+   "outlet": "브런치",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wcUNwcWltOWczNmo2dVR1bEtHdndvUjZYd1g0MTBBb245YkQwbHJmcmF2NExULTBGYXlDemQ0bjNhZ3ROWWducg?oc=5",
+   "publishedAt": "2026-10-25T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T10:09:27+09:00"
+  },
+  {
+   "id": "9bd50adc751580b1",
+   "title": "카카오 인적분할, 첫 관문부터 ‘진통’⋯저평가 우려에 주주 반발",
+   "outlet": "브릿지경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NeWZYaU01YXRuZ2k1SFlkRzdpbzhIa3RkaEJUSzdlRmZHc0tjNU9acEpVaEJ4RXk5NkVBVlFlTUNXSFpJX2kzX3BQeF9TczhhS2xNdFBBYw?oc=5",
+   "publishedAt": "2026-09-20T16:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -3.2,
+   "frame": "비판프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "SOTP 34.2조 저평가 논거"
+   ],
+   "signals": [
+    "적대어:반발",
+    "적대어:우려"
+   ],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "반발",
+     "우려"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T10:09:27+09:00"
   }
  ]
 }
