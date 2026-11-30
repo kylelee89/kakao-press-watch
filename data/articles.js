@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T17:46:01+09:00",
- "runCount": 4950,
+ "generatedAt": "2026-11-30T18:06:33+09:00",
+ "runCount": 4951,
  "price": {
   "price": "31,400",
   "pct": "+1.13",
-  "at": "2026-11-30T17:46:02+09:00"
+  "at": "2026-11-30T18:06:36+09:00"
  },
  "articles": [
   {
@@ -58314,6 +58314,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-11-30T17:04:41+09:00"
+  },
+  {
+   "id": "46e715e2977908ab",
+   "title": "김범수 시세조종 무죄 확정…카카오 사업 재편 본격화",
+   "outlet": "데일리팝",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBreG9QNHZudFU0aHgzeGRVcWdqQW5KWWR3WjBRR3V0djRFbTZxOElJcy1YOUZJRTlzMWp6S0sxNnF1SGg3ZEpHcUg1NTZHNDlNRm9VSkUxT2Q5Q1BuRkZxOTBrOFdvaU1s?oc=5",
+   "publishedAt": "2026-11-30T17:50:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T18:06:33+09:00"
   }
  ]
 };
