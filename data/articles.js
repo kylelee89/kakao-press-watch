@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T16:02:44+09:00",
- "runCount": 4945,
+ "generatedAt": "2026-11-30T16:23:28+09:00",
+ "runCount": 4946,
  "price": {
-  "price": "31,400",
-  "pct": "+1.13",
-  "at": "2026-11-30T16:02:47+09:00"
+  "price": "31,450",
+  "pct": "+1.29",
+  "at": "2026-11-30T16:23:30+09:00"
  },
  "articles": [
   {
@@ -58142,6 +58142,34 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-11-30T16:02:44+09:00"
+  },
+  {
+   "id": "3e9420833064258e",
+   "title": "사법 리스크 털어낸 카카오 김범수…AI 신성장 재현할까",
+   "outlet": "SR타임스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtY29NX2xlYTN0TlNYM3BpQXJ2bjZ2dFlSdnJwelp2c3RRY2tjam40R1FTeXljR3Zoa3BuclctTG91el9ZT0JqSmpqZV9td1ZKZl9QZk5YZ0RfQl81T253WlVJVVZ3bEFw0gFrQVVfeXFMTlZJeHpVeklmaXhmU2M3VV9TRy1TcjVHbDQ5SnBBY1o0LXlnaGxtSW5FMEcxWWlVRHR1SmFzZXZ3aVI1eGdRaGFhOVk0TFZOUElIaDV6VWt5TFlfR01YNFhnS1hhRG1IQkp2QXM?oc=5",
+   "publishedAt": "2026-11-30T16:00:24+09:00",
+   "tone": "우려",
+   "toneScore": -3.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "수사의문:할까",
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "할까",
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T16:23:28+09:00"
   }
  ]
 };
