@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T12:15:18+09:00",
- "runCount": 4934,
+ "generatedAt": "2026-11-30T12:35:54+09:00",
+ "runCount": 4935,
  "price": {
-  "price": "31,000",
-  "pct": "-0.16",
-  "at": "2026-11-30T12:15:21+09:00"
+  "price": "31,050",
+  "pct": "+0.00",
+  "at": "2026-11-30T12:35:55+09:00"
  },
  "articles": [
   {
@@ -58020,6 +58020,51 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-11-30T11:33:51+09:00"
+  },
+  {
+   "id": "e2237506337d1748",
+   "title": "‘3년 족쇄’ 벗은 김범수⋯ 카카오 ‘AI·인적 분할’ 주도권 쥔다",
+   "outlet": "국민일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtWlg4ZFl3MWo5OXgyOTFZZVdWOTZIalZRWWJhTlVzWmNPZ05wUm80X2l5R1RyM01SeHJ3d0lCM08teUJieDBBOVoxdVZCdF9oR1M1OTIybEk?oc=5",
+   "publishedAt": "2026-11-30T00:33:32+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T12:35:54+09:00"
+  },
+  {
+   "id": "d9d35b71f6684479",
+   "title": "1.5조 국제중재 속 카카오모빌리티 주총…TPG와 정면충돌",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jNzd5QlRWWEtPYTd1X2VRTHUwUTc1SGxaX0d6WEV3NGxMLTdsMHgxQmVLSERoMDRCbVBVWE82M0FPV2ttRTVYVjM4RktTZ1ZOYXk3SWxmWWkzN1lV?oc=5",
+   "publishedAt": "2026-11-30T11:55:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-11-30T12:35:54+09:00"
   }
  ]
 };
