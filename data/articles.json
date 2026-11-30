@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T10:52:03+09:00",
- "runCount": 4930,
+ "generatedAt": "2026-11-30T11:12:45+09:00",
+ "runCount": 4931,
  "price": {
-  "price": "30,900",
-  "pct": "-0.48",
-  "at": "2026-11-30T10:52:06+09:00"
+  "price": "30,750",
+  "pct": "-0.97",
+  "at": "2026-11-30T11:12:47+09:00"
  },
  "articles": [
   {
@@ -57944,6 +57944,35 @@
     ]
    },
    "firstSeenAt": "2026-11-30T10:52:03+09:00"
+  },
+  {
+   "id": "64d22217fb636fb9",
+   "title": "카카오, 주주환원 앞당기고 김범수 창업자 사법리스크도 해소됐는데 … 부진한 주가에 내달 분할 ‘안갯속’",
+   "outlet": "뉴데일리 경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rYXFTNU1BYWxTanZhOTd0MHlKQ0tlNmhhX2drbXhNMHNOdFh4U2RRa0FuTkYyUFNRM2dDaEh2UzAxYnJzb0syaXdYMWlYbTdNTEhKTDVlMXF4SUpuM0I5T3prcVE3cmprckU0OHRLVmp0QlY0N2hLb28wd9IBgAFBVV95cUxQdWhhU2VSVWlSWUViTl8zYmF5b2Z5VjZyLUg3VmZGYzhOUWJ6bjlFZFpYMkNfUlVUelZuTVhxR1lEQmhHblRkekI0dFh2bElnaWFGTVY4UzRjVDgtNFB5d0xPYWdDLXBjTzJYcWFTOElXY05Vc1hvY090NUw4TzVEdw?oc=5",
+   "publishedAt": "2026-11-30T10:47:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "중복상장/주주가치",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T11:12:45+09:00"
   }
  ]
 }
