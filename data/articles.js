@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-11-30T15:42:04+09:00",
- "runCount": 4944,
+ "generatedAt": "2026-11-30T16:02:44+09:00",
+ "runCount": 4945,
  "price": {
-  "price": "31,500",
-  "pct": "+1.45",
-  "at": "2026-11-30T15:42:05+09:00"
+  "price": "31,400",
+  "pct": "+1.13",
+  "at": "2026-11-30T16:02:47+09:00"
  },
  "articles": [
   {
@@ -58091,6 +58091,57 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-11-30T15:00:41+09:00"
+  },
+  {
+   "id": "ccbcd33b3fd43c52",
+   "title": "사법 리스크 덜어낸 카카오…지배구조 개편은 곳곳이 '암초'",
+   "outlet": "MTN 머니투데이방송",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjaEVkelZDT0tBbkVab2F1endTWmVWVm03TnpXYVVaWG56MTZ5V0ZFV3Uya1IzY2pSMlZYZFpsMjBNSjRRd1NSaDA2OGNTWVlxZEV6Mk1RTjBBTnJwWTZR?oc=5",
+   "publishedAt": "2026-11-30T15:43:09+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T16:02:44+09:00"
+  },
+  {
+   "id": "ede77dc0949a8f35",
+   "title": "[사법 리스크 던 김범수]① 경영복귀 예고 “과감한 변화”…힘실린 AI 투자",
+   "outlet": "대한경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLSTBPVlRuMkxMdm9PWHhoa0p6aXVUR3NzMXJ2OWpWa3ZQVkloN0VydzUxNTFldDJNQnBUYlRfdms2dmlPN2RTN29uaVkyNlFXaGNVYmJRMFFvYzA0NFFWcWJ5UTgwQ1hXSEZRdmJsN0w2WW8?oc=5",
+   "publishedAt": "2026-11-24T05:40:14+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-11-30T16:02:44+09:00"
   }
  ]
 };
