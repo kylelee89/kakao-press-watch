@@ -1,5 +1,5 @@
 window.KMW_PRICES = {
-  "generatedAt": "2026-12-01T14:05:12+09:00",
+  "generatedAt": "2026-12-01T14:25:59+09:00",
   "baseDate": "2026-08-20",
   "annDate": "2026-08-21",
   "dates": [
@@ -242,11 +242,11 @@ window.KMW_PRICES = {
         22050,
         22400,
         22750,
-        23000
+        23150
       ],
       "base": 21200,
-      "last": 23000,
-      "cumPct": 8.49,
+      "last": 23150,
+      "cumPct": 9.2,
       "annPct": 0.47,
       "error": null
     },
@@ -328,11 +328,11 @@ window.KMW_PRICES = {
         32350,
         34200,
         34350,
-        34300
+        34500
       ],
       "base": 44950,
-      "last": 34300,
-      "cumPct": -23.69,
+      "last": 34500,
+      "cumPct": -23.25,
       "annPct": -5.45,
       "error": null
     },
@@ -414,11 +414,11 @@ window.KMW_PRICES = {
         103800,
         100400,
         103600,
-        95300
+        96000
       ],
       "base": 74700,
-      "last": 95300,
-      "cumPct": 27.58,
+      "last": 96000,
+      "cumPct": 28.51,
       "annPct": -4.55,
       "error": null
     },
@@ -500,11 +500,11 @@ window.KMW_PRICES = {
         13130,
         13430,
         13350,
-        12430
+        12490
       ],
       "base": 8970,
-      "last": 12430,
-      "cumPct": 38.57,
+      "last": 12490,
+      "cumPct": 39.24,
       "annPct": -5.13,
       "error": null
     },
@@ -586,11 +586,11 @@ window.KMW_PRICES = {
         160400,
         164000,
         164400,
-        164100
+        164500
       ],
       "base": 219500,
-      "last": 164100,
-      "cumPct": -25.24,
+      "last": 164500,
+      "cumPct": -25.06,
       "annPct": 1.14,
       "error": null
     },
@@ -672,11 +672,11 @@ window.KMW_PRICES = {
         209500,
         210000,
         208500,
-        205500
+        206000
       ],
       "base": 222500,
-      "last": 205500,
-      "cumPct": -7.64,
+      "last": 206000,
+      "cumPct": -7.42,
       "annPct": -0.22,
       "error": null
     },
@@ -758,11 +758,11 @@ window.KMW_PRICES = {
         186400,
         189400,
         188900,
-        184500
+        185100
       ],
       "base": 220500,
-      "last": 184500,
-      "cumPct": -16.33,
+      "last": 185100,
+      "cumPct": -16.05,
       "annPct": 1.81,
       "error": null
     },
@@ -844,11 +844,11 @@ window.KMW_PRICES = {
         32200,
         32250,
         32000,
-        30550
+        30600
       ],
       "base": 37500,
-      "last": 30550,
-      "cumPct": -18.53,
+      "last": 30600,
+      "cumPct": -18.4,
       "annPct": -1.2,
       "error": null
     },
@@ -930,11 +930,11 @@ window.KMW_PRICES = {
         53100,
         60000,
         64200,
-        65000
+        65400
       ],
       "base": 71900,
-      "last": 65000,
-      "cumPct": -9.6,
+      "last": 65400,
+      "cumPct": -9.04,
       "annPct": 4.59,
       "error": null
     },
@@ -1016,11 +1016,11 @@ window.KMW_PRICES = {
         187900,
         189000,
         190400,
-        182900
+        183700
       ],
       "base": 173400,
-      "last": 182900,
-      "cumPct": 5.48,
+      "last": 183700,
+      "cumPct": 5.94,
       "annPct": -3.17,
       "error": null
     },
@@ -1188,11 +1188,11 @@ window.KMW_PRICES = {
         4711.21,
         4915.68,
         5221.17,
-        5341.36
+        5314.36
       ],
       "base": 6852.58,
-      "last": 5341.36,
-      "cumPct": -22.05,
+      "last": 5314.36,
+      "cumPct": -22.45,
       "annPct": 0.88,
       "error": null
     },
@@ -1274,11 +1274,11 @@ window.KMW_PRICES = {
         655.71,
         708.99,
         736.55,
-        743.59
+        741.24
       ],
       "base": 840.89,
-      "last": 743.59,
-      "cumPct": -11.57,
+      "last": 741.24,
+      "cumPct": -11.85,
       "annPct": -4.63,
       "error": null
     },
@@ -1360,11 +1360,11 @@ window.KMW_PRICES = {
         5045.38,
         5232.88,
         5427.68,
-        5516.32
+        5513.43
       ],
       "base": 6852.58,
-      "last": 5516.32,
-      "cumPct": -19.5,
+      "last": 5513.43,
+      "cumPct": -19.54,
       "annPct": -1.97,
       "error": null
     }
