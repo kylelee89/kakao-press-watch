@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T11:20:05+09:00",
- "runCount": 4978,
+ "generatedAt": "2026-12-01T11:40:46+09:00",
+ "runCount": 4979,
  "price": {
   "price": "31,300",
   "pct": "-0.63",
-  "at": "2026-12-01T11:20:06+09:00"
+  "at": "2026-12-01T11:40:49+09:00"
  },
  "articles": [
   {
@@ -58545,6 +58545,31 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-01T11:20:05+09:00"
+  },
+  {
+   "id": "b8c7ea7360bd1129",
+   "title": "[기자수첩] 김범수 무죄…카카오에 남은 분할 과제",
+   "outlet": "한국금융경제신문",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BQlhhNWpvemRMSnVKNEJrTFI2YnVJMVcybWJsaGEtUS1wQjRvaGN2TW1WNFpHTG42a0NvbUtCMWNueGVLTmkxZVAxd1p5cVRqb1I2WVBJbU9SZHdSNUJKQ1RpTFpBNEgxdGtvM0pNekzSAXBBVV95cUxNQUJYYTVqb3pkTEp1SjRCa0xSNmJ1STFXMm1ibGhhLVEtcEI0b2hjdk1tVjRaR0xuNmtDb21LQjFjbnhlS05pMWVQMXdaeXFUam9SNllQSW1PUmR3UjVCSkNUaUxaQTRIMXRrbzNKTXpM?oc=5",
+   "publishedAt": "2026-12-01T06:52:16+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:과제"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "과제"
+    ]
+   },
+   "firstSeenAt": "2026-12-01T11:40:46+09:00"
   }
  ]
 }
