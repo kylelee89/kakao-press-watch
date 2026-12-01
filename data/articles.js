@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-01T16:50:57+09:00",
- "runCount": 4994,
+ "generatedAt": "2026-12-01T17:11:33+09:00",
+ "runCount": 4995,
  "price": {
   "price": "30,550",
   "pct": "-3.02",
-  "at": "2026-12-01T16:50:59+09:00"
+  "at": "2026-12-01T17:11:33+09:00"
  },
  "articles": [
   {
@@ -58671,6 +58671,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-01T16:30:13+09:00"
+  },
+  {
+   "id": "aae5474c84b29eeb",
+   "title": "[이슈플러스] 카카오모빌리티 美 상장 갈등, 1.5조 국제중재로",
+   "outlet": "DealSite경제TV",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JbDZCZjJPZDNJNDh2U2VGOVVZRmF6blRXb2pSbXR1bXlYR1hYUDkzdUVuY2NlYlh4Rk9femN0SF85ajVvYXpNa3NBYVV1b2lHaEtYa0dn?oc=5",
+   "publishedAt": "2026-11-24T14:50:07+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T17:11:33+09:00"
   }
  ]
 };
