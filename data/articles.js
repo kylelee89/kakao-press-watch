@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-01T15:07:09+09:00",
- "runCount": 4989,
+ "generatedAt": "2026-12-01T15:28:00+09:00",
+ "runCount": 4990,
  "price": {
-  "price": "30,950",
-  "pct": "-1.75",
-  "at": "2026-12-01T15:07:12+09:00"
+  "price": "30,900",
+  "pct": "-1.90",
+  "at": "2026-12-01T15:28:02+09:00"
  },
  "articles": [
   {
@@ -58620,6 +58620,32 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-01T14:46:23+09:00"
+  },
+  {
+   "id": "687dade975e9303d",
+   "title": "[장중수급포착] 카카오뱅크, 기관 12일 연속 순매수행진... 주가 +2.00%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjNzBGU01qTHl4akt2bVIzM0w5ZXFKQjA0QngyVnVRTzU1V0hDakszb3RWb0ptMjluVGxvaHByb3RhNWN5MU1TZkU0NlI4Unh5NjJNanRoaW00bU5n?oc=5",
+   "publishedAt": "2026-11-30T10:18:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T15:28:00+09:00"
   }
  ]
 };
