@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-01T14:25:42+09:00",
- "runCount": 4987,
+ "generatedAt": "2026-12-01T14:46:23+09:00",
+ "runCount": 4988,
  "price": {
-  "price": "30,900",
-  "pct": "-1.90",
-  "at": "2026-12-01T14:25:45+09:00"
+  "price": "31,000",
+  "pct": "-1.59",
+  "at": "2026-12-01T14:46:25+09:00"
  },
  "articles": [
   {
@@ -58591,6 +58591,35 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-01T13:44:13+09:00"
+  },
+  {
+   "id": "056024692520f05a",
+   "title": "'무죄확정' 김범수 경영 복귀 전망…카카오 주가 반등할까",
+   "outlet": "연합인포맥스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3ZkhaTXhDdWdGUG5QNlRLNl84aDhEMjhuQVBiMDZvem9IUEhJTVcwMmh1SWFmbXJYeHJEcXFuVlk1eFFjMFpjdG0yMDNYdVFKWDR4Zi1uQ3BQMmF2bXBJQmZGX1Qyay1DUEFQWEdqZ0s?oc=5",
+   "publishedAt": "2026-12-01T14:29:38+09:00",
+   "tone": "중립",
+   "toneScore": 1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "등락:반등",
+    "수사의문:할까"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [
+     "반등"
+    ],
+    "neg": [
+     "할까"
+    ]
+   },
+   "firstSeenAt": "2026-12-01T14:46:23+09:00"
   }
  ]
 };
