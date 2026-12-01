@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-01T16:09:26+09:00",
- "runCount": 4992,
+ "generatedAt": "2026-12-01T16:30:13+09:00",
+ "runCount": 4993,
  "price": {
-  "price": "30,850",
-  "pct": "-2.06",
-  "at": "2026-12-01T16:09:28+09:00"
+  "price": "30,650",
+  "pct": "-2.70",
+  "at": "2026-12-01T16:30:15+09:00"
  },
  "articles": [
   {
@@ -58646,6 +58646,31 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-01T15:28:00+09:00"
+  },
+  {
+   "id": "ec2294fdcce97f5a",
+   "title": "카카오 주가 전망, 1500억원 자사주 매입·소각에 급등! 3분기 실적·목표주가 확인하고 매수하세요",
+   "outlet": "진해신문",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JcDhLN2E0T2J5bDJDejk5VktLaTNYdkxjSXlKbjgxbmZ2WjktZWxFTVprYUJsZVVMTUlHeVVzM2xzUWNsOWozbkRKZnpvN051Z0xPYldwOW9qc0h1SUVaTi1tWTJYdFlOX3d4LXlaemhQdXZ5VC1hNXExZDA?oc=5",
+   "publishedAt": "2026-11-05T12:02:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "주가/시장반응",
+    "중복상장/주주가치",
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T16:30:13+09:00"
   }
  ]
 };
