@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-02T06:40:21+09:00",
- "runCount": 5011,
+ "generatedAt": "2026-12-02T07:00:50+09:00",
+ "runCount": 5012,
  "price": {
   "price": "30,950",
   "pct": "-1.75",
-  "at": "2026-12-02T06:40:21+09:00"
+  "at": "2026-12-02T07:00:50+09:00"
  },
  "articles": [
   {
@@ -58745,6 +58745,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-02T06:19:54+09:00"
+  },
+  {
+   "id": "288b035706b254a7",
+   "title": "‘모빌리티 상장 갈등’ 카카오, TPG와 1.5조원 국제중재 분쟁 휘말려",
+   "outlet": "한겨레",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51SnhIU1RJNFZsTTYzWVJiZG5wU21qUW9UZUFjQnozRVNIOTNzeHVJUUI2NWVzeEl2RjFKN0lBVmdTeWtKTUR2Xy15THdYc3hlTHRDbHdTN2k4aDJhM05TMg?oc=5",
+   "publishedAt": "2026-11-23T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-02T07:00:50+09:00"
   }
  ]
 };
