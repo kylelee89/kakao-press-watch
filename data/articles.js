@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-01T10:59:28+09:00",
- "runCount": 4977,
+ "generatedAt": "2026-12-01T11:20:05+09:00",
+ "runCount": 4978,
  "price": {
-  "price": "31,250",
-  "pct": "-0.79",
-  "at": "2026-12-01T10:59:30+09:00"
+  "price": "31,300",
+  "pct": "-0.63",
+  "at": "2026-12-01T11:20:06+09:00"
  },
  "articles": [
   {
@@ -58524,6 +58524,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-01T09:36:56+09:00"
+  },
+  {
+   "id": "892347201908c9f4",
+   "title": "엘트리플에이인베스트먼트 등, 카카오게임즈 지분 58.86%로 확대",
+   "outlet": "데이터투자",
+   "outletGroup": "증권투자",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkVEpwdmxhb3c3c2EzcWtreWkzaWRUcm9ncWVoV1FNN1dUYXhlVHpwQlR5OE43SnI5YVdiY1lzalBDVUVxVGdob1hYLWJkdlFTNWZOckJ0Nm5sZUhpSDExdDVPMlhTaWxBXzh4S0pPaDhzT0k?oc=5",
+   "publishedAt": "2026-11-30T17:08:05+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-01T11:20:05+09:00"
   }
  ]
 };
