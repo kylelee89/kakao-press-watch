@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-02T11:47:40+09:00",
- "runCount": 5026,
+ "generatedAt": "2026-12-02T12:08:01+09:00",
+ "runCount": 5027,
  "price": {
-  "price": "31,100",
-  "pct": "+0.32",
-  "at": "2026-12-02T11:47:41+09:00"
+  "price": "31,050",
+  "pct": "+0.16",
+  "at": "2026-12-02T12:08:02+09:00"
  },
  "articles": [
   {
@@ -58766,6 +58766,32 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-02T07:00:50+09:00"
+  },
+  {
+   "id": "80aaa03dc98d9022",
+   "title": "김범수 사법 리스크 털어낸 카카오…AI 전환·경영쇄신 가속화",
+   "outlet": "PRESS9",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ySkd6ZEw3ZWg1eEt3R01YdHJTRmFYMi1CLTg3eHdoSTUya0VMblFyakw5T0daZ2IwSk5OLW1idXFrZnljTG9oXzg4REdady1LSFpKelc2dm5tZk9wd0JHa004b00?oc=5",
+   "publishedAt": "2026-12-02T12:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-02T12:08:01+09:00"
   }
  ]
 };
