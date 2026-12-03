@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-03T17:31:09+09:00",
- "runCount": 5066,
+ "generatedAt": "2026-12-03T17:51:51+09:00",
+ "runCount": 5067,
  "price": {
-  "price": "31,750",
-  "pct": "+1.28",
-  "at": "2026-12-03T17:31:12+09:00"
+  "price": "31,700",
+  "pct": "+1.12",
+  "at": "2026-12-03T17:51:53+09:00"
  },
  "articles": [
   {
@@ -58834,6 +58834,35 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-03T12:21:35+09:00"
+  },
+  {
+   "id": "11bc48c0ffbe617c",
+   "title": "사법리스크 뒤 중재리스크?...카카오 인적분할 변수로 떠오른 ‘1.5조 TPG 중재’ [팩플]",
+   "outlet": "중앙일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wQVhDREFQVFViRC1XSUo3Nktrb1pJMi1DcnBCbHlBU2VHWmw1cHlLWDQyekNVS1puWldFVEptaVZmT1lSZWNTN2VZSmpjMEg4d3NQSnZ3?oc=5",
+   "publishedAt": "2026-12-03T17:30:28+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "물음표:?",
+    "적대어:리스크"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?",
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-03T17:51:51+09:00"
   }
  ]
 }
