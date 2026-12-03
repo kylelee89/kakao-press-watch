@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-03T12:00:51+09:00",
- "runCount": 5050,
+ "generatedAt": "2026-12-03T12:21:35+09:00",
+ "runCount": 5051,
  "price": {
-  "price": "31,600",
-  "pct": "+0.80",
-  "at": "2026-12-03T12:00:53+09:00"
+  "price": "31,550",
+  "pct": "+0.64",
+  "at": "2026-12-03T12:21:38+09:00"
  },
  "articles": [
   {
@@ -58813,6 +58813,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-03T10:16:55+09:00"
+  },
+  {
+   "id": "9b0d1c37a5437ae2",
+   "title": "\"카카오 3분기 영업익, 시장 전망치 밑돌 것… 목표가↓\"-한투",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GbGk1cWNNdUQxRllSbU1Sdnl1dlM1NDdHNWxrVG8zNVdQcU5XMG9mNWw3TUhFZGFVNkFWcmpoTF9IV2FJWWV0UlBJOXoyTlRKb3NabHZjbzhvU1J5S2dkQ1NlQUpLTUZa0gFuQVVfeXFMTTltVUlNU1ZVMWZKZVJ6cTJHMktDOThTOW9YSUNKdGpOUnZueERxMEJHc1hfTDNOX3RvMTdLUF82bVdfSzFLOG1hcnZTOWNWVEFSU1Z0ZTM4TEtmUjhTYkpNX3E0QTBqMTMzX1ZrYXc?oc=5",
+   "publishedAt": "2026-10-21T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-03T12:21:35+09:00"
   }
  ]
 };
