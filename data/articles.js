@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-02T18:22:17+09:00",
- "runCount": 5044,
+ "generatedAt": "2026-12-03T10:16:55+09:00",
+ "runCount": 5045,
  "price": {
-  "price": "31,300",
-  "pct": "+0.97",
-  "at": "2026-12-02T18:22:19+09:00"
+  "price": "31,450",
+  "pct": "+0.32",
+  "at": "2026-12-03T10:16:58+09:00"
  },
  "articles": [
   {
@@ -58792,6 +58792,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-02T12:08:01+09:00"
+  },
+  {
+   "id": "3ffbef7d25562ed6",
+   "title": "고려아연 분쟁에 다시 소환된 카카오…과거 투자 짊어진 카카오X는 달라질까",
+   "outlet": "인베스트조선",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xa0FGLXBKOHdQYzJVNDlkX0lOQ28zRWpUaTRmZFpPZDlKQWFvOFI5NnFaQUJJQkFkZHJpMXFFQTRISENiODJGb3gtOXFNUklNczdfNzI1UUx6cGdfV2gyekpydE1mNDZCa002UXJUcDFYUQ?oc=5",
+   "publishedAt": "2026-12-03T07:00:20+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-03T10:16:55+09:00"
   }
  ]
 };
