@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-04T16:05:51+09:00",
- "runCount": 5084,
+ "generatedAt": "2026-12-04T16:26:27+09:00",
+ "runCount": 5085,
  "price": {
-  "price": "30,650",
-  "pct": "-3.46",
-  "at": "2026-12-04T16:05:53+09:00"
+  "price": "30,550",
+  "pct": "-3.78",
+  "at": "2026-12-04T16:26:28+09:00"
  },
  "articles": [
   {
@@ -58959,6 +58959,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-04T11:38:37+09:00"
+  },
+  {
+   "id": "12aa158d2a6e40d2",
+   "title": "주주보호 위해 자회사 美상장 막은 카카오…1.5조 국제분쟁 역풍",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04WFBSTnBYbkUtYXkyUVlPNTQ1bVhfZ2xQYnNaSkZ5QzFyMVVzOVpPc3ItelFEQ0dTakxLUU9rVUN4UUZKTGpVbElPNjZZTVNjSk4taWUyYTQ3UQ?oc=5",
+   "publishedAt": "2026-12-04T16:13:03+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-04T16:26:27+09:00"
   }
  ]
 };
