@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-04T10:55:05+09:00",
- "runCount": 5069,
+ "generatedAt": "2026-12-04T11:17:42+09:00",
+ "runCount": 5070,
  "price": {
-  "price": "31,300",
-  "pct": "-1.42",
-  "at": "2026-12-04T10:55:19+09:00"
+  "price": "31,250",
+  "pct": "-1.57",
+  "at": "2026-12-04T11:17:44+09:00"
  },
  "articles": [
   {
@@ -58863,6 +58863,77 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-03T17:51:51+09:00"
+  },
+  {
+   "id": "359818bd1fa4d8d4",
+   "title": "카카오 창업자 김범수 선고 임박…1심 무죄 유지? 'AI 승부수' 힘받나",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRFRMZ0JrV0duZndXVmdROGVsbkVlRjZYWGNJdGtvRnpSUHR2MmRJQkZWSXM1U29jQjhSZHNLM0k2N2Q2bTNDWXNpdjBxb3BDWnFleE1fOEREMWhTeXVxeXZsZ2lZOUnSAWxBVV95cUxNdnVwVWFzMHhDWEVrVk9MUWpDOXNvSDhvWjk5VFczRThpZkRsd3RxNVAtVmRfbmUxbERzcWZCWTZnSVZHaEFGZFhqMUdtTkZzWG5fSTlsTjBaMnhPZkhDaERneVE5QjhkclJ5bTA?oc=5",
+   "publishedAt": "2026-11-17T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "회사프레임",
+   "messages": [],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-04T11:17:42+09:00"
+  },
+  {
+   "id": "9b5ed5b49b082e46",
+   "title": "3년 ‘사법 족쇄’ 푼 카카오, 이제 AI와 금융으로 승부해야",
+   "outlet": "이코노미트리뷴",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MYzUxSlNWQmZIZm01dUxpblhiTXhlajdOSTNaNHZhek4wOEFHV0ZWbTNMcVV0VkJJR0tFbFdjeFY3eDN6aDRzaDJzUTZMOXdIQkdMbkhQZnpubmhCZ1ZPMjh1SmhlN0RDeVVGODJyMm1KSGNvLVVr?oc=5",
+   "publishedAt": "2026-11-20T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-04T11:17:42+09:00"
+  },
+  {
+   "id": "c008e13832fbbbec",
+   "title": "카카오, 인적분할 한 달 연기…임시주총 내년 1월로",
+   "outlet": "SBS Biz",
+   "outletGroup": "방송",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52S0ZmYnhnVkRoLXNUMFA4SFI2WkpGemFJamg3LVNPeVJMNG41UlVPNUVYM3dJOUJBMWJ6YmNSY2huUGMwZGJIbENsYTFvV1pXS09qMEg0c1HSAVhBVV95cUxOdktGZmJ4Z1ZEaC1zVDBQOEhSNlpKRnphSWpoNy1TT3lSTDRuNVJVTzVFWDN3STlCQTFiemJjUmNoblBjMGRiSGxDbGExb1daV0tPajBINHNR?oc=5",
+   "publishedAt": "2026-11-05T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-04T11:17:42+09:00"
   }
  ]
 };
