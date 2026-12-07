@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-07T11:49:33+09:00",
- "runCount": 5095,
+ "generatedAt": "2026-12-07T12:10:43+09:00",
+ "runCount": 5096,
  "price": {
-  "price": "31,050",
-  "pct": "+1.97",
-  "at": "2026-12-07T11:49:36+09:00"
+  "price": "31,150",
+  "pct": "+2.30",
+  "at": "2026-12-07T12:10:45+09:00"
  },
  "articles": [
   {
@@ -59278,6 +59278,31 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-07T11:49:33+09:00"
+  },
+  {
+   "id": "ed71b1fda7d1468b",
+   "title": "[특징주] 카카오, 1.5조원 피소에 주가도 '뚝'…장 초반 5% 급락",
+   "outlet": "SR타임스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtaGlOZDhlMkhyVjVheFA0b0F4WG5fdE1na3I0SXdiOUhMZmFKcVRVbHhnXzMxM1k4dVZ4dFVVZHFwQURNQWRWeW1IeG5RZ2JSeHhMVDNHeDRkSFNJM0RfRFZFNUgxdHPSAWtBVV95cUxPN3JpRFA4YV8tMDh2aU9zek53N0hZNi1sQ0lMbTFpX1RUQVc0X3RLcjJGcWdqbXNsM1RxX1M2SzBXdi1MbTBkTjQyU1BObXdqaVVWRmdmOE5tMjFBWERjVHRNT29iNFZtbk5rdw?oc=5",
+   "publishedAt": "2026-11-23T17:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -3.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "등락:뚝"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "뚝"
+    ]
+   },
+   "firstSeenAt": "2026-12-07T12:10:43+09:00"
   }
  ]
 }
