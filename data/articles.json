@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T17:49:06+09:00",
- "runCount": 5089,
+ "generatedAt": "2026-12-07T10:05:17+09:00",
+ "runCount": 5090,
  "price": {
-  "price": "30,550",
-  "pct": "-3.78",
-  "at": "2026-12-04T17:49:08+09:00"
+  "price": "30,900",
+  "pct": "+1.48",
+  "at": "2026-12-07T10:05:34+09:00"
  },
  "articles": [
   {
@@ -59001,6 +59001,233 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-04T17:49:06+09:00"
+  },
+  {
+   "id": "d99e3ef31a2d3bd0",
+   "title": "한화證 “카카오 인적분할, 과거 중복상장 떠올라… 카카오X·카카오AI 주주 이해상충 여지”",
+   "outlet": "팝콘뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzMtb0FZNzBPMnVOT1JyWXUtNzdGd0t0SUZpZmpOb0pOTkNwblVsRlU3TXNVdklOSzV6bjhfZmVnQWp3Q0wtdm9rUzZFWVZyWHN3X3FKZjg4bFF1TlI1R3M0VzBKcWlnc0R2c2tHc9IBckFVX3lxTFBINWRkQjgtY0gzZ2FfcnRwdjgtbDRlbDRRWkdSRmVMaVhMeUVnUk1LMEJqUXZNMjhEeEZmb29SRC1PenJ2QXU4YnRLa05OQWxWbDJDOHdpUDRNeGtWWmNmZ0lxQUVkblM0TEVEM2g4bTNJQQ?oc=5",
+   "publishedAt": "2026-12-07T08:37:25+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "비판프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:중복상장"
+   ],
+   "frames": [
+    "중복상장/주주가치",
+    "AI전략",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "중복상장"
+    ]
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "c0079798d4ea6039",
+   "title": "인적분할 앞둔 카카오, 투자 관련 뒷말 '시끌'",
+   "outlet": "시사저널e",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjQ3JIbTMwMVctQWZUSEVoYnJOUHpabUIwYVdEeDNYT1pMMkZ3UlllWFhqSlF3MngyeUJiS2NkYUc4eFJNWVQzX3pkLWJPem5uMnNFRnNieTB5elA3UFh4RFQ2a2JtNkM3eHd2YTgzRjByUdIBdkFVX3lxTE9xRTRKMWlEZDN6cmNaMGJrZXNlbU5oTVByNHpld2dvNEwzZmkyamZxbklyQUVSdlVyaXBKVW44R2l0b3pzTndsNUlDQ24xMU9rQXFnSDQ4WlhCNzZZSnFjeDZnRXQxaFhkRWQ2TnVETDdXUEdReVE?oc=5",
+   "publishedAt": "2026-11-23T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "362f958bc26c01ce",
+   "title": "카카오, 인적분할 놓고 주주 반발 지속…소통 부재 도마",
+   "outlet": "1코노미뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yaXl2YUQyaG5LTTVwRkI5T295MlZ0ZUtnM0o2RVVPMWVQd3ZpNWVTZG82bk9uRWh2WmRfUVdvVGNOUWtVdUN6NzVsOG5IQVJrRVhQOU5RWFFycDQwTVFaUWpQbFB0NW1LWmdVVV8tZXc?oc=5",
+   "publishedAt": "2026-12-04T18:27:02+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "비판프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:반발"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "반발"
+    ]
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "29da5cb1369b5062",
+   "title": "1.5조원 청구 이면의 '협상 딜레마'…카카오·TPG 중재전과 인적분할 향방",
+   "outlet": "파이낸셜포스트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TOGE3bk5sN1p2WEpmeG5COFJUazdITFE3WHpoZm94N1RMVl80RldhQ3FqS3l5XzJFYUtLNUFpYk5SRnRyMXhvcHFXMlRPd1lTX2cxLUx5RzlGNVZfRVN6Qkx2QU4zNzlkanBqeE8zdVlnNW1U?oc=5",
+   "publishedAt": "2026-12-04T19:53:05+09:00",
+   "tone": "중립",
+   "toneScore": -1.2,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:딜레마"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "딜레마"
+    ]
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "4dce2375111d6d30",
+   "title": "사법리스크 뒤 중재리스크?...카카오 새 악재로 떠오른 ‘1.5조 TPG 중재’ [팩플]",
+   "outlet": "미주중앙일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hWmVzcTVHWnFQdm03RjcxRmNtUEpJdnZLOGxwT3dhaUIySjZGamhudllxU0Y3Wkt1SHIzSmlMNDJRUXNUTUhxazhpdldIUnlwZ1F0RkdMR3hEaXVRVzJlOXd3?oc=5",
+   "publishedAt": "2026-12-03T19:23:00+09:00",
+   "tone": "우려",
+   "toneScore": -4.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "물음표:?",
+    "적대어:리스크",
+    "적대어:악재"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?",
+     "리스크",
+     "악재"
+    ]
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "ed87bc0c7d09e77d",
+   "title": "카카오 \"인적분할 후 자회사 매각 검",
+   "outlet": "이투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vY2wzWDBGUWo1MjhsR0hoRS1aRnBDMjFyWHNGTXF1NnVGbDl6bmZXeGJUWHRYWUdfbjlucDA5QTh3R3J1eVhFZ1poWldPUy1wM0ZnRFpKalpldXpSY1JKeFdTMll3ZUky?oc=5",
+   "publishedAt": "2026-12-05T23:31:08+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "cd7d0f385c16e470",
+   "title": "2대주주 TPG, 카카오에 1.5조 국제소송…인적분할 여파는?",
+   "outlet": "파이낸셜리뷰",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZzh5aHZIM2g0TTlEbVEyaENvSG5ZUC01b1pGZ1lsQk4zdC1Ta0RfQjlVWkhsUldLUlNYY000NDBOeHdSU3ZaV3U4ZmZRUkhjWkZacm9aQkxiQ2ZrdllNSG1TRnZuZE9PTUtZNl9wZGJ2Tlgx?oc=5",
+   "publishedAt": "2026-11-23T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "d4b67ec61e2767d2",
+   "title": "내년 둘로 나뉘는 카카오…AI 수익화·계열사 투자 성과 시험대",
+   "outlet": "쿠키뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qRXpTNEctU0xyZE1TUTVsd0o2Rm1MRGxmNTB0VTZlMS1xYWxxbUMxQ0tKd3lUSG5KcnJ6QVJ6RmNRSmx2RkFoVm02Z0VIWWh2TjNLSU5OMk9OQjdwNlNPVENHNA?oc=5",
+   "publishedAt": "2026-12-06T06:00:04+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
+  },
+  {
+   "id": "53df238fe35f17f8",
+   "title": "카카오, ‘카나나 스페이스’·‘톡톡박사’ 연내 동시 출격… “AI로 돈 버는 수익화 모델 ‘시험대’”",
+   "outlet": "CEO스코어데일리",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56N2pyR2lNZG5pSVpUeDRkZ2tKY0ZaZlFHcEFNNWVGYkMtS2xHaEVtcFF2a0VBcWM0ZkdRZ3VCNFllSnRMQ3ptM3RaTWFCMGhncWxtZndmMUxCajdIMzRsZG9YSFllWHpS?oc=5",
+   "publishedAt": "2026-12-06T07:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T10:05:17+09:00"
   }
  ]
 }
