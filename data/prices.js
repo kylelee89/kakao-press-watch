@@ -1,5 +1,5 @@
 window.KMW_PRICES = {
-  "generatedAt": "2026-12-07T17:00:41+09:00",
+  "generatedAt": "2026-12-07T17:21:19+09:00",
   "baseDate": "2026-08-20",
   "annDate": "2026-08-21",
   "dates": [
@@ -344,11 +344,11 @@ window.KMW_PRICES = {
         34750,
         36250,
         33850,
-        34450
+        34300
       ],
       "base": 44950,
-      "last": 34450,
-      "cumPct": -23.36,
+      "last": 34300,
+      "cumPct": -23.69,
       "annPct": -5.45,
       "error": null
     },
@@ -524,11 +524,11 @@ window.KMW_PRICES = {
         11930,
         12200,
         11790,
-        12200
+        12250
       ],
       "base": 8970,
-      "last": 12200,
-      "cumPct": 36.01,
+      "last": 12250,
+      "cumPct": 36.57,
       "annPct": -5.13,
       "error": null
     },
@@ -884,11 +884,11 @@ window.KMW_PRICES = {
         31100,
         31450,
         30750,
-        31200
+        31250
       ],
       "base": 37500,
-      "last": 31200,
-      "cumPct": -16.8,
+      "last": 31250,
+      "cumPct": -16.67,
       "annPct": -1.2,
       "error": null
     },
@@ -974,11 +974,11 @@ window.KMW_PRICES = {
         62200,
         67400,
         64200,
-        62600
+        62400
       ],
       "base": 71900,
-      "last": 62600,
-      "cumPct": -12.93,
+      "last": 62400,
+      "cumPct": -13.21,
       "annPct": 4.59,
       "error": null
     },
@@ -1064,11 +1064,11 @@ window.KMW_PRICES = {
         184900,
         181500,
         176700,
-        173500
+        173400
       ],
       "base": 173400,
-      "last": 173500,
-      "cumPct": 0.06,
+      "last": 173400,
+      "cumPct": 0.0,
       "annPct": -3.17,
       "error": null
     },
@@ -1154,11 +1154,11 @@ window.KMW_PRICES = {
         31900,
         32800,
         31400,
-        31800
+        31850
       ],
       "base": 32050,
-      "last": 31800,
-      "cumPct": -0.78,
+      "last": 31850,
+      "cumPct": -0.62,
       "annPct": 0.47,
       "error": null
     },
@@ -1424,11 +1424,11 @@ window.KMW_PRICES = {
         5644.11,
         5735.65,
         5425.69,
-        5512.32
+        5511.08
       ],
       "base": 6852.58,
-      "last": 5512.32,
-      "cumPct": -19.56,
+      "last": 5511.08,
+      "cumPct": -19.58,
       "annPct": -1.97,
       "error": null
     }
