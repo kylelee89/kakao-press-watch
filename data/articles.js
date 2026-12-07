@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-07T16:19:03+09:00",
- "runCount": 5108,
+ "generatedAt": "2026-12-07T16:39:44+09:00",
+ "runCount": 5109,
  "price": {
-  "price": "30,900",
-  "pct": "+1.48",
-  "at": "2026-12-07T16:19:06+09:00"
+  "price": "30,950",
+  "pct": "+1.64",
+  "at": "2026-12-07T16:39:47+09:00"
  },
  "articles": [
   {
@@ -59324,6 +59324,52 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-07T16:19:03+09:00"
+  },
+  {
+   "id": "efdd0b6d358c8486",
+   "title": "[장중수급포착] 카카오페이, 기관 5일 연속 순매수행진... 주가 +1.64%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zX0NDNEdPazlKWTltOVRYUXpsOVRTcjhYSHNKQ2w0UEpTbFVmZ3dMQnFMV09tV1E5SDE5S05ULXN6U3NmYllnT216dnAybklTVDdOeXFXY0VIQXUx?oc=5",
+   "publishedAt": "2026-12-07T10:15:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T16:39:44+09:00"
+  },
+  {
+   "id": "78cb500829741d69",
+   "title": "카카오, '모두의 AI' 연내 출시...월 이용자 500만명 목표",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMbEZ4Z2tWRzB3UGY0OTVHLXBMRFNjeHJzZlZYUVZDTUUzaWVBa1NZX1M2eHlhX3ZKZ1RKYWtlWDFaVktEeHRtT1B1cnZRWTlLUDFmVDVOc2pCSTBY?oc=5",
+   "publishedAt": "2026-10-14T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T16:39:44+09:00"
   }
  ]
 };
