@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-07T15:58:20+09:00",
- "runCount": 5107,
+ "generatedAt": "2026-12-07T16:19:03+09:00",
+ "runCount": 5108,
  "price": {
-  "price": "30,850",
-  "pct": "+1.31",
-  "at": "2026-12-07T15:58:22+09:00"
+  "price": "30,900",
+  "pct": "+1.48",
+  "at": "2026-12-07T16:19:06+09:00"
  },
  "articles": [
   {
@@ -59303,6 +59303,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-07T12:10:43+09:00"
+  },
+  {
+   "id": "481bc253c6a54397",
+   "title": "'3년 사법 족쇄' 벗은 카카오…AI 플랫폼 전환 속도 낸다",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pSEIweXREZElLMG9sZkg1RnR5SmY2TWZiVWNncHh0UW4ycVliZk5IUTFLMVEybHpOcXFCSkFWR05lSmhKZXdPa1V3Ym5VRkl5eFNobVRDOGxPZw?oc=5",
+   "publishedAt": "2026-12-07T16:05:10+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-07T16:19:03+09:00"
   }
  ]
 };
