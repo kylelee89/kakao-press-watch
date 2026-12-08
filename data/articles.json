@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T18:09:55+09:00",
- "runCount": 5137,
+ "generatedAt": "2026-12-08T18:30:32+09:00",
+ "runCount": 5138,
  "price": {
-  "price": "31,250",
-  "pct": "+1.30",
-  "at": "2026-12-08T18:09:58+09:00"
+  "price": "31,200",
+  "pct": "+1.13",
+  "at": "2026-12-08T18:30:33+09:00"
  },
  "articles": [
   {
@@ -60581,6 +60581,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T18:09:55+09:00"
+  },
+  {
+   "id": "b9dfea0cc80044e1",
+   "title": "카카오 인적분할 또 한 달 연기…'AI·투자 분리' 기업가치 재평가도 늦춰져",
+   "outlet": "팝콘뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ydi10cjhVZU1JNG52SFpqaUp5YXBDNTBza1E0eExjRjlQVlVtWkN5Yl9lMHJKamdxcUI0ZnBQRXFidm9rbUhfRTk1TDBOODFoZnZJM3BoNWQ1NjBhcExvNk02VkdITjJwMVZpQmhka9IBckFVX3lxTE5QRElVN3MydWRZNDlucGh1ejJ4VjFPY08zZG5RMTgwSE43UmZpVEg0M0NpaURoVzlpYzZPY0gtXzZ3NzBLeHpPZEI2ek1Na0lLczZ2R0JLVTZEMnhRV0Vwbl9oVkNCX0VqSzkyYktBVGR0dw?oc=5",
+   "publishedAt": "2026-12-08T18:04:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "회사프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T18:30:32+09:00"
   }
  ]
 }
