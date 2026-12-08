@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T18:51:06+09:00",
- "runCount": 5139,
+ "generatedAt": "2026-12-08T19:11:42+09:00",
+ "runCount": 5140,
  "price": {
-  "price": "31,200",
-  "pct": "+1.13",
-  "at": "2026-12-08T18:51:08+09:00"
+  "price": "31,100",
+  "pct": "+0.81",
+  "at": "2026-12-08T19:11:42+09:00"
  },
  "articles": [
   {
@@ -60627,6 +60627,58 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T18:51:06+09:00"
+  },
+  {
+   "id": "3223033a0ea8cdeb",
+   "title": "인적분할 또 연기한 카카오",
+   "outlet": "대한경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUDYwVlc2Z3BRS3JjT1JMUzRZdkVOV1ZhdjhGdUVWNnpyeVgwNkxheThOYWk3T192WjdpV0NHRTdJSWZoSkxWaGFLeGx6aEU0aktzNVVHdkl5MkRBVUMzTnRGX3ROTmtSbzdLektCSDgxelU?oc=5",
+   "publishedAt": "2026-12-08T18:24:22+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T19:11:42+09:00"
+  },
+  {
+   "id": "998e96a36553c8a8",
+   "title": "TPG리스크 현실화?…카모 지배력 잃은 카카오, 인적분할 암초[팩플]",
+   "outlet": "중앙일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41ZGN2TlMyLXZaYkNQcFdIVTBXVVFsTHJhVXpRMTdjSGdQREM0SjF0TkRwNHNwNXEtdGh1VlIyY3doSGVxZGhQMUdnT2FNb0ZDNTZtLVB3?oc=5",
+   "publishedAt": "2026-12-08T18:56:34+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "물음표:?",
+    "적대어:리스크"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?",
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-08T19:11:42+09:00"
   }
  ]
 };
