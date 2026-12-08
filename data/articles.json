@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T15:44:41+09:00",
- "runCount": 5130,
+ "generatedAt": "2026-12-08T16:05:20+09:00",
+ "runCount": 5131,
  "price": {
-  "price": "31,250",
-  "pct": "+1.30",
-  "at": "2026-12-08T15:44:44+09:00"
+  "price": "31,200",
+  "pct": "+1.13",
+  "at": "2026-12-08T16:05:23+09:00"
  },
  "articles": [
   {
@@ -59940,6 +59940,153 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T15:44:41+09:00"
+  },
+  {
+   "id": "17e355b0869292b1",
+   "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+   "outlet": "매일경제 마켓",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBjbHZaVUozWEVsZEQtdDViTFVoZlBrSjMwYzFyYUdsQnZNNE44VmNxRHplbHVIdGlFQkRldGJqLVFUTGZ4NDNoMHFDTVZ3dFE?oc=5",
+   "publishedAt": "2026-12-08T15:45:45+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:05:20+09:00"
+  },
+  {
+   "id": "87013a96cbdb9f06",
+   "title": "카카오 인적분할 또 연기…내년 3월 출범·카카오AI 비중 확대",
+   "outlet": "쿠키뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBka1pMeDAtNkNMNElyV2JDZ3BNb1Y1c005MG1tYnVRWnpuZXZGYzR0YXVxTk44SmI2LUJlVU1UdTZ5NmdkVzBWamF4aTlJTFQ3WUhLZTBvVjM5SkFyVFNSLVZRbw?oc=5",
+   "publishedAt": "2026-12-08T15:30:29+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:05:20+09:00"
+  },
+  {
+   "id": "b6d56299b150c990",
+   "title": "카카오 인적분할 또 한달 연기…카카오모빌리티 연결 제외 전망",
+   "outlet": "이데일리",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZGVEVmJSbmtWOW5Fc3V0VDd6bEVuQVBIQTdwUmhJdGJTZ0NFR25zaXAxMFcxMEZsTmlXOFU2TDlwVTNmOHR6WVB5MmNkMHBhXzdIaktaT1ZXSGFsYmJnOHgxY3o1SzNjdHROZE1QLTFWV1VSRV92NUtpWlpPcF9ERQ?oc=5",
+   "publishedAt": "2026-12-08T15:48:57+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:05:20+09:00"
+  },
+  {
+   "id": "59113750938f0ccf",
+   "title": "재상장 심사에 발목 잡힌 카카오 인적분할…일정 또 한 달 순연",
+   "outlet": "아주경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wRkt5QnFNSmpQYXBrUzhfZWJ6VHdqQWFjYlB2UTZuVDFUVzlULTFCUUNuMy05OGRIeVVvbWd2NVlxUzc5dkdsNWY3ckJ6MXBSWmlHQ0Z6YmxEQdIBWEFVX3lxTE5GN3pFeGIwbFk2aE1IOGRUVXlQQU9OM3M0Y3dpb3dXSkpjaktVb1VxbTdvRkpWa0JxeHdMLVVubWNyVHJJZFhSY2N1b0RIOGpBZjd3alZoekc?oc=5",
+   "publishedAt": "2026-12-08T15:53:13+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [
+    "적대어:발목"
+   ],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "발목"
+    ]
+   },
+   "firstSeenAt": "2026-12-08T16:05:20+09:00"
+  },
+  {
+   "id": "077bae2bd4d15bd6",
+   "title": "카카오, 인적분할 또 연기…계열사 재편도 순연",
+   "outlet": "디지털투데이",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeDBQdnZjZTRvUzR4cEV2MHdjbDlmVm0tdFFFY1VCQXJ0cW5CazFVUG1KMUNUc2VLUldBcl8yNkZjWmVRa3pIVHA1TnFUZjZTTXQ5ZmpYMmc1RmlmTGVCdUlpUlN2QXhjTWpKRGdhaDltWTQ?oc=5",
+   "publishedAt": "2026-12-08T15:47:36+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:05:20+09:00"
+  },
+  {
+   "id": "def7abf4dd7a16bf",
+   "title": "카카오, 인적분할 내년 3월로 또 연기…모빌리티 연결 제외 추진",
+   "outlet": "KB Think",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yNFRtSlpqUGhHYmYtV3JkeTY2eDBVSXU3bzROcEhLZHRVa203Unp6b29KOThBczJyTVRqekxweXJoNDNnbkh0UFB5ejdnRDd6a3BHTDV0VjJwbml4emdwaXRNLXV3WTZEem1PZGxRa0diQQ?oc=5",
+   "publishedAt": "2026-12-08T15:49:50+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:05:20+09:00"
   }
  ]
 }
