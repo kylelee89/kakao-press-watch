@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T14:42:25+09:00",
- "runCount": 5127,
+ "generatedAt": "2026-12-08T15:03:12+09:00",
+ "runCount": 5128,
  "price": {
-  "price": "31,200",
-  "pct": "+1.13",
-  "at": "2026-12-08T14:42:28+09:00"
+  "price": "31,175",
+  "pct": "+1.05",
+  "at": "2026-12-08T15:03:14+09:00"
  },
  "articles": [
   {
@@ -59603,6 +59603,77 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-08T14:42:25+09:00"
+  },
+  {
+   "id": "0f6b7bd7015d9f21",
+   "title": "카카오, 인적분할 내년 3월로 또 연기…\"재상장 추가 심사 필요\"",
+   "outlet": "연합뉴스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KOGZfRzJUUDMyaG43Q2J1elhFczVBeUR1T01yQXBmcWF1VmlBQkFta3hBYzF0ZTRVQWFKeHA5SFIybTlXNFV2dWpyVE1UaWFXdHlEU0lYenprZmPSAWBBVV95cUxOQ21vcjMzVkd6UkFNdzlpMF9JM3kyREwwOGNBVDRjS3U0WWE2THRHOTZpQTRSZE9fbDhjemRsam5PNDl4Wk1wOHRnNXNtbV80bm9JeTREMWZIMmFWQ0h4Wm8?oc=5",
+   "publishedAt": "2026-12-08T14:48:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T15:03:12+09:00"
+  },
+  {
+   "id": "805f6f68c3fa936e",
+   "title": "카카오 인적분할 또 연기…내년 3월로 변경",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1haWFUSHRPYVFxVzJYTUVmZ0JNZHR4aW9XMjNKV2UyM3MxYnhGZDh3Ry11VkJ1dDZuYllSOHZ2bll6LWFSSnR5SWVqdm43TnFoYjM1cTNRYnRBdw?oc=5",
+   "publishedAt": "2026-12-08T14:32:25+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T15:03:12+09:00"
+  },
+  {
+   "id": "0d24c9ba74616f08",
+   "title": "카카오, '인적분할' 일정 또 밀렸다...내년 3월1일로 연기",
+   "outlet": "테크M",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Sk03WnV0NnFHTUJPUzJTdndWd0FYZVVTU1ZURnlZdzhDYnNzZWhxS0JGVnZMN2lZa2gwUE56S2dkVzZVbHZUQ0hTNmF6NHZ2X09PTlg0LWxKemh6VEJQOHRCWlhaQdIBakFVX3lxTE5ZbmZHc1VoOWlhV08zV2hJNDdQM0VlX0VLeXBsZ1JiWS16TFZyYjFTdnp5a1FIY2JQWXFrMUN3dFlPdHh2cGxxMGNNdDZSTElveVFDWmFQSTdxbXpLME9iVml1V3ZTMGpHSkE?oc=5",
+   "publishedAt": "2026-12-08T14:48:44+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T15:03:12+09:00"
   }
  ]
 };
