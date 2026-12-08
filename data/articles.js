@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T13:40:45+09:00",
- "runCount": 5124,
+ "generatedAt": "2026-12-08T14:01:11+09:00",
+ "runCount": 5125,
  "price": {
   "price": "31,050",
   "pct": "+0.65",
-  "at": "2026-12-08T13:40:46+09:00"
+  "at": "2026-12-08T14:01:12+09:00"
  },
  "articles": [
   {
@@ -59416,6 +59416,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T11:58:17+09:00"
+  },
+  {
+   "id": "fd18eaebccb9cd45",
+   "title": "[속보] 카카오 인적분할, 내년 3월로 한 달 연기",
+   "outlet": "뉴스1",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0cGJKaU1CbUNfaE5RWldXYjlMQmdxY0tNUVZRVDlKZld6UFJiTHhlb3VNam1FWm1TWmVaaHE2U1dldDRqZlhod3hIWlBYekgyNERvdmlzUnBGQm5DX0tBQlRGbWRzZXpO?oc=5",
+   "publishedAt": "2026-12-08T13:57:06+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:01:11+09:00"
   }
  ]
 };
