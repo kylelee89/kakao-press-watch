@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T21:35:10+09:00",
- "runCount": 5147,
+ "generatedAt": "2026-12-08T21:55:36+09:00",
+ "runCount": 5148,
  "price": {
   "price": "31,100",
   "pct": "+0.81",
-  "at": "2026-12-08T21:35:11+09:00"
+  "at": "2026-12-08T21:55:37+09:00"
  },
  "articles": [
   {
@@ -60726,6 +60726,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T20:13:14+09:00"
+  },
+  {
+   "id": "0e0586bce6fd7c31",
+   "title": "김도영의 카카오X, 출범 전 모빌리티 '지배력'부터 내려놓는다",
+   "outlet": "더 이코노미",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZC1CTnA2eDdnQWFHYmRrVWNfWm5QVjV5VWM1UGppV1VCRWVwc3JsX2NTdFphUy0yM29rWURBN0NfU0hHZmJXamNWd3NBN0V2bUFqRUpYSk5ZdS1hSUlNUV9rVy10eWp4eWlkQlYzYw?oc=5",
+   "publishedAt": "2026-12-08T21:42:56+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "경영진 내정(정신아/김도영)"
+   ],
+   "signals": [],
+   "frames": [
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T21:55:36+09:00"
   }
  ]
 }
