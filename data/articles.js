@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T16:46:50+09:00",
- "runCount": 5133,
+ "generatedAt": "2026-12-08T17:07:36+09:00",
+ "runCount": 5134,
  "price": {
-  "price": "31,200",
-  "pct": "+1.13",
-  "at": "2026-12-08T16:46:53+09:00"
+  "price": "31,150",
+  "pct": "+0.97",
+  "at": "2026-12-08T17:07:39+09:00"
  },
  "articles": [
   {
@@ -60395,6 +60395,100 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "097968a9e4431e92",
+   "title": "카카오, 인적분할 일정 또 연기…내년 3월 1일 예정",
+   "outlet": "매일일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92T1cxeVpFd3lLZl9vLXkwSDk1c2xGWnRNNlVpV0plS2c1WVNOQlFRZ08zcVJxaVhIYWpyb1UwS3hzZDM3OTZVeXZGaU9ZeVZmM3FmTUVnR2E2a1lxRmxTUjFkaGI?oc=5",
+   "publishedAt": "2026-12-08T16:54:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T17:07:36+09:00"
+  },
+  {
+   "id": "61d1e80e244b7e06",
+   "title": "카카오 인적분할 또 한 달 연기…분할기일 내년 3월 1일로",
+   "outlet": "아시아투데이",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FWE9QOF9JaFJ5OVo1NjA2UDFzRHE5UkJhU0dtMlYxOE1MMzdNTjZDZFhsMmtrU3Y0Sk54UVg2OWJMTjR1emVtbXdaMWFmQndFY1NyUXRFSkdIQU1YS1VLd1lDY2RndVpqUElfaldn?oc=5",
+   "publishedAt": "2026-12-08T16:53:12+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T17:07:36+09:00"
+  },
+  {
+   "id": "b8a0e6a0f43a28bc",
+   "title": "카카오, 인적분할 또다시 연기…내년 3월로 늦춰",
+   "outlet": "마이데일리",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MN2g0ZDg5a3pmbG5xc2loTXlNTmdmRmZhS2hvNkIxdFdheFlvX2l0bXpvOHdwTGF6QmJhZkpHWGF2Zi1KOGJMaEJNbTRveWRnRzZNUmk1RHZReE5Vd1ZRYg?oc=5",
+   "publishedAt": "2026-12-08T16:50:17+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T17:07:36+09:00"
+  },
+  {
+   "id": "d70eb4d3655b9d08",
+   "title": "카카오 인적분할 3월로 연기... \"재상장 예비심사 일정 추가\"",
+   "outlet": "한국일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaEdpYnpNWHpYZGZteFhqUlBwQ05kclIzWlp0Ykx1cmliODgyd0VuQjFYeVZVRjR2X3NkdkNhUm5SQzZScHZJZ2pBN3BKQ09PbzN2TEx1ZV9rZzJUVWFvLWpOYm16MGw2WDVHeWJrdlh4djBFZmdzNXozck9NX2sxTWh2S0RBa0laQVVscEtjRWbSAXNBVV95cUxQcjd2OE80UUVmZV9WeVB3V1FHMkZURllWbVV4STdMTlZEclc2YktsWmlBdlRoQ01KRTFhelhYdWlrdzgyOGhRc1M2Ulo2dU0zX2MxX3V2clNHUVczQ01qdU9ybk9Yd2hvSnp5ZFRFVFFVaUhz?oc=5",
+   "publishedAt": "2026-12-08T15:13:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T17:07:36+09:00"
   }
  ]
 };
