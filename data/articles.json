@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T21:55:36+09:00",
- "runCount": 5148,
+ "generatedAt": "2026-12-09T06:16:06+09:00",
+ "runCount": 5149,
  "price": {
   "price": "31,100",
   "pct": "+0.81",
-  "at": "2026-12-08T21:55:37+09:00"
+  "at": "2026-12-09T06:16:07+09:00"
  },
  "articles": [
   {
@@ -60749,6 +60749,98 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T21:55:36+09:00"
+  },
+  {
+   "id": "259d42502bb4fb97",
+   "title": "카카오, 인적분할 3월로 재연기…카카오모빌리티는 연결 제외 전망",
+   "outlet": "블로터",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SGZTNldpeEtBUWtRVXhIWUZIenl0NFBKYU9WNzBWYXBXUDdjVnBkbl9JLXRiNUwwM0hJV29fLVpHTEc2RjdxMDZJcWNTZUxRdVRnQ1pRVzVUenVoWGVTZ0tNVlYtWU9Q0gFsQVVfeXFMT1FrUEJhdFg4UEMwOG90V3B2XzJMbTVYbEkzd2lreTNpakNWR3NKT25ULTgyUEtYRDZmSWR1SjE3eE94dmkzWUlyVHpWaThvTHVSSHRQNkxZX3FELUlqSmdrZFlqT2FRRXZxNlE0?oc=5",
+   "publishedAt": "2026-12-08T22:58:04+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T06:16:06+09:00"
+  },
+  {
+   "id": "7c18bc872a72fca8",
+   "title": "카카오, 인적분할 또 연기… 내년 3월 신설법인 출범",
+   "outlet": "www.dt.co.kr",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95R09nOVdkX1Y1OGg1ckZubjVMM1hEMHE3Q2x1NjVzdFR4QlNERjA5Wkg0UG82SHVNUkF4anRNNm8ydWtfWmR4T1Rxc3BnQQ?oc=5",
+   "publishedAt": "2026-12-08T18:32:07+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T06:16:06+09:00"
+  },
+  {
+   "id": "29c4827a3007522f",
+   "title": "카카오, 인적 분할 또 연기…모빌리티 연결 제외 가능성도",
+   "outlet": "민주신문",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiYnNKcDJaLWg4S295ZTFOT2VOcDhkOGpSd3o5YVNuYzlyNmx5djNTUktuaENpeW1nNTVpVEhUcTNOWERkVW5rMGpmTl9EUTNyNENidFVJSUxyaHpENHZ3X0RVdW80eXI10gFrQVVfeXFMTUEtVTlKQmVPMGxBQV9qTWdCRkIzR21sa1dUSnp0Ym9UTXFMdHRZdU1RUmZTajdGd2RTbUpqR1VuQ2J6cWZid0lHXzFESC1IWkdaSC1lbU5seFZGZDBmemdtTkFscVBtQkFHTXc?oc=5",
+   "publishedAt": "2026-12-08T16:53:32+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T06:16:06+09:00"
+  },
+  {
+   "id": "a806054de5623ad8",
+   "title": "카카오, 인적분할 내년 3월로 또 연기…모빌리티 연결 대상서 제외",
+   "outlet": "서울경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ybm5LMWc3S2hES0ZFLS15Y0UtTHd6dk9HWWluNEs0LXhjdUhyeWs1alJFcUNzOWdqQVlnUkVvdjZuMlo4cTkwSFFtNjU2S2c1b2fSAVNBVV95cUxQb01hSElwMkxZZTQyTmgxaGRGd20wRUhGd0hRUExvUVdUSkZXVXpDQ0xzeXBvUUZhODJoSWhOSVdxYTlnSEkxa1c0Sm54VmczYnN3UQ?oc=5",
+   "publishedAt": "2026-12-08T15:06:12+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T06:16:06+09:00"
   }
  ]
 }
