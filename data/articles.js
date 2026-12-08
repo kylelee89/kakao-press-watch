@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T17:07:36+09:00",
- "runCount": 5134,
+ "generatedAt": "2026-12-08T17:28:21+09:00",
+ "runCount": 5135,
  "price": {
-  "price": "31,150",
-  "pct": "+0.97",
-  "at": "2026-12-08T17:07:39+09:00"
+  "price": "31,200",
+  "pct": "+1.13",
+  "at": "2026-12-08T17:28:23+09:00"
  },
  "articles": [
   {
@@ -60489,6 +60489,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T17:07:36+09:00"
+  },
+  {
+   "id": "bfcc225f4930fe64",
+   "title": "카카오 인적분할 두 번째 연기…내년 3월 1일로",
+   "outlet": "데일리안",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zS1ZHd2FWbE56ZHZLNnVGbWYtWTJfeWRGU1lFQjc4RFY3THFVeVRYT2ZvcjZCUlRRaU1jMThPYVZQcGFzQVA4OFpRcDN2ME5oWGNlaXBCMA?oc=5",
+   "publishedAt": "2026-12-08T17:26:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T17:28:21+09:00"
   }
  ]
 };
