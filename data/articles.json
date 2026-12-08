@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T17:28:21+09:00",
- "runCount": 5135,
+ "generatedAt": "2026-12-08T17:49:19+09:00",
+ "runCount": 5136,
  "price": {
-  "price": "31,200",
-  "pct": "+1.13",
-  "at": "2026-12-08T17:28:23+09:00"
+  "price": "31,150",
+  "pct": "+0.97",
+  "at": "2026-12-08T17:49:20+09:00"
  },
  "articles": [
   {
@@ -60512,6 +60512,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T17:28:21+09:00"
+  },
+  {
+   "id": "458fa015373710bc",
+   "title": "또 미뤄진 카카오 인적 분할···내년 3월 목표로 조정",
+   "outlet": "서울파이낸스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZeEZTd1ZHSExkTjMzYUlfSzJmc19MNkIyN29FZElFWVl0cnZvcW9BUk00ZW1Xcnp4M3VxZDI5VGEtSVJQMmlZS0UwN2xzckEzZVI1aE56OTE3cjQ5OEJYWEZXdjZVVktta0E?oc=5",
+   "publishedAt": "2026-12-08T17:10:46+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T17:49:19+09:00"
   }
  ]
 }
