@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T19:52:39+09:00",
- "runCount": 5142,
+ "generatedAt": "2026-12-08T20:13:14+09:00",
+ "runCount": 5143,
  "price": {
-  "price": "31,150",
-  "pct": "+0.97",
-  "at": "2026-12-08T19:52:40+09:00"
+  "price": "31,100",
+  "pct": "+0.81",
+  "at": "2026-12-08T20:13:15+09:00"
  },
  "articles": [
   {
@@ -60702,6 +60702,30 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T19:32:08+09:00"
+  },
+  {
+   "id": "1edf9163e4ef1404",
+   "title": "카카오, 인적분할 기일 2027년 3월 1일로 추가 연기",
+   "outlet": "데일리바이트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY3g4WGp2VGdZZENtbmRZcnRjaU42VnFsVnRwZUxTYVl5bHRKQUxIRFVXWUNnaV9JWFdrN2I2c2tQVDh4RFlDWkJMcU1kSkU3d1A3V2wtZy1YLXBpLVlYRUg3dGpyOFoxZUEwMS13QzlrM0NRTG1GTWVCbkJjdDlTeXM0RUctYzJObV9IeDBWWVl2WGE2WGc?oc=5",
+   "publishedAt": "2026-12-08T14:48:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T20:13:14+09:00"
   }
  ]
 };
