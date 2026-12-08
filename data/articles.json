@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T17:49:19+09:00",
- "runCount": 5136,
+ "generatedAt": "2026-12-08T18:09:55+09:00",
+ "runCount": 5137,
  "price": {
-  "price": "31,150",
-  "pct": "+0.97",
-  "at": "2026-12-08T17:49:20+09:00"
+  "price": "31,250",
+  "pct": "+1.30",
+  "at": "2026-12-08T18:09:58+09:00"
  },
  "articles": [
   {
@@ -60535,6 +60535,52 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T17:49:19+09:00"
+  },
+  {
+   "id": "c5cf2506c40a543c",
+   "title": "카카오, 인적분할 내년 3월로 재연기…카카오AI 배정 비율 38.87%로",
+   "outlet": "인더스트리뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RYlpxVnBtVEZNU3NjV0Z5Z2ptMVAyLXpKUDFYTENKdklQcEdHUm1KOWw0MTMxZS1hS2ZYOFY0ejAwaF90eXI2aXhGTjdRYnUwakJUcnZacEpLVGxXOEgyWHN1RE13U3U0ZUpONktJZ1pKZw?oc=5",
+   "publishedAt": "2026-12-08T17:22:45+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T18:09:55+09:00"
+  },
+  {
+   "id": "b1dc558825146f35",
+   "title": "카카오, 인적분할 두 번째 연기…꼬이는 사업 재편",
+   "outlet": "SBS Biz",
+   "outletGroup": "방송",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MSEpIX0VjdG5qM3VGU0E4ZkFscDJkNGM3WUx4QllhU3V3TUJaeWJVQ0h2Q2NfWUUzTTRLTGowU2gxd2FKcWx4N0RfZWl0enFkSHVZ0gFYQVVfeXFMUHlZQTZWMjFUNk1iVlp6YzNUQmJRSmtWUFhWTjFnU3pCYmVOY0t4WjM2cmJaUlY1MVdsaUZHNnBFV0wwekMwZ2RwZDJ4MnBia25wMi1mSkVQRQ?oc=5",
+   "publishedAt": "2026-12-08T15:03:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T18:09:55+09:00"
   }
  ]
 }
