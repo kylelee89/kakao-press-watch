@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T14:21:43+09:00",
- "runCount": 5126,
+ "generatedAt": "2026-12-08T14:42:25+09:00",
+ "runCount": 5127,
  "price": {
-  "price": "31,050",
-  "pct": "+0.65",
-  "at": "2026-12-08T14:21:46+09:00"
+  "price": "31,200",
+  "pct": "+1.13",
+  "at": "2026-12-08T14:42:28+09:00"
  },
  "articles": [
   {
@@ -59460,6 +59460,149 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T14:21:43+09:00"
+  },
+  {
+   "id": "31db94049c0f92a5",
+   "title": "카카오 인적분할 또 연기…내년 3월로",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nN2xJa0JaWWFDOXBCTUwzWlNzZzlncHhTYjJVZVJFWWw5VkpNbDdTTVNtM0plQkhTbG1qa0h1Z0ZSMjBoZVhPUmltNVNsQllzRmZxbVI2SzFfdVkw?oc=5",
+   "publishedAt": "2026-12-08T14:20:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:42:25+09:00"
+  },
+  {
+   "id": "25d7f58ece494afe",
+   "title": "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로",
+   "outlet": "전자신문",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lb21DNlAyUXFEZlF0cmZvcFNvMVFscURzd256VkY3Wll3eVV5TEpTcFJDSFZkT0RiNlV1V250ZzgwWXpTZEVlWG4yNFFVUQ?oc=5",
+   "publishedAt": "2026-12-08T14:29:54+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:42:25+09:00"
+  },
+  {
+   "id": "f84f5bb767adb162",
+   "title": "카카오 인적분할 또 미뤄졌다…내년 3월 1일로",
+   "outlet": "뉴시스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01ZmNINDBHLWppcFFINmc4MEE4R0lFaHBBV19LaTdLNGJ1RXVrMk1TZ3pLN2c2RmV2TEtkZFhOUFBkTktsNDl2V25vMmQ0OXZtaE1GQ1pfb3Y4d0NKLVpfUtIBeEFVX3lxTE1wamNucy0taDlTVnN3RmNtY2JXQkJJZjM1cjJ3b3MzQWRxcGhPRWthb05ZZzB2blBEd2NyY25JZFZhZ0lSNldIU0RJZjE4ZUlrQV9qRklGY0twVjZ3OTZKV3l0Wkd3WG1ZVXFlOHpyaUp0bHk4aXlZVA?oc=5",
+   "publishedAt": "2026-12-08T14:13:12+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:42:25+09:00"
+  },
+  {
+   "id": "b011c68dab30a9bd",
+   "title": "카카오 인적분할 또 연기…\"재상장 예비 심사 일정 추가 소요\"",
+   "outlet": "뉴스1",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIbFBfemFYalgzc3liTjBaNllwbUJfanJzeTFIZ0tacHlGbkdtNTYtSkZKZ1JKbjZkR1hlNzhnejNJcmRyNVZIM2MyVDd5bjR0LVp1b0M4d0I5M1N3Uk5RLVJWWV9TVk5Y?oc=5",
+   "publishedAt": "2026-12-08T14:25:37+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:42:25+09:00"
+  },
+  {
+   "id": "9baa5506a47a12f7",
+   "title": "[M&A] 카카오, 자회사 합병·분할 일정 내년 3월로 연기",
+   "outlet": "파이낸셜포스트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Bb1RlTENiZEVWUlJmU2tlVVdMUzd6SU5OWTJKaHRvZGhZLUFRa2Q2SlBNd1NwaHUxbjRGR3FDd0x1MTBiZkxTTVJON3E1Q3NxOW12ZlhsbFgyc2Nydzd0blF3TUZsQXRUQ2FhQUtKR1NwcFdD?oc=5",
+   "publishedAt": "2026-12-08T14:29:19+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:42:25+09:00"
+  },
+  {
+   "id": "73b1410c14aac680",
+   "title": "김범수 대표, 2심 무죄…사법리스크 털어내고 카카오 AI사업에 속도 낸다",
+   "outlet": "중앙뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aaGlncVpscmJXeTF3ZXJwOWtRMktSOTBxYnZtVjZxQko1cjBualBWclFObXUtZFV4SFRTTzdkU29Ra25ELS15WnpheUZ3T0lwU3dieXVMQlBmdFVZTWdXNHVhN2owN242MElwbNIBcEFVX3lxTE1xbXZNQzJuOUZqU0hScmZsRm80Qnl4WHZndzNOSzFDaWUxV1pvUjcxMG16RG5xaEFXaFRiUWx6ak1pU0JMeVZvRi1abFhTdHhiR1ZGWGVFd19veVRmRDRxVUxHNmpubmJKMElacHBtNnk?oc=5",
+   "publishedAt": "2026-11-22T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-08T14:42:25+09:00"
   }
  ]
 }
