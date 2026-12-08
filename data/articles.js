@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T15:03:12+09:00",
- "runCount": 5128,
+ "generatedAt": "2026-12-08T15:23:57+09:00",
+ "runCount": 5129,
  "price": {
-  "price": "31,175",
-  "pct": "+1.05",
-  "at": "2026-12-08T15:03:14+09:00"
+  "price": "31,250",
+  "pct": "+1.30",
+  "at": "2026-12-08T15:23:59+09:00"
  },
  "articles": [
   {
@@ -59674,6 +59674,79 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T15:03:12+09:00"
+  },
+  {
+   "id": "60e00e5c8ae387db",
+   "title": "카카오, 인적분할 한 번 더 연기…내년 3월 1일 예정",
+   "outlet": "지디넷코리아",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMRUR5ODRlX1JyQXl0UlNfei1HUFVNZk8yZFF4b21sc0FRMHJTYzZhU0JqS3MtTW1QOURXcld3ZWMwTVRic1J3dEU0MHRqb2JVMnRqR3dn?oc=5",
+   "publishedAt": "2026-12-08T15:08:29+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T15:23:57+09:00"
+  },
+  {
+   "id": "db7307d38a1f5b29",
+   "title": "카카오, 인적분할 또다시 연기…재상장 심사에 내년 3월로 변경",
+   "outlet": "산경투데이",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wWkRBd2lTUGNwX2NnRFNMMzNBVE9LTElKMk5pXzZHMEtZSWVXbFRDeWk0Q1E4V2VlcmFldG5zZ2pDdjlEUzh4WVIxQW9QS0U0d0NVZGJTX1NOZHJCM0lUNzNHenNsdU5wSW5GdklZc0LSAXRBVV95cUxPSGVnX2piMHVMQkJ3Ylg5allyVlBYNGUybzdoVFBKZVAzUWllSWFBWHY1cEdYZUFJUjdGTjVYXy1YVVNMTWxnSnlXY0pGTDFubHk3QXNiQlhqbk96SVJoRm5HMHVRRVlHTUlfY1pWRW5ESnpkcQ?oc=5",
+   "publishedAt": "2026-12-08T15:09:28+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T15:23:57+09:00"
+  },
+  {
+   "id": "7174144628b2062b",
+   "title": "카카오, 인적분할 내년 3월로 또 연기 \"재상장 추가 심사 필요...카카오모빌리티 연결 대상서 제외\"",
+   "outlet": "생생비즈플러스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ca3lVTml4d2F2THBTS29Ib0pVaUNZS2xTNHI1Q2M0WXFPa05OZ1AyUF9fb0FVeVlqSFF5cWZkd2lGSDhCUVBfSHMzV293U2g5a3YwT2NBblRGSVJfZC1WSzB0cGMyZnZobHJYNA?oc=5",
+   "publishedAt": "2026-12-08T15:05:57+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T15:23:57+09:00"
   }
  ]
 };
