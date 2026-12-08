@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T18:30:32+09:00",
- "runCount": 5138,
+ "generatedAt": "2026-12-08T18:51:06+09:00",
+ "runCount": 5139,
  "price": {
   "price": "31,200",
   "pct": "+1.13",
-  "at": "2026-12-08T18:30:33+09:00"
+  "at": "2026-12-08T18:51:08+09:00"
  },
  "articles": [
   {
@@ -60604,6 +60604,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T18:30:32+09:00"
+  },
+  {
+   "id": "920ea5901d48721b",
+   "title": "[더나은미래 경제브리핑] 10월 경상수지 흑자 503.6억 달러 ‘역대 두 번째’ 규모...카카오 인적분할 또 미뤘다, 내년 3월 예정",
+   "outlet": "더나은미래",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WWkVadm1HVVRqWi16MENKZTZDTHl2MTgxSE8tWFFyY0Nsb1lTa3BsdjVDY25ObzZlbE1GTVFLNl9xTVphbkdPV0ZSakFqS2FmYXc?oc=5",
+   "publishedAt": "2026-12-08T18:45:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T18:51:06+09:00"
   }
  ]
 };
