@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T16:26:07+09:00",
- "runCount": 5132,
+ "generatedAt": "2026-12-08T16:46:50+09:00",
+ "runCount": 5133,
  "price": {
-  "price": "31,150",
-  "pct": "+0.97",
-  "at": "2026-12-08T16:26:09+09:00"
+  "price": "31,200",
+  "pct": "+1.13",
+  "at": "2026-12-08T16:46:53+09:00"
  },
  "articles": [
   {
@@ -60200,6 +60200,201 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T16:26:07+09:00"
+  },
+  {
+   "id": "5badd6706b0b39b4",
+   "title": "카카오 인적분할, 내년 3월로 연기…모빌리티 연결 제외 전망(종합)",
+   "outlet": "뉴시스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MZFJWbzNkVkp4eExqa0F2QXFrSFFDUm96X005SWIxT3cxRzVTOXJpWktKRHNHY2NLWkxxYXR5cXlseHh1R2ZJU3dZNkR0OU80MTFvM1BlRlV6eVN2NlZSQdIBeEFVX3lxTE82a0VEejJUM0poN3JiSkZnU215WUQwUnZHbTFKaHdpMVZrSkY0d3hLNHl4aElxMVR2RzIwTzBUYTc1MzdDY1hXZ2VQcTIta1QtYWJiNzQ0M2RtcFdlc3NlcEZUYVlKbUVsbE9WZHJPMlA5Z0pvamxVVA?oc=5",
+   "publishedAt": "2026-12-08T16:29:24+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "3687ba36a521bb11",
+   "title": "카카오, 내년 3월로 인적분할 일정 또 연기…재상장 심사에 시간 더 필요",
+   "outlet": "Chosunbiz",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVi0zOUNGTDRORGRVTi1vV1o5S1NvVGlPVmJubndjSjAtb0UyOU9UN3N2RzdGRDk3NlFoX0ZmeXcyaFFqS2thQ3kzYmNGVE1MWEFoT1FtQTZvMWExRVY0OFkxWHdsZDRhbTc4aGExWjZQZko5QTk2WHdnVkZ1b1RUYUFB0gGWAUFVX3lxTE5NUS13aGtGR3B4LWlUNFJPMDBCc016QmJ3ZFd3czZWWFhIV3BJRUlxdUQwd0lFMVZaelVHRktkY0VPMXd5WUF0OW5JRHNJM1lZblNIeGFFWnVHTGZVbnE3SDNVQ1JsNjZ2cFFtSkh1Z05QZXhZc1lrLXhSZEFYLUs1S19QV0xhem11VWhLbWpGVW4yeUxEdw?oc=5",
+   "publishedAt": "2026-12-08T16:32:10+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "f85cad64f9f2db98",
+   "title": "카카오, 주가 부진 때문? 인적분할 주총 내년 3월로 또 연기 … “카카오모빌리티 연결 제외될 듯”",
+   "outlet": "뉴데일리 경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6bm5YZDlxN2Z5UzhfWkYxT29XaEhLR1JhOC1zandBZVNpd1JCcDlJSlZWMDROZHIwUlZ6S0pEYmcwZXdmc3pRLW5nS2JCelgxUTU5ZElFRnQ0SnI0QWZMcmFCc05yazVVdy1PMjVDU2hJbWsyNVJwMTA2b9IBgAFBVV95cUxNV0UwekExcHZ1YzBXZTBxY0Z0blNTUUdvOTZOcjBBTjBuVWpONlVfMnZTMkRFSjJKS2VhMlYya2VuMEZMX2FzMXF6NVNpMkFtanpMcVFuY0pWbUtpYmhSbjBpR19ZS2x1VE1GTENaQjFuNktMbHdUUER1MWd2V1VZWQ?oc=5",
+   "publishedAt": "2026-12-08T15:43:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "9a7f824eea7ce4e1",
+   "title": "카카오, 인적분할 또 연기…분할기일 내년 3월 1일",
+   "outlet": "이투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zZE1VcWpsbUhJcFBxaENqUmN6aENwVl84aS1ZYWUtNFk5eGt2aFV3N2FYWE41U2xQNjJmMmkyRFdFeXdwQXVNWm1IUHRrUVByazhFeg?oc=5",
+   "publishedAt": "2026-12-08T16:29:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "cf52db34293c0bd2",
+   "title": "카카오, 인적분할 기일 내년 3월로 재연기…분할비율도 변경",
+   "outlet": "www.ebn.co.kr",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mNUJMUDkzLXZrRVZGcTk2MUtQM0U2cmh3NHFtN2lBNFlvRGMzb09Oc3pwVGprZmdOeXhUNHIydlFwcjJDWk1xVjQ3UTk5RVZXZ01rd2JRTHd5TTZOdEhaVFY1dm9SRk9B?oc=5",
+   "publishedAt": "2026-12-08T16:23:23+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "분할비율 0.36 / 0.64"
+   ],
+   "signals": [],
+   "frames": [
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "8fa1b549db77a4f8",
+   "title": "카카오 인적분할, 3월1일로 연기…카카오모빌리티, 연결 대상서 제외",
+   "outlet": "머니투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QWm56djNWa1Q3YXg1X1c5M3c2ZGR3MUlDSVd6aHlSYmRyQVlwZ0JPTVU0OU9XSlpzNl9XcUd0V3h0ME92bEdnMXpLWkpEV3JKaFBlTUxnaEtOcGpVVVRuajRoU0hzeWPSAWxBVV95cUxPellURjhfSDUwX09nWTVaTWQ0NGx5RzZnenNqRGNuZ1E3elhfdE1ZdkN0X3V4eEFJMGN1Z1Rsb1E1Z3MyTFNIYV9GVENDRW5UblIzWEVneXdpX0RiLW9tZjhpNC1yM1YwMUstdjc?oc=5",
+   "publishedAt": "2026-12-08T16:37:01+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "817bc1ad0353c875",
+   "title": "‘김범수의 남자들’이 남긴 숙제… 정신아 체제는 무엇을 바꿨나 [카카오 2026 ①]",
+   "outlet": "IT조선",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmMVd1SDVMaktLWjA5czhOMm0xaWJHQUhad1lBT1dtVU9jR050ZXBjSUtiNTFhMzVyWXAxVXpTamxQclhXdmNIMG1ETHFobm9EXzdkQnloOHAzdTBmVXJlUy1YUlZFa0pUUkJLekd2MXnSAXRBVV95cUxNSWNJMUxwTThTVmozREpGa2hqd0oySnZrR1NockNEZ2VfcmhYQmhOTTVnYlJnS2xzNkxiWGtlOGJaT0U4Q3FPU09OSWhId3ptcmFHY1JkWEhhd3BMdElDUWlPUGxtUlVfOWpaTVEzNjRpVlFKUA?oc=5",
+   "publishedAt": "2026-12-08T15:30:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.2,
+   "frame": "중립전달",
+   "messages": [
+    "경영진 내정(정신아/김도영)"
+   ],
+   "signals": [
+    "적대어:숙제"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "숙제"
+    ]
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
+  },
+  {
+   "id": "dd08b96bd299c808",
+   "title": "카카오 인적분할 다시 연기, 분할기일 내년 2월에서 3월로 미뤄져",
+   "outlet": "비즈니스포스트",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vV3FwQ053UWk4cjhYdHhUem1RNlk0LW5BdnR2NTZyeXYxOXlLRF9sYVpWQnB5NnBwVFd6d0EybWtTRmFIdTVVckNHRElWRXBZcDRnb0VqcVh2ZHNMQXkyRkRmNW0zZmozSUo1M25ZSk02b0E?oc=5",
+   "publishedAt": "2026-12-08T16:03:16+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T16:46:50+09:00"
   }
  ]
 };
