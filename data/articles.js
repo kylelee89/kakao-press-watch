@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-08T14:01:11+09:00",
- "runCount": 5125,
+ "generatedAt": "2026-12-08T14:21:43+09:00",
+ "runCount": 5126,
  "price": {
   "price": "31,050",
   "pct": "+0.65",
-  "at": "2026-12-08T14:01:12+09:00"
+  "at": "2026-12-08T14:21:46+09:00"
  },
  "articles": [
   {
@@ -59439,6 +59439,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-08T14:01:11+09:00"
+  },
+  {
+   "id": "564714e022c7b5b8",
+   "title": "카카오모빌리티가 들여다본 외국인의 한국 여행…명동·홍대 넘어 성수·광장시장·부산으로",
+   "outlet": "이코노미사이언스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HLXZDYjBTS183NnNDMkI4NkpDcnIyRUM0eG1KZms4TV9IWkdDUy1tZEgtRzlUWmdDT1VxT2N0dnFTb3RWekdvdGpub0lGWnpfNnJoSTVZZUZNaVFoT3pMU3VCZjBISnc1WXVOQUx6aw?oc=5",
+   "publishedAt": "2026-12-08T11:06:33+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T14:21:43+09:00"
   }
  ]
 };
