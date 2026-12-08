@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T11:37:29+09:00",
- "runCount": 5118,
+ "generatedAt": "2026-12-08T11:58:17+09:00",
+ "runCount": 5119,
  "price": {
   "price": "31,050",
   "pct": "+0.65",
-  "at": "2026-12-08T11:37:32+09:00"
+  "at": "2026-12-08T11:58:20+09:00"
  },
  "articles": [
   {
@@ -59393,6 +59393,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-08T10:33:21+09:00"
+  },
+  {
+   "id": "a807cd20fa4716f5",
+   "title": "다급해진 카카오… 1542억 자사주, 20일만에 매입 끝냈다",
+   "outlet": "디지털포스트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Lc2lUZVU3aDIteFgwRDg0MWozTHM5enF0aE9hbGdmLWVjdEtrUzNsRm5EMUhSYWNReXJvUm9NbTRwSy1yVGdHbTFCMXdaanI2R3EwY25JNzVadFdTMUNZQXBFaGRLbWxpYU1j?oc=5",
+   "publishedAt": "2026-12-08T11:46:36+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-08T11:58:17+09:00"
   }
  ]
 }
