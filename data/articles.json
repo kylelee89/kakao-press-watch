@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T14:28:35+09:00",
- "runCount": 5173,
+ "generatedAt": "2026-12-09T14:49:20+09:00",
+ "runCount": 5174,
  "price": {
-  "price": "31,000",
-  "pct": "-0.80",
-  "at": "2026-12-09T14:28:38+09:00"
+  "price": "30,950",
+  "pct": "-0.96",
+  "at": "2026-12-09T14:49:23+09:00"
  },
  "articles": [
   {
@@ -61026,6 +61026,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-09T14:07:47+09:00"
+  },
+  {
+   "id": "ad96baa391ce03d9",
+   "title": "또 미뤄진 카카오 인적분할...AI 사업 차질빚나",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mdERFamdTUmVNM3VTcTd4MWNtSHA5REVFaXBjc3dORllLMlU0Q1FnY01XNG4ycG82dG5tSUxCdGtUam1PZjVKVklBb2llQVEwcXVsdURkOF93Wndj?oc=5",
+   "publishedAt": "2026-12-09T14:34:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T14:49:20+09:00"
   }
  ]
 }
