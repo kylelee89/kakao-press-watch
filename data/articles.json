@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T13:47:04+09:00",
- "runCount": 5171,
+ "generatedAt": "2026-12-09T14:07:47+09:00",
+ "runCount": 5172,
  "price": {
   "price": "31,100",
   "pct": "-0.48",
-  "at": "2026-12-09T13:47:07+09:00"
+  "at": "2026-12-09T14:07:50+09:00"
  },
  "articles": [
   {
@@ -61003,6 +61003,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-09T13:47:04+09:00"
+  },
+  {
+   "id": "6c7609e9e1d57068",
+   "title": "Kakao Delays Kakao X–Kakao AI Spin-Off to March 2027 as Relisting Review Takes Longer",
+   "outlet": "알파경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOcXNkUWdsTUNxTWVZZkNwVzdLaWZzR0ZUdmhjc0ZpSFh3cWZ0X2RkRmpiNVR6YmlXWnVWR2FpX3plRkVjYjR1RmNwV1VVVTdvb19xWWU0dXBSVmhNbGpqR2VxRzZCdW5TbklTeGln?oc=5",
+   "publishedAt": "2026-12-09T06:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T14:07:47+09:00"
   }
  ]
 }
