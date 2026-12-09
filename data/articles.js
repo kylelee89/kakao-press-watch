@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-09T13:05:47+09:00",
- "runCount": 5169,
+ "generatedAt": "2026-12-09T13:26:20+09:00",
+ "runCount": 5170,
  "price": {
-  "price": "31,100",
-  "pct": "-0.48",
-  "at": "2026-12-09T13:05:48+09:00"
+  "price": "31,050",
+  "pct": "-0.64",
+  "at": "2026-12-09T13:26:22+09:00"
  },
  "articles": [
   {
@@ -60935,6 +60935,51 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-09T11:43:47+09:00"
+  },
+  {
+   "id": "26888501cb85b8d2",
+   "title": "카카오AI 분할 두 차례 연기…김범수 체제 재정비 '속도 조절'",
+   "outlet": "스트레이트뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFTzUya1YtVndOUTZ3dGpUaG91RV9mcTFoNTROR0JxdTI5X3dZM2FWaXBtVGp2UlpEMk42SXNhRnlIMzFqcmpMUmFEYi1wbURYRFpsLXo0RTV2amQwS01FeWNRbVE5YmZ4aFJxbTYwcl9QRU3SAXdBVV95cUxQUS1WX1l3OHFycXJRdi13dmNXclNJOVZDR3BQalUtY3lPSGY3TGsxTU9PaG5oX1h5Wk5kcEQ3YjhQLW9QbFJtcUtGeDRCZHRTTTlRZmloTTJhci1fdFpVNTVWa0ZUVzBJdldCUkVrMVlLWElwc2VaYw?oc=5",
+   "publishedAt": "2026-12-09T11:03:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T13:26:20+09:00"
+  },
+  {
+   "id": "20322241499d9dd6",
+   "title": "카카오 인적분할 또 연기…내년 3월1일로 : 네이버 블로그",
+   "outlet": "Naver Blog",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmstWlljai0xNlpIa0pWM1pmY3lzNXE1SEZIZUlROEtISFF0MV9NZUt6WW5Qa285NVA3RmNEQnVsSFlKYWhtQ3VmQ2t0cWdMSWlISVBrOEVoRFZvOVZzczNxYjVNVGlHT1ROR1luMXFaSHQ4YXphT0VnMFI2UWdTV0dpS0o0U19MSk9WSmZnaw?oc=5",
+   "publishedAt": "2026-12-08T15:14:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T13:26:20+09:00"
   }
  ]
 };
