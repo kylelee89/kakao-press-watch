@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-09T11:23:14+09:00",
- "runCount": 5164,
+ "generatedAt": "2026-12-09T11:43:47+09:00",
+ "runCount": 5165,
  "price": {
-  "price": "31,250",
-  "pct": "+0.00",
-  "at": "2026-12-09T11:23:15+09:00"
+  "price": "31,150",
+  "pct": "-0.32",
+  "at": "2026-12-09T11:43:49+09:00"
  },
  "articles": [
   {
@@ -60912,6 +60912,29 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-09T11:02:47+09:00"
+  },
+  {
+   "id": "bc6735f744bc526c",
+   "title": "또 미뤄진 카카오 인적분할…핵심 사업 모빌리티도 ‘시계 제로’",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tRjJFSWRDLWU5UnpLV0hLa3kzTGxUamJtYVRueDF5YjI0SFc3RnVvNC03YVFXa2hSRGxBTTVndzhxSUNnSDYzQk5mTUVfMlZZOUlTaEVR?oc=5",
+   "publishedAt": "2026-12-09T11:26:19+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T11:43:47+09:00"
   }
  ]
 };
