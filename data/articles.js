@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-09T16:12:08+09:00",
- "runCount": 5178,
+ "generatedAt": "2026-12-09T16:32:38+09:00",
+ "runCount": 5179,
  "price": {
   "price": "31,150",
   "pct": "-0.32",
-  "at": "2026-12-09T16:12:09+09:00"
+  "at": "2026-12-09T16:32:39+09:00"
  },
  "articles": [
   {
@@ -61070,6 +61070,31 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-09T15:51:30+09:00"
+  },
+  {
+   "id": "98f4191c9121c780",
+   "title": "거래소에 막히고, TPG에 발목···꼬이는 카카오 재편",
+   "outlet": "뉴스웨이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZlN4LUI0bVdLc1ZCUjkzYklMSFd4RmlNVGZoZGhXUU0xOHN3R2ZEU0xjZloxU1VDZ1YwejBPZEpnR3p0NS1lTzcyd05QdlRwU3h4NHJZcDBfM0R1SFhmdF9PQWFwdmh5OUE?oc=5",
+   "publishedAt": "2026-12-09T16:22:02+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:발목"
+   ],
+   "frames": [
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "발목"
+    ]
+   },
+   "firstSeenAt": "2026-12-09T16:32:38+09:00"
   }
  ]
 };
