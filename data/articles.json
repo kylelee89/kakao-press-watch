@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T09:20:10+09:00",
- "runCount": 5158,
+ "generatedAt": "2026-12-09T09:40:37+09:00",
+ "runCount": 5159,
  "price": {
-  "price": "31,075",
-  "pct": "-0.56",
-  "at": "2026-12-09T09:20:11+09:00"
+  "price": "31,250",
+  "pct": "+0.00",
+  "at": "2026-12-09T09:40:38+09:00"
  },
  "articles": [
   {
@@ -60841,6 +60841,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-09T06:16:06+09:00"
+  },
+  {
+   "id": "7fa43d7ac702a6b6",
+   "title": "카카오 인적분할 또 연기…AI법인 몫 늘리고 모빌리티 연결실적 제외 예고",
+   "outlet": "리더스팩트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jRW1pZ2VUa2VVTFRiVml1VXFFY1lkZ3owM3VZa3IzSkpZMThDSE1BcmVyd2Z2QUpiY2xwUEViRlpER1BxRjRhRlM2MDdRbEhzSHVBS2ZPWDhlR1B5aFpsa0NWcmdtajQzTTU4S2FkcHk?oc=5",
+   "publishedAt": "2026-12-09T09:04:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T09:40:37+09:00"
   }
  ]
 }
