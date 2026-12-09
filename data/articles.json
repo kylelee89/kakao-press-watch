@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T10:42:09+09:00",
- "runCount": 5162,
+ "generatedAt": "2026-12-09T11:02:47+09:00",
+ "runCount": 5163,
  "price": {
-  "price": "31,400",
-  "pct": "+0.48",
-  "at": "2026-12-09T10:42:12+09:00"
+  "price": "31,375",
+  "pct": "+0.40",
+  "at": "2026-12-09T11:02:48+09:00"
  },
  "articles": [
   {
@@ -60864,6 +60864,54 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-09T09:40:37+09:00"
+  },
+  {
+   "id": "439d8d463b42a22c",
+   "title": "[타법인 출자 분석] 몸집 줄이는 카카오…본체는 지분 재편, 은행은 해외로",
+   "outlet": "리더스팩트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QTW9nOG9CbTBKSFZxOFRtc0ltVXB1YWxYSk1vZWZ0eVdtZjFkenNRNEdmeEJqZmVDdXM2blVycUh1VFBWT25kNTNGTDNNQXhXcG5LTldIc2dRMmJFSGdEMU9EU1hLbU5TUUdKUVEzaW8?oc=5",
+   "publishedAt": "2026-12-09T10:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T11:02:47+09:00"
+  },
+  {
+   "id": "89e282b293d12aa6",
+   "title": "1.5조원 청구 이면의 ’협상 딜레마’…카카오·TPG 중재전과 인적분할 향방 By FinancialPost",
+   "outlet": "Investing.com 한국어",
+   "outletGroup": "증권투자",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QTHR1U19MNXZ6ZFZUbzU1dnJQTW12TzZ5c2psWmZXbFJuTUdXeHV0aExPcE5tYmRTLXNiMUJyYnFOMDFTb3FLSGw0MkVlaDhJeUhjeU5CUWg4alA0anBoSlZNaG9zM3loOTlRSDFPTDg?oc=5",
+   "publishedAt": "2026-12-04T20:38:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.2,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:딜레마"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "딜레마"
+    ]
+   },
+   "firstSeenAt": "2026-12-09T11:02:47+09:00"
   }
  ]
 }
