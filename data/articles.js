@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-09T15:30:47+09:00",
- "runCount": 5176,
+ "generatedAt": "2026-12-09T15:51:30+09:00",
+ "runCount": 5177,
  "price": {
   "price": "31,200",
   "pct": "-0.16",
-  "at": "2026-12-09T15:30:50+09:00"
+  "at": "2026-12-09T15:51:32+09:00"
  },
  "articles": [
   {
@@ -61049,6 +61049,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-09T14:49:20+09:00"
+  },
+  {
+   "id": "0476c29891658589",
+   "title": "분할은 두 번 밀리고 모빌리티는 '연결 제외'... 카카오 지배구조 개편 왜 꼬였나",
+   "outlet": "법률방송뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nRWJmNzdWSXUya2k3YW5FMk1XRnpnVm5Zb1JKSXZkeTZEbW1yX1BEVHM1MEozNEtVWU41d2ZqLUM2N0FRWVpkalhBeVJycnhib2g0cnNIZmtNb1pwcTQ4S2JVOTc?oc=5",
+   "publishedAt": "2026-12-09T15:29:34+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T15:51:30+09:00"
   }
  ]
 };
