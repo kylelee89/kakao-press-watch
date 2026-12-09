@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-09T13:26:20+09:00",
- "runCount": 5170,
+ "generatedAt": "2026-12-09T13:47:04+09:00",
+ "runCount": 5171,
  "price": {
-  "price": "31,050",
-  "pct": "-0.64",
-  "at": "2026-12-09T13:26:22+09:00"
+  "price": "31,100",
+  "pct": "-0.48",
+  "at": "2026-12-09T13:47:07+09:00"
  },
  "articles": [
   {
@@ -60980,6 +60980,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-09T13:26:20+09:00"
+  },
+  {
+   "id": "901f8be6abfb9aa3",
+   "title": "카카오 인적분할 3월로 또 연기…모빌리티 연결 빠지나",
+   "outlet": "자본시장뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Semk1YnBpbE5JVEtqVUdMUzlfbGxnY05KV2RQWlUwWkkxRGYzUmNoZkZBY3VNNmRCa1VuZmlYcDBVZmZ0ekRwcW5qQTZucFZuaFJPM3BPSURwc2tYV3VSQWo3el85WnM?oc=5",
+   "publishedAt": "2026-12-09T11:30:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-09T13:47:04+09:00"
   }
  ]
 };
