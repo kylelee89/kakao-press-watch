@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-10T12:25:24+09:00",
- "runCount": 5191,
+ "generatedAt": "2026-12-10T12:45:51+09:00",
+ "runCount": 5192,
  "price": {
   "price": "31,450",
   "pct": "+0.80",
-  "at": "2026-12-10T12:25:25+09:00"
+  "at": "2026-12-10T12:45:52+09:00"
  },
  "articles": [
   {
@@ -61284,6 +61284,29 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-10T11:02:27+09:00"
+  },
+  {
+   "id": "bd0055aadd8271c6",
+   "title": "[이슈플러스] 카카오 인적분할 또 밀렸다…내년 3월1일로",
+   "outlet": "DealSite경제TV",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1d3hwWnR1NGhtcmFFUDFNQWJuMWN5bG0tRjBXYlR1TEh2dHlQa0wwX0lueXYtYVRkRl90MTVrWGFEYjBiMHIxeGVrMFRJTnFpMTJaZmtR?oc=5",
+   "publishedAt": "2026-12-09T16:41:51+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-10T12:45:51+09:00"
   }
  ]
 };
