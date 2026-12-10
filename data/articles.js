@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-10T19:57:40+09:00",
- "runCount": 5213,
+ "generatedAt": "2026-12-10T20:18:09+09:00",
+ "runCount": 5214,
  "price": {
   "price": "31,900",
   "pct": "+2.24",
-  "at": "2026-12-10T19:57:40+09:00"
+  "at": "2026-12-10T20:18:10+09:00"
  },
  "articles": [
   {
@@ -61307,6 +61307,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-10T12:45:51+09:00"
+  },
+  {
+   "id": "71e34ff036fb8814",
+   "title": "'누적 3400억건 발신' 카카오 이모티콘, 15주년 이벤트 진행",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtQmEzUXMwanF2NjhKMmRQZE1IMXpPY1ZlelZBbzE4THE4b2ttVjhuSncyTm94MUZIQTFUOHpSeERrYzNMaWpCT29fMDBvRmxPX2lfamVwTjRJejZf?oc=5",
+   "publishedAt": "2026-12-10T14:02:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-10T20:18:09+09:00"
   }
  ]
 };
