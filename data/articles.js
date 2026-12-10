@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-09T18:15:38+09:00",
- "runCount": 5184,
+ "generatedAt": "2026-12-10T10:20:59+09:00",
+ "runCount": 5185,
  "price": {
-  "price": "31,100",
-  "pct": "-0.48",
-  "at": "2026-12-09T18:15:38+09:00"
+  "price": "31,550",
+  "pct": "+1.12",
+  "at": "2026-12-10T10:21:10+09:00"
  },
  "articles": [
   {
@@ -61163,6 +61163,73 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-09T17:34:38+09:00"
+  },
+  {
+   "id": "497ef2b573f6534a",
+   "title": "카카오 인적분할, 3월 1일로 또 연기…카카오모빌리티는 연결 대상서 제외",
+   "outlet": "MTN 머니투데이방송",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rTUNYU2NnOVdrSHdSNmlKeHZ5S2ZUM0xzekZncS1VVHBMT1NQanB0T0d6LTd1TTRfWkpzbTZmMWY1M3ZjZVB2cGpodnZQeVNMSHl1X1BwQlVnWmFMRXNJ?oc=5",
+   "publishedAt": "2026-12-09T21:51:17+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-10T10:20:59+09:00"
+  },
+  {
+   "id": "82098eef9b448075",
+   "title": "카카오, 인적분할 내년 3월로 연기",
+   "outlet": "투데이코리아",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzRWdiRlVfUlpWWnNyYjJFSXc5eFdjZTlPZTd6NjI1RzdUOW1fNjFuLWZibzFaVXBhU0RBcDZyRDJWdTl4REpydXh0dDdaS2w4OXVyelVERnNJekhkczdzS0lPeHBBTkhMSUc2MDR1VTg?oc=5",
+   "publishedAt": "2026-12-09T17:15:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-10T10:20:59+09:00"
+  },
+  {
+   "id": "f8e5dab0a4e02d88",
+   "title": "모빌리티 지배력 잃은 카카오, TPG 압박에 분할도 흔들리나",
+   "outlet": "서울경제TV",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wS2p0eUlKZ2FrMWhuSncyMWczemptMDIxRkUzOTFRQzQycmNkaGR1LXBkWTNIV0JJWlVJZ2JaVkFDQjRiNVFzdDF2cmQxRnpJakxfODNOaFpaZUpaaWZjRG1EbUc?oc=5",
+   "publishedAt": "2026-12-10T07:00:04+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-10T10:20:59+09:00"
   }
  ]
 };
