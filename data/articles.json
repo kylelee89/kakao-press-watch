@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-10T21:40:02+09:00",
- "runCount": 5218,
+ "generatedAt": "2026-12-11T06:20:34+09:00",
+ "runCount": 5219,
  "price": {
   "price": "31,900",
   "pct": "+2.24",
-  "at": "2026-12-10T21:40:03+09:00"
+  "at": "2026-12-11T06:20:34+09:00"
  },
  "articles": [
   {
@@ -61328,6 +61328,52 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-10T20:18:09+09:00"
+  },
+  {
+   "id": "dd90c2b607f69574",
+   "title": "[카카오모빌리티 지배력 재편] 카카오의 셈법…연결 대신 지분법",
+   "outlet": "블로터",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pck9ZZXBNMzNnTFIzVVZZbldrekFtVmE4U2Fqay0zMTFBZE9tTDVIUEVKZ3gyOFhrdFFOTFJEZ1JpSENHai0wQy12VjU4eHJnOWFENDltU3NNUXBpdWc1X19qc2gyZi1LbHpRYtIBbEFVX3lxTE5Pck9ZZXBNMzNnTFIzVVZZbldrekFtVmE4U2Fqay0zMTFBZE9tTDVIUEVKZ3gyOFhrdFFOTFJEZ1JpSENHai0wQy12VjU4eHJnOWFENDltU3NNUXBpdWc1X19qc2gyZi1LbHpRYg?oc=5",
+   "publishedAt": "2026-12-10T23:02:03+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-11T06:20:34+09:00"
+  },
+  {
+   "id": "bce7eb98ffd320fc",
+   "title": "카카오뱅크, 66억 규모 자사주 27만주 소각 결정...주가 강세",
+   "outlet": "생생비즈플러스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZmU0R0lYaXFiamFQS200Y1RFWEFyLTZuNGFGMzEzcWJJUTh2bVBKOTlqbVZOZUFVSEJld0NwOWs0X09YMlE4S25PWElXNGU5ZEF6WVIzbnVxLUoyRlRvUTNQMUxzcVlOLTVqTw?oc=5",
+   "publishedAt": "2026-11-25T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "주가/시장반응",
+    "중복상장/주주가치",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-11T06:20:34+09:00"
   }
  ]
 }
