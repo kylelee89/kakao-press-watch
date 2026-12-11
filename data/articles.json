@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T15:14:28+09:00",
- "runCount": 5245,
+ "generatedAt": "2026-12-11T15:35:11+09:00",
+ "runCount": 5246,
  "price": {
   "price": "30,350",
   "pct": "-5.16",
-  "at": "2026-12-11T15:14:30+09:00"
+  "at": "2026-12-11T15:35:14+09:00"
  },
  "articles": [
   {
@@ -61395,6 +61395,34 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-11T15:14:28+09:00"
+  },
+  {
+   "id": "ba70420870860d10",
+   "title": "증시 급락에도 선방한 카카오…시장 관심은 인적분할로",
+   "outlet": "뉴시스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1naXhYOWN1bkRQOU9RMS03RzFIb29YeGktUmlLbW1kVjdqN2l6X3Y3dEVZaWxjR21fOFI2bUtnQVFrLU9HOUxBTWw3Z3A1WV9fb0dZc2VwQ1lKaXZlalJ3dA?oc=5",
+   "publishedAt": "2026-12-11T15:16:09+09:00",
+   "tone": "중립",
+   "toneScore": -0.9,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "역접:에도",
+    "등락:급락"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "급락"
+    ]
+   },
+   "firstSeenAt": "2026-12-11T15:35:11+09:00"
   }
  ]
 }
