@@ -1,5 +1,5 @@
 window.KMW_PRICES = {
-  "generatedAt": "2026-12-11T15:56:12+09:00",
+  "generatedAt": "2026-12-11T16:16:54+09:00",
   "baseDate": "2026-08-20",
   "annDate": "2026-08-21",
   "dates": [
@@ -172,11 +172,11 @@ window.KMW_PRICES = {
         31100,
         31100,
         31900,
-        30350
+        30500
       ],
       "base": 38700,
-      "last": 30350,
-      "cumPct": -21.58,
+      "last": 30500,
+      "cumPct": -21.19,
       "annPct": -7.49,
       "error": null
     },
@@ -266,11 +266,11 @@ window.KMW_PRICES = {
         22500,
         22700,
         22550,
-        21950
+        21900
       ],
       "base": 21200,
-      "last": 21950,
-      "cumPct": 3.54,
+      "last": 21900,
+      "cumPct": 3.3,
       "annPct": 0.47,
       "error": null
     },
@@ -360,11 +360,11 @@ window.KMW_PRICES = {
         34400,
         34350,
         35700,
-        34300
+        34250
       ],
       "base": 44950,
-      "last": 34300,
-      "cumPct": -23.69,
+      "last": 34250,
+      "cumPct": -23.8,
       "annPct": -5.45,
       "error": null
     },
@@ -454,11 +454,11 @@ window.KMW_PRICES = {
         88100,
         88000,
         88500,
-        88700
+        88300
       ],
       "base": 74700,
-      "last": 88700,
-      "cumPct": 18.74,
+      "last": 88300,
+      "cumPct": 18.21,
       "annPct": -4.55,
       "error": null
     },
@@ -548,11 +548,11 @@ window.KMW_PRICES = {
         12330,
         12740,
         12740,
-        12930
+        12830
       ],
       "base": 8970,
-      "last": 12930,
-      "cumPct": 44.15,
+      "last": 12830,
+      "cumPct": 43.03,
       "annPct": -5.13,
       "error": null
     },
@@ -642,11 +642,11 @@ window.KMW_PRICES = {
         162900,
         163500,
         164800,
-        159000
+        159200
       ],
       "base": 219500,
-      "last": 159000,
-      "cumPct": -27.56,
+      "last": 159200,
+      "cumPct": -27.47,
       "annPct": 1.14,
       "error": null
     },
@@ -830,11 +830,11 @@ window.KMW_PRICES = {
         186400,
         186400,
         190800,
-        184500
+        185000
       ],
       "base": 220500,
-      "last": 184500,
-      "cumPct": -16.33,
+      "last": 185000,
+      "cumPct": -16.1,
       "annPct": 1.81,
       "error": null
     },
@@ -1018,11 +1018,11 @@ window.KMW_PRICES = {
         62800,
         63300,
         68100,
-        63300
+        63700
       ],
       "base": 71900,
-      "last": 63300,
-      "cumPct": -11.96,
+      "last": 63700,
+      "cumPct": -11.4,
       "annPct": 4.59,
       "error": null
     },
@@ -1112,11 +1112,11 @@ window.KMW_PRICES = {
         170000,
         172800,
         176700,
-        176000
+        176200
       ],
       "base": 173400,
-      "last": 176000,
-      "cumPct": 1.5,
+      "last": 176200,
+      "cumPct": 1.61,
       "annPct": -3.17,
       "error": null
     },
@@ -1206,11 +1206,11 @@ window.KMW_PRICES = {
         32100,
         33450,
         34900,
-        33950
+        34100
       ],
       "base": 32050,
-      "last": 33950,
-      "cumPct": 5.93,
+      "last": 34100,
+      "cumPct": 6.4,
       "annPct": 0.47,
       "error": null
     },
@@ -1488,11 +1488,11 @@ window.KMW_PRICES = {
         5689.39,
         5664.12,
         5736.39,
-        5479.54
+        5457.53
       ],
       "base": 6852.58,
-      "last": 5479.54,
-      "cumPct": -20.04,
+      "last": 5457.53,
+      "cumPct": -20.36,
       "annPct": -1.97,
       "error": null
     }
