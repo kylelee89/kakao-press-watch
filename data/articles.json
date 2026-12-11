@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T14:53:49+09:00",
- "runCount": 5244,
+ "generatedAt": "2026-12-11T15:14:28+09:00",
+ "runCount": 5245,
  "price": {
   "price": "30,350",
   "pct": "-5.16",
-  "at": "2026-12-11T14:53:51+09:00"
+  "at": "2026-12-11T15:14:30+09:00"
  },
  "articles": [
   {
@@ -61374,6 +61374,27 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-11T06:20:34+09:00"
+  },
+  {
+   "id": "f5bb38b3c0408e5d",
+   "title": "지분 57% 쥔 카카오의 굴욕, 모빌리티 연결 제외 자충수",
+   "outlet": "한국M&A경제신문",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kekQwZmVhYjNYaFc0V05jdVFCLVRWNWlGd3NMOGY0dWt6Q1pneU95RXpwekQ1MnNLYTIxTDJ5Q2htS0h6R1FwY3F1eGNTMVMtOEdzbkRUZ19VeHUxN0RxWFZpeXR4XzBlN2c?oc=5",
+   "publishedAt": "2026-12-11T15:01:40+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-11T15:14:28+09:00"
   }
  ]
 }
