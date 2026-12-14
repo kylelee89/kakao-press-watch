@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T21:44:36+09:00",
- "runCount": 5282,
+ "generatedAt": "2026-12-15T06:05:10+09:00",
+ "runCount": 5283,
  "price": {
   "price": "31,900",
   "pct": "+5.11",
-  "at": "2026-12-14T21:44:37+09:00"
+  "at": "2026-12-15T06:05:11+09:00"
  },
  "articles": [
   {
@@ -61941,6 +61941,27 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-14T19:20:16+09:00"
+  },
+  {
+   "id": "26638b6780bed0dc",
+   "title": "매수세 우위 속 카카오 주가 상승세 이어져",
+   "outlet": "Traders Union",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHRZeFE0UEtpVkFPZEJGbm9TS25DeFNuYThlcmNEVk16UmFzR3FYSUFUUkxtaGFMeVRxZnFuOUxRRGZUTVdjNTlKZ0NLQjJhX1E5WHhFakE0RXpZbUFITC1reGtBeENKeGhJNm1kQ1F2SUN3U0FsaE5ROWdVZVZ0YXBob0d0UlU1S2xJSnV0MEtlcE0?oc=5",
+   "publishedAt": "2026-12-14T13:07:23+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-15T06:05:10+09:00"
   }
  ]
 }
