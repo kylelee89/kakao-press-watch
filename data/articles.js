@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-14T18:59:42+09:00",
- "runCount": 5274,
+ "generatedAt": "2026-12-14T19:20:16+09:00",
+ "runCount": 5275,
  "price": {
-  "price": "32,050",
-  "pct": "+5.60",
-  "at": "2026-12-14T18:59:42+09:00"
+  "price": "32,000",
+  "pct": "+5.44",
+  "at": "2026-12-14T19:20:19+09:00"
  },
  "articles": [
   {
@@ -61918,6 +61918,29 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-14T16:56:21+09:00"
+  },
+  {
+   "id": "d4d94b793cf30674",
+   "title": "카카오, 콘텐츠·금융·모빌리티 해외사업 확대…인적분할로 성장 가속",
+   "outlet": "세계일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oSzA4Ym9ZSVAxVFZycWdzWGd4SGRJa2xYa0dDNjByejhVNDVrcURRZzNCS05lNlc1SkVHSy05a2xXTEJoUU1ST2NsaGYyd0lfZy1teXRLM3NfbjByeV9WaUoxX0l4XzlDZU0w?oc=5",
+   "publishedAt": "2026-12-14T18:45:45+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T19:20:16+09:00"
   }
  ]
 };
