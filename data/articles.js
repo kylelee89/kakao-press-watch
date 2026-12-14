@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-14T12:08:14+09:00",
- "runCount": 5254,
+ "generatedAt": "2026-12-14T12:28:50+09:00",
+ "runCount": 5255,
  "price": {
-  "price": "31,800",
-  "pct": "+4.78",
-  "at": "2026-12-14T12:08:16+09:00"
+  "price": "31,700",
+  "pct": "+4.45",
+  "at": "2026-12-14T12:28:51+09:00"
  },
  "articles": [
   {
@@ -61816,6 +61816,31 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-14T10:45:31+09:00"
+  },
+  {
+   "id": "db41ee15ad3c0ebf",
+   "title": "[장중수급포착] 카카오, 외국인/기관 동시 순매수… 주가 +4.78%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuWE1wRFhqenRZVFBxRE5JUHFNMW05eXZ6MEEzMU90ZUJWbTBPWllITGlfNmNzaEVoSVdsOV9kR2VraFdhYk5OaXRsNl8yV2c4QUpKRU92eDQ0bmNo?oc=5",
+   "publishedAt": "2026-12-14T10:18:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T12:28:50+09:00"
   }
  ]
 };
