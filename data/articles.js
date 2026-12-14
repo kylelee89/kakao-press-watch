@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-11T16:16:37+09:00",
- "runCount": 5248,
+ "generatedAt": "2026-12-14T10:23:37+09:00",
+ "runCount": 5249,
  "price": {
-  "price": "30,450",
-  "pct": "-4.84",
-  "at": "2026-12-11T16:16:40+09:00"
+  "price": "31,800",
+  "pct": "+4.78",
+  "at": "2026-12-14T10:23:54+09:00"
  },
  "articles": [
   {
@@ -61423,6 +61423,378 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-11T15:35:11+09:00"
+  },
+  {
+   "id": "a28ecf8d1afacd68",
+   "title": "3년새 계열사 61곳 줄인 카카오…내년 인적분할로 'AI 승부수'",
+   "outlet": "뉴시스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LQmRsa1NFd3pEdVE4M0tXY29FWmNYcWRkclpIbUlmek5KZ0VZZDRfUUY3cnRuRTJOQUV5MlhVN1lDLWF3c2dhVWJDVXEyZmRvX3JwSjVydEhGZVZqeU1BT9IBeEFVX3lxTE5BM01raER2UF9qUU82dnVoNXNkSTRlaVRSU1ViT3ltNGptMmJMbW5pYlQzSktKSkhkTmQ4aFQ1V1FMU25MNkJnU0QxbHhNTFRHQzF6VFA2dU1DNnhFWHNTc3BCeTUwTFZGa195N3JGUV96VGV6WWhTNA?oc=5",
+   "publishedAt": "2026-12-14T08:26:12+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "회사프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "4abb2949dd5b4ee1",
+   "title": "AI 비서 경쟁 불붙는데… 속도 안 나는 인적분할에 속 타는 카카오",
+   "outlet": "한국일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZei1TSGNhRmtLd3duQzdlNW9pczdNelRwMGhvLUxaZmpMdXozQXE3dUR3Mk5EZ0RKWlM3ZUhWQkNaclFHczRhWjdkQmVBTm9PVWFsZmtCMHU3VGFkTzlPZzJBb0c0RWVCSE5aUVBn0gFzQVVfeXFMUFdYQVlpMnFFS2x6OWsxTEVjSFpNcG5yc1dMNUc4b3pJNjhmMkZ3WGVDVHB3aEQxYVpfaEtqbHR2bThKUmVEOXhqY3R1YmdOVW1zcWFOUmNuZEwyODk4c2QyNndxWFFHVDR4Vl9EYnlsRURIMA?oc=5",
+   "publishedAt": "2026-12-14T04:30:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "0962db8bf648e515",
+   "title": "카카오, 비핵심 사업 정리하고 AI 중심 재편…내년 3월 인적분할 추진",
+   "outlet": "서울뉴스통신",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCeEpaa2Nfb01DYjhTcDU2dml5LWtGQjJCOGxSeTJpVzh4TXRIM0tBb0ZpRmJfNDA2Y3MzUzFXd19NRHZzVGJtamNzQmtYcUpWUHZpX0x6TURPTlI4aXdXTTM4eUF5eV9WWVp3?oc=5",
+   "publishedAt": "2026-12-14T09:09:11+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "3856fa3660b79dcf",
+   "title": "카카오모빌리티 남는 TPG 윤신원…'약한고리' 공략 본격화",
+   "outlet": "KB Think",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Z2xWanAxN2U3eDMzYmdUZWdacU5GZHQxajREV05Fd016S1FtcGdMZVpyeUx2SlhqOEtSaEcxOEsya3NGOGlVajBfNjhZWTBYZFNZaEM4ejlfeU9qN2xMdGU4Y0JTNHNVVjVVLURQXy1DZw?oc=5",
+   "publishedAt": "2026-12-14T08:50:49+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "fec7de38b7410a4e",
+   "title": "오픈AI·메타는 한국시장 파고드는데…카카오의 시계는 멈췄다",
+   "outlet": "뉴스1",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUG5aanBQZ3lhcVRJTG5YY2hRdllJM0tOSi1nMWJzSG5wcUE5a25YM1VVRkx3Smt4Y1pJb1RMQ2V5NnVsMnd5dm1lQnk5d1IzdU9Rc1dVcS1QTHdQMFdzVllOd19pZG51?oc=5",
+   "publishedAt": "2026-12-14T05:30:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "41333f88f798679c",
+   "title": "경영진이 먼저 주식 샀다…1500억 소각까지, 신뢰 회복 나선 카카오",
+   "outlet": "이데일리",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0hIU1JvRkFQR1lMcGUyd2pORE9xSWVSeHFMODFjc0tCd05XV1B1aUhiR3Q0dmpWd01WdVRtZ1huZ2VIZHZ2SkNqQmpRVko3RGM0X0hPSWhlVk5SNW1yNXJOQ0ZlaFZ5c3Z6VzUzVWY4Zm1KM2ZuTzN2cF9HUEFHUA?oc=5",
+   "publishedAt": "2026-12-14T08:05:20+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "dc0fb4f9f39bb054",
+   "title": "[주간사모펀드] 칼 빼든 TPG…카카오, 모빌리티 지배력 잃고 인적분할도 난항",
+   "outlet": "더팩트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Sk0xTWlSUlZtMnFtbXM2TGlQNk1XVlA3T2VhM2NxRjY5QUtWN285LXhGb1dVVmpxNDNKQlNweEs5Y0lhcnFyZ19oUGNTQXVscnBFb0FSSVpnUdIBVEFVX3lxTFAtamYtcE1LTGQxbXZBQTVoRzVpOEw0Y0taRmNjSnNLZXRxWFRrOVZFbWs2dHQtZmRtZW12cG8yOTVES25taTc1SUlUd1h4eHo3VERfaQ?oc=5",
+   "publishedAt": "2026-12-12T00:00:02+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:난항"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "난항"
+    ]
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "4913edc7b7255072",
+   "title": "[IT큐레이션] 카카오에 무슨 일이?",
+   "outlet": "ER 이코노믹리뷰",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaUYxLXowaFVCSWxuLU14TU1tYmtFeU5qWENSZmRfM3VCTUYtOHVGRVZ0VHRhNU1fdXVkbkJtemQ0ZHJZSDVIYXlzM2J1U0oyTm4wVENXLW9rMWk1SVFuaHhHbGFDcmdQX3piVw?oc=5",
+   "publishedAt": "2026-12-13T13:54:31+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "27f9ed932f4b49df",
+   "title": "'3년 사법 족쇄' 벗은 카카오…AI 플랫폼 전환 속도 外",
+   "outlet": "딜사이트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10bUhKWlQzMDRlOXlHTkVCN2p1MVdleUcxYkhTOWxuTVpFLTFVVE95SlBmREhrNDRUYTlRbGpsOXVHeVZOV3RycU5iZklmcXM?oc=5",
+   "publishedAt": "2026-12-07T17:21:28+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "ea73cd2752a8b3cf",
+   "title": "[분석] 카카오, AI 분할 넘어 투자 지배구조 재편…5조4823억원 출자자산의 향방",
+   "outlet": "시사프라임",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96VGxTMV9UYm50S05MMXppU05USG10SHk0cDc2VzRfcUV6UEx3ZG5vTF9FTlhXa3N6cUdzX01tUkVxbWJ0RFFRX293M3ZkeTlKQUtLM0F0Zm5XaWJzUHlQVDhQdmk1ZFFfUWZxaDR30gFyQVVfeXFMUFhQQlpIM1NKQzF1eFM3cWJhSDN3akYtazdrQjgtWHRQUjhhVzRzdmVObG9SZEJaa2QyY1M2dHBHb1RoTlBKdmJ0WTFmellDbjlKdmZFdHZuT1VGZVJsRHVYY3BMX3c0RGtKSnZieGRpSFhR?oc=5",
+   "publishedAt": "2026-11-22T16:53:56+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "7ef869dfff00a2b8",
+   "title": "사법 리스크 해소한 카카오…'AI 사업' 성과는 아직 시험대",
+   "outlet": "굿모닝경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxckdJNlJPXy1oSlhzTDZvZ0EzcGNRdGlIdEVLNmNXY1RLUEd1djhsbzlXbzhSUy1DLXNWUzdfUkFsdHhzNk5YNDJna2F0YWFjZkhlZHdQd21LQlByMF9teHBOM0RRSWpta2QwMg?oc=5",
+   "publishedAt": "2026-11-23T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "335cab9bac87a861",
+   "title": "[모닝 리포트] \"카카오, 내년 영업익 1.1조 전망…투자의견 '중립' 유지\"",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DUE1yNDBIUTEzdEk1R2U1bFpHQkJ6LW5aMGZKcXpNS0VYaXh2YUJzZE03X2QwQnNKVmNHZ0FRSnVZb3M2cDd0ZXNyUnJGVUVURGxLZEdVZGxwT21B?oc=5",
+   "publishedAt": "2026-12-14T08:50:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "6111d8a44f3b1d49",
+   "title": "‘거액 넣고 발묶인’ 톱스타·감독 60여 명, 카카오에 반발",
+   "outlet": "스포츠동아",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaGRrellLd1RKbG51X2VaVjhSODBJNG41SVZTY19Hc2s2WDROOWFjR3lja1hEQ0dtS1BSaXBqUzY2QkN4Y0h0Rzk4NHhYRlJEZlVPSS1OX2tWa1Z2UllHc2Zva0hSV0J5UmpUVGV3?oc=5",
+   "publishedAt": "2026-11-27T19:22:17+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:반발"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "반발"
+    ]
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "bfa2e029ac85a334",
+   "title": "[장중수급포착] 카카오뱅크, 외국인 5일 연속 순매수행진... 주가 +1.33%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41eVBFSTR2MDN3S0I3cERUdTZxS3hPTEZfLTVabGhYdUJ0WTVZcGNkcXozM3RrUVhFQ0F5dTBpY0ZIYjc4Y1ZDa3hDSjlqQy1wam9VM29nRXVJOVBY?oc=5",
+   "publishedAt": "2026-12-11T10:15:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "714af4d71b7cb9c0",
+   "title": "[장중수급포착] 카카오, 외국인/기관 동시 순매수… 주가 +2.56%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JSGVFQWVsaWZZYUFPVC1HdEVta3d6ZldIS2lOcmtGZjF4XzQ1Y0lzWDJqT1JsQmJWcHY0b1JTZHZQSzN2NDZ3UklxSzJEUFBMVk5SX1p5OUtnT1pG?oc=5",
+   "publishedAt": "2026-09-03T16:00:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "0e93eb28535507c6",
+   "title": "[리포트 브리핑]카카오페이, '프런티어 업체 제휴 요구' 목표가 85,000원 - 키움증권",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSEJNVDBKTXZhU2dxQXJyVmdIU1lKcVhwekVZUks3dHZURi1UZWpHdU9Sek11V1IxRjRwQVludjlxbTBZdGgxenE5WDlEZnZnVE1kWXRSZmdlWS15?oc=5",
+   "publishedAt": "2026-08-24T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:23:37+09:00"
   }
  ]
 };
