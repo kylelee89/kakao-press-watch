@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-14T10:23:37+09:00",
- "runCount": 5249,
+ "generatedAt": "2026-12-14T10:45:31+09:00",
+ "runCount": 5250,
  "price": {
-  "price": "31,800",
-  "pct": "+4.78",
-  "at": "2026-12-14T10:23:54+09:00"
+  "price": "31,750",
+  "pct": "+4.61",
+  "at": "2026-12-14T10:45:32+09:00"
  },
  "articles": [
   {
@@ -61795,6 +61795,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-14T10:23:37+09:00"
+  },
+  {
+   "id": "246f021b655c3fab",
+   "title": "주식 사고 계열사 줄이고...카카오, 3년간 뭐가 달라졌나",
+   "outlet": "지디넷코리아",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aOWx4dWJPVWtYb3ZXbm96UXdBQzM2aURueW9MNXpCYzQ4Y2daUkhzRWFnVmJUQWVad3VCOW10dXRLUGd0M2ZxTnZ1OFZqdlZRWUhYVDNB?oc=5",
+   "publishedAt": "2026-12-14T10:40:46+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T10:45:31+09:00"
   }
  ]
 };
