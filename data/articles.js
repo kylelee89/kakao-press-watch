@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-14T14:52:21+09:00",
- "runCount": 5262,
+ "generatedAt": "2026-12-14T15:13:05+09:00",
+ "runCount": 5263,
  "price": {
-  "price": "31,875",
-  "pct": "+5.02",
-  "at": "2026-12-14T14:52:24+09:00"
+  "price": "31,900",
+  "pct": "+5.11",
+  "at": "2026-12-14T15:13:07+09:00"
  },
  "articles": [
   {
@@ -61841,6 +61841,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-14T12:28:50+09:00"
+  },
+  {
+   "id": "a299f67cdcea3a00",
+   "title": "카카오, 3년여 새 계열사 61곳 정리…사법 족쇄 풀고 내년 'AI 인적분할' 승부수",
+   "outlet": "와이드경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95eTZiaC1NTGlJUS1HSjFaZ1FVeHdCdU9aT0NTODdPRmNkVXRaU1I5QTNoRk1sTllhU25VZHFDUGlDUDJGNGxNdWVHUnVMUGtyX1JnaVUyV3A3cTV5VE5KbFNvS1k3TUxBamJqbQ?oc=5",
+   "publishedAt": "2026-12-14T13:45:44+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "회사프레임",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T15:13:05+09:00"
   }
  ]
 };
