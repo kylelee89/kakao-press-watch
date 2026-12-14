@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T15:54:34+09:00",
- "runCount": 5265,
+ "generatedAt": "2026-12-14T16:15:20+09:00",
+ "runCount": 5266,
  "price": {
-  "price": "31,850",
-  "pct": "+4.94",
-  "at": "2026-12-14T15:54:36+09:00"
+  "price": "31,950",
+  "pct": "+5.27",
+  "at": "2026-12-14T16:15:22+09:00"
  },
  "articles": [
   {
@@ -61864,6 +61864,30 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-14T15:13:05+09:00"
+  },
+  {
+   "id": "2671662c1ad4bd2d",
+   "title": "투자자 친화적 자사주 소각과 예정된 분할에 카카오 4.5%가량 상승",
+   "outlet": "Traders Union",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUFEZUpGcTNhSlRISy1FTUJrTHVjYV80endMVmcxdHhWOEhWTnYtOWVyV1BVUXBjcnZHQ1RmY3FCWUhBVHVQaXJRZ3RmOWFzS0RXWmM1TUZWWnlKcGtjWW5rOUpfUUJvYU9QTXFJblAxTUZrYzRMX20zQjliMV81YmVYQ1YxbThTazZ2V3RfWGhYSms?oc=5",
+   "publishedAt": "2026-12-14T11:07:24+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "주가/시장반응",
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-14T16:15:20+09:00"
   }
  ]
 }
