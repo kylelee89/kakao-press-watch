@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-15T13:58:51+09:00",
- "runCount": 5306,
+ "generatedAt": "2026-12-15T14:19:36+09:00",
+ "runCount": 5307,
  "price": {
   "price": "30,700",
   "pct": "-3.61",
-  "at": "2026-12-15T13:58:54+09:00"
+  "at": "2026-12-15T14:19:38+09:00"
  },
  "articles": [
   {
@@ -62064,6 +62064,34 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-15T12:55:57+09:00"
+  },
+  {
+   "id": "c78c8c7752140fc5",
+   "title": "매수세에도 반등하지 못한 카카오 주가, 모멘텀 약세 속 하락",
+   "outlet": "Traders Union",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEVmWjI4S2p0eUlZbXJUSm9LbW15X1Uyb3U2bHZwSVlYV0NUbEtBSjljZmJPQjFJenpRUkxuZWRoVWFDaUczQWo3RGhQYXVkUnRhTmFoUXdsaFl5WHVBZUNhbHY4QldQalBURnFzb1BCd3NEVXZMelBhdGFLN254RVR6alV5Y01wREwxQ2x6Yw?oc=5",
+   "publishedAt": "2026-12-15T11:27:27+09:00",
+   "tone": "긍정",
+   "toneScore": 8.4,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:에도",
+    "등락:반등",
+    "호재어:모멘텀"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "반등",
+     "모멘텀"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-15T14:19:36+09:00"
   }
  ]
 };
