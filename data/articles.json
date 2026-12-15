@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T11:12:50+09:00",
- "runCount": 5298,
+ "generatedAt": "2026-12-15T11:33:37+09:00",
+ "runCount": 5299,
  "price": {
   "price": "31,050",
   "pct": "-2.51",
-  "at": "2026-12-15T11:12:53+09:00"
+  "at": "2026-12-15T11:33:40+09:00"
  },
  "articles": [
   {
@@ -62007,6 +62007,34 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-15T10:31:35+09:00"
+  },
+  {
+   "id": "9cc401b946a6c2f8",
+   "title": "하락장 버틴 카카오, AI 증명 남았다",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OSV9nSlp6YWtPNmJBMlZaaXNtOUVGOWh2NExlSHp1Z2YtNjJBejFyOU1VNFdsT2FmNVBNcEdhVDBscjVkLTFuM3pwZFpyZE4yaTVlX01HSQ?oc=5",
+   "publishedAt": "2026-12-15T11:13:44+09:00",
+   "tone": "우려",
+   "toneScore": -3.8,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "등락:하락",
+    "적대어:증명"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "하락",
+     "증명"
+    ]
+   },
+   "firstSeenAt": "2026-12-15T11:33:37+09:00"
   }
  ]
 }
