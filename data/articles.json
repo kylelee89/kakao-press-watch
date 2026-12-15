@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T12:35:28+09:00",
- "runCount": 5302,
+ "generatedAt": "2026-12-15T12:55:57+09:00",
+ "runCount": 5303,
  "price": {
   "price": "30,850",
   "pct": "-3.14",
-  "at": "2026-12-15T12:35:29+09:00"
+  "at": "2026-12-15T12:55:58+09:00"
  },
  "articles": [
   {
@@ -62035,6 +62035,35 @@
     ]
    },
    "firstSeenAt": "2026-12-15T11:33:37+09:00"
+  },
+  {
+   "id": "fc41c24b97b7a7f9",
+   "title": "김범수 돌아와도 '가시밭길'…TPG에 발목 잡힌 카카오, 인적분할 '좌초' 위기",
+   "outlet": "더팩트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zQ0p2TnZyVjlnNHdqT1RteG9BUTlSOGFtQXd2MVVhOUIwT3ZYLWtuZGt4c0F2NC1TLWg3YjRaVlZubTAwLUI3VkhTSGZTWGw4c0ZyVndyYUc5Z9IBVEFVX3lxTE1TQlpGamRUY0pUTU5lNGF4RWdlNjdaOUJRa3NrMU90RnAyM09JUzJjdHlPdUxtbE1hamZKZk9mTTliYmNqSlRubjhZR2Y4TUhDQUIxbg?oc=5",
+   "publishedAt": "2026-12-15T12:37:01+09:00",
+   "tone": "우려",
+   "toneScore": -4.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:가시밭",
+    "적대어:발목"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "가시밭",
+     "발목"
+    ]
+   },
+   "firstSeenAt": "2026-12-15T12:55:57+09:00"
   }
  ]
 }
