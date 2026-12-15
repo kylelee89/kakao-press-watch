@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-15T10:11:01+09:00",
- "runCount": 5295,
+ "generatedAt": "2026-12-15T10:31:35+09:00",
+ "runCount": 5296,
  "price": {
-  "price": "30,750",
-  "pct": "-3.45",
-  "at": "2026-12-15T10:11:02+09:00"
+  "price": "31,250",
+  "pct": "-1.88",
+  "at": "2026-12-15T10:31:37+09:00"
  },
  "articles": [
   {
@@ -61983,6 +61983,30 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-15T10:11:01+09:00"
+  },
+  {
+   "id": "9fddc36e10bc7bb7",
+   "title": "카카오, CA협의체 공동의장에 김도영… 인적분할 준비｜퍼가기",
+   "outlet": "동아일보",
+   "outletGroup": "종합일간",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVU1nOU1WSC1IZEFaYjFkQVg4VUZOTWNtTkRGUE5ldGg4YnFHQlRBa3UtWkxZSHJLRTRKdV85WnloNVktOWRlZVQ4MkoxWDkwWDl6cjVraEpyR3M1OHRPdmYySHQ5Z1RKVmZabXloR2p4TWp2Y3ZIUFIyT01RTk1XVg?oc=5",
+   "publishedAt": "2026-12-09T19:14:41+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "경영진 내정(정신아/김도영)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-15T10:31:35+09:00"
   }
  ]
 };
