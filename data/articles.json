@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T13:15:26+09:00",
- "runCount": 5326,
+ "generatedAt": "2026-12-16T13:35:55+09:00",
+ "runCount": 5327,
  "price": {
   "price": "29,600",
   "pct": "-5.43",
-  "at": "2026-12-16T13:15:27+09:00"
+  "at": "2026-12-16T13:35:55+09:00"
  },
  "articles": [
   {
@@ -62358,6 +62358,32 @@
     ]
    },
    "firstSeenAt": "2026-12-16T11:04:31+09:00"
+  },
+  {
+   "id": "f7637260e2cf3a24",
+   "title": "카카오 인적분할 '운명의 날'…거래소, 카카오AI 재상장 심의",
+   "outlet": "연합인포맥스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HQVVjeElvZ2sxZHZud292YzJ6MG9sX2hEVG9TRjFqVUUwck5IX3AybVRISHBuNkpLZi1HcmZZbElvcXFoRXRuNHJzQ3JERzV4Z1BFZFZhOUZuU200WUpvS0dJaWRGNDBCM0t5SjBqNVg?oc=5",
+   "publishedAt": "2026-12-16T13:28:55+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "규제/거래소",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T13:35:55+09:00"
   }
  ]
 }
