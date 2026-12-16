@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T18:06:55+09:00",
- "runCount": 5318,
+ "generatedAt": "2026-12-16T10:22:27+09:00",
+ "runCount": 5319,
  "price": {
-  "price": "31,450",
-  "pct": "-1.26",
-  "at": "2026-12-15T18:06:55+09:00"
+  "price": "29,350",
+  "pct": "-6.23",
+  "at": "2026-12-16T10:22:36+09:00"
  },
  "articles": [
   {
@@ -62117,6 +62117,147 @@
     ]
    },
    "firstSeenAt": "2026-12-15T17:25:26+09:00"
+  },
+  {
+   "id": "35c78f960ffd59bb",
+   "title": "\"아이유·에스파에 달렸다\"…카카오가 K팝 팬덤 노리는 이유",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4RC1SME5rUW1TVHZKZElnUVJmZTJoWW1HcVF6UDdBMENWY2dkUllwZXNOalN0Nmg3VzFkNWN6eXJLdEpIWDdUVGt1UDhHVmhRVjNOcDFua28zUQ?oc=5",
+   "publishedAt": "2026-12-15T19:00:02+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T10:22:27+09:00"
+  },
+  {
+   "id": "68bb992843091ff6",
+   "title": "카카오, 주가 부진 때문? 인적분할 주총 내년 3월로 또 연기 … “카카오모빌리티 연결 제외될 듯” | 프린트 | BIZ 뉴데일리",
+   "outlet": "뉴데일리 경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1bHB6S20wQUdoVVVya2VVMVdOMWFYNVNFaXdqYTlmSGltM0RIUE5nc09WanZtaXNlU1hKODBIZjZtS3dlUjZfdkhiZXFxeFFWSFZXVEtzd3U0ZGZJTlJpUjk3dUh3MnZQYXljSkNDeEVES0Rk?oc=5",
+   "publishedAt": "2026-12-08T15:43:07+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-16T10:22:27+09:00"
+  },
+  {
+   "id": "e1f862bd27220277",
+   "title": "네이버·카카오, 3분기 실적 앞두고 주가 10% 안팎 하락…AI 수익화 관건",
+   "outlet": "메디컬투데이",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vV1o3d1VtT2Z6aE5IMzhKcDBKOWF4SzZrVmFBb2RCXzR6bmNYOGpfRm9qazQxUV9SWGh2NS1TcFhuMU5yWTJ3NHlKU0FjdG95Q0U5ZEczUWN1TW84YlhZZ0Y2TEFqR0hQeGVuYg?oc=5",
+   "publishedAt": "2026-11-01T16:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -3.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "등락:하락"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "하락"
+    ]
+   },
+   "firstSeenAt": "2026-12-16T10:22:27+09:00"
+  },
+  {
+   "id": "dba2d09875998009",
+   "title": "카카오게임즈, 증권사 목표가 상향에 강세…3.07%",
+   "outlet": "매일경제 마켓",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOT3dORVBYbkZwX1ctem9kUjUzdEljN2RNU093NHFYcFhKNENQMFVTcml4Tk5Ydi1RUGNQYjJaUjRFQ09Tak4wLXlCU1VaZXdSVVE?oc=5",
+   "publishedAt": "2026-10-15T16:00:00+09:00",
+   "tone": "긍정",
+   "toneScore": 2.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:목표가 상향"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "목표가 상향"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T10:22:27+09:00"
+  },
+  {
+   "id": "5feffded0a15c0fa",
+   "title": "\"목표가 66% 올렸다\"…카카오게임즈 내년 대반전",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51MDhDVkhuWS16S2VLYTJzQW0ydklTZ1R0OXh5cnlPM20wcEdoZFl0ZXktU0pycDdZZ3VMYkRGZ05NTUhCd1lPWFYtSjBSXzJocHE4RExJWGpXUQ?oc=5",
+   "publishedAt": "2026-10-23T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T10:22:27+09:00"
+  },
+  {
+   "id": "2dc3f8af78eeb613",
+   "title": "카카오게임즈 '기다림의 끝, 턴어라운드의 시작' 증권사 발표에 강세…11.34%",
+   "outlet": "매일경제 마켓",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52aE1xWG5SVlJNd21UUUdVeFVYS1FrOWdJX2Z5cVJUQ0luUVFTUWxEcTBuUXNXWE9LZzBKRS0wdUN3MmYtdlJJUUVtcHpkT0xodWc?oc=5",
+   "publishedAt": "2026-10-22T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T10:22:27+09:00"
   }
  ]
 }
