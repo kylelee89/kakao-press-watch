@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T10:22:27+09:00",
- "runCount": 5319,
+ "generatedAt": "2026-12-16T10:43:50+09:00",
+ "runCount": 5320,
  "price": {
-  "price": "29,350",
-  "pct": "-6.23",
-  "at": "2026-12-16T10:22:36+09:00"
+  "price": "29,250",
+  "pct": "-6.55",
+  "at": "2026-12-16T10:43:51+09:00"
  },
  "articles": [
   {
@@ -62258,6 +62258,55 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-16T10:22:27+09:00"
+  },
+  {
+   "id": "803b47ff1cfb3815",
+   "title": "카카오 두 회사로 쪼갠다...카카오AI와 카카오X로 인적분할",
+   "outlet": "머니앤로",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxeEx4ODJ0Rk9CR2EtZXhURTZraTVoWGVhU2NiZERVSUVwaU8xanFBWnhWcVhBVWYxUlZIVVZ6ck9GOUZlZmNLenRtU1NQUUFoejNhQ0luN0U2SkhnUjkxcU5NUkNqdUV1M2lvUg?oc=5",
+   "publishedAt": "2026-08-23T16:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T10:43:50+09:00"
+  },
+  {
+   "id": "1ae8bfa20428c25b",
+   "title": "경영도 주주도 멍든 사법리스크 덜고 … 반전 노리는 카카오",
+   "outlet": "매일경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiLUJtZ0ZpR0tTS0Q3SHZ0dE50TmNBSVFYa093cHpaNzZxVENYUEJvUTQzMW9NOThWcU1yOFVCZXFNakdNLTlaM3dhRFFTTkZBc3JqXw?oc=5",
+   "publishedAt": "2026-11-22T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-16T10:43:50+09:00"
   }
  ]
 }
