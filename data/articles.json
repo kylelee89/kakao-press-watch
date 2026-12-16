@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T10:43:50+09:00",
- "runCount": 5320,
+ "generatedAt": "2026-12-16T11:04:31+09:00",
+ "runCount": 5321,
  "price": {
-  "price": "29,250",
-  "pct": "-6.55",
-  "at": "2026-12-16T10:43:51+09:00"
+  "price": "29,625",
+  "pct": "-5.35",
+  "at": "2026-12-16T11:04:36+09:00"
  },
  "articles": [
   {
@@ -62307,6 +62307,57 @@
     ]
    },
    "firstSeenAt": "2026-12-16T10:43:50+09:00"
+  },
+  {
+   "id": "7eb957505a0e9180",
+   "title": "카카오, 인적분할 후 AI로 새 성장⋯2",
+   "outlet": "이투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84cEpWNUdTcUducEhTVFBGN0gwQWlCaG1oamk2R25SZU5pVnZQYS1LQWUtbHZQejRzN1BteVNqSGhYTFBhbjNyRWlzWFg3UTZyNUVRR0lfUTlscmhNdTl3MmxUSkdvSzJf?oc=5",
+   "publishedAt": "2026-12-16T03:53:17+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-16T11:04:31+09:00"
+  },
+  {
+   "id": "80bde6c590f0486e",
+   "title": "'무죄' 김범수, 사법 리스크 해소…카카오 분할 앞두고 역할 기대 : 네이버 블로그",
+   "outlet": "Naver Blog",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHZaOWk1c0lJTnFiNy05eHZJbmtKLUFfY3Z0VVBpZkNoN3J4MktyN0dfUWdCUXBjYzl5VXhtVVhlaXhvcVdZbVdrU0RUSHFMM2ZQQ1BIMGJzUkpMTUg2QVBVbG11N2hDMVZkZndFYnRMRnpHNlNOLWlOcGpUUVQ5XzdhV2NJc2Q3M1pibVJ2bw?oc=5",
+   "publishedAt": "2026-11-22T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.2,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:리스크",
+    "호재어:기대"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [
+     "기대"
+    ],
+    "neg": [
+     "리스크"
+    ]
+   },
+   "firstSeenAt": "2026-12-16T11:04:31+09:00"
   }
  ]
 }
