@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-16T18:45:27+09:00",
- "runCount": 5340,
+ "generatedAt": "2026-12-16T19:06:14+09:00",
+ "runCount": 5341,
  "price": {
   "price": "29,700",
   "pct": "-5.11",
-  "at": "2026-12-16T18:45:30+09:00"
+  "at": "2026-12-16T19:06:16+09:00"
  },
  "articles": [
   {
@@ -62384,6 +62384,33 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-16T13:35:55+09:00"
+  },
+  {
+   "id": "6b4918347692d932",
+   "title": "[2026 IT결산⑥] 두 번 미뤄진 카카오 인적분할···계열사 분쟁에 주주 설득까지 ‘첩첩산중’",
+   "outlet": "시사저널e",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJSDQ0ZVpmNXF6R2NNalkwb1lMU1dxZjRnUlVyZzliZzFxNG5VY29xd1hNbWpzd2VmUHlhY3RLeXpsbk1XTUZzanptdWZ0cml3SlRGS3R0anNhM25JbVNDNDFsekgxeWYxbVpIeEFxSXdkQdIBdkFVX3lxTE1ucVhYdmxRNE14MWd0LUZXQ2lIRVZ3eFNGMkdxek1VbmJXQmQzbE0xaXhXQUtwOHNJOE8yQWxGUGI0TlFIU3hOanA5dVFNLVFYVWgxNG5yWUN1eEM1NWt0YXJiMDJtRXlMbVlHNzBMZ2VrVVBsTEE?oc=5",
+   "publishedAt": "2026-12-16T17:15:34+09:00",
+   "tone": "우려",
+   "toneScore": -2.5,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:첩첩산중"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "첩첩산중"
+    ]
+   },
+   "firstSeenAt": "2026-12-16T19:06:14+09:00"
   }
  ]
 };
