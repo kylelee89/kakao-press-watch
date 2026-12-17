@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-17T17:33:36+09:00",
- "runCount": 5372,
+ "generatedAt": "2026-12-17T17:54:27+09:00",
+ "runCount": 5373,
  "price": {
   "price": "29,000",
   "pct": "-1.69",
-  "at": "2026-12-17T17:33:39+09:00"
+  "at": "2026-12-17T17:54:29+09:00"
  },
  "articles": [
   {
@@ -62676,6 +62676,53 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-17T16:31:06+09:00"
+  },
+  {
+   "id": "e8614fe82efaa38b",
+   "title": "카카오 노조, 인적분할 결정한 이사회에 면담 요청···기관 접촉도 확대",
+   "outlet": "시사저널e",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ia2NPVDBxc3ZBVWhNNmVSZGtOV2JZM0hwMnhvZlNUV0toUFZYYUU0cTBsRGZITEhnQnJ4cDVXc093dHNoQ3NCSlNLVnVseGZqRFZVNmU5TVdlQkREeEkyVGc5N0V1ZFdRM19GbFM0NENaQdIBdkFVX3lxTFBPdVRDOU5uOWFVYzNQVElnS1Jna2NFNkVZTVhRN3haVlh5WjU3ZTJlUDctY1JvdGEtb3VBc1R0YWozb19KajJlWldqUG9PTWl4TmxBZGVfMmtOQlRmS0dOVF8zaWZvTm8wYnk2QXlKWGYyMDJDOWc?oc=5",
+   "publishedAt": "2026-12-17T17:29:16+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T17:54:27+09:00"
+  },
+  {
+   "id": "9e1fac4490066d3f",
+   "title": "카카오 재상장 승인 장기화…인적분할 기일 또 밀리나 [시그널]",
+   "outlet": "서울경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82cENlSTZKdHlaOW1UTWpRWUNmajJLejZWdGM3a1g2aTVOSWJ4TzNIZnRwLWpjX295RHhqcFl6ZWdIZTRZdFdnVEQ1SVMzZVJpMUHSAVNBVV95cUxOUm9KZk9yc21QM19nRzBMRDdteVZWMVhBd0d4NWNTdy1PdENYMlU2Q3FsWktrN0dUcVhKZ2w1R3pVSGhhX3hVcFFHNnNrMndXT3FfYw?oc=5",
+   "publishedAt": "2026-12-17T17:13:54+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T17:54:27+09:00"
   }
  ]
 };
