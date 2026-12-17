@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-17T12:01:03+09:00",
- "runCount": 5356,
+ "generatedAt": "2026-12-17T12:21:55+09:00",
+ "runCount": 5357,
  "price": {
   "price": "28,800",
   "pct": "-2.37",
-  "at": "2026-12-17T12:01:06+09:00"
+  "at": "2026-12-17T12:21:57+09:00"
  },
  "articles": [
   {
@@ -62512,6 +62512,29 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-17T10:58:36+09:00"
+  },
+  {
+   "id": "9809d4c7e92d7a85",
+   "title": "대주주인데 운전대는 TPG에…카카오 분할 앞 '2대 주주의 반란'",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVDRzV2wxOXlnZmJxR3VIMnRWcGgyY1JJaklYUHdvWGw4cTBTMVpUbjVDamp4cmFUR296Z2ZBWklnUjZUTndTNERWOU5IV3pRdmVpanY1TzVZZw?oc=5",
+   "publishedAt": "2026-12-09T17:05:57+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:인데"
+   ],
+   "frames": [
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T12:21:55+09:00"
   }
  ]
 };
