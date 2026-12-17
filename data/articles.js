@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-17T15:49:27+09:00",
- "runCount": 5367,
+ "generatedAt": "2026-12-17T16:10:15+09:00",
+ "runCount": 5368,
  "price": {
-  "price": "28,950",
-  "pct": "-1.86",
-  "at": "2026-12-17T15:49:29+09:00"
+  "price": "29,000",
+  "pct": "-1.69",
+  "at": "2026-12-17T16:10:17+09:00"
  },
  "articles": [
   {
@@ -62605,6 +62605,31 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-17T15:28:38+09:00"
+  },
+  {
+   "id": "2bb278cc45e37fc2",
+   "title": "카카오엔터, 美 '타파스' 졸속 철수 논란… 환불·이전 막히고 작가 계약도 묶여",
+   "outlet": "IT조선",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jbjRWcU10UWtDYkN1MVZNWUxqSFJMa1NuTkhNZGx5cTk4WndOVzlOdTZiV2R2eENGV0VXWkFHTWEzT2NBVW91cUFPVWVrX1hxNENMbDNBOGxXS2VqZkdCNVdSZnl5anotakduRXJWdXg?oc=5",
+   "publishedAt": "2026-12-17T15:29:13+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:논란"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "논란"
+    ]
+   },
+   "firstSeenAt": "2026-12-17T16:10:15+09:00"
   }
  ]
 };
