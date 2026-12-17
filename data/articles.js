@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-17T16:10:15+09:00",
- "runCount": 5368,
+ "generatedAt": "2026-12-17T16:31:06+09:00",
+ "runCount": 5369,
  "price": {
   "price": "29,000",
   "pct": "-1.69",
-  "at": "2026-12-17T16:10:17+09:00"
+  "at": "2026-12-17T16:31:08+09:00"
  },
  "articles": [
   {
@@ -62630,6 +62630,52 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-17T16:10:15+09:00"
+  },
+  {
+   "id": "e313fd39b3189a1f",
+   "title": "‘17만원→3만원’ 된 카카오…실적은 괜찮은데 목표가 …-증권플러스",
+   "outlet": "증권플러스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51OG5MSmJPUFI2T05fZ3Zud3VPeHlTMG1JOF9BekNUM252Z0VnUll6WXBmbTNfeHE5YnBIVTlHZ3NFc2FJXzNrUk1VUm5TTWl6NVYzd1dpOA?oc=5",
+   "publishedAt": "2026-12-09T18:21:17+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T16:31:06+09:00"
+  },
+  {
+   "id": "adde5a09c0b72637",
+   "title": "[키-리포트] 미래에셋 \"카카오게임즈, 내년 매출 성장 기대\"",
+   "outlet": "뉴스드림",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16NEhrbzJNZVpCNnV1TXVNN1U3amk1bnFvT05mZVlvSWZmdjZZbUQtQjFsLXV1b056bjFBZDVaRWNYYkg1SlNjd3Jyc25BWkloeXl3RUtzOUVxWEgyVE55c0xTVGhKd2U4WjZF?oc=5",
+   "publishedAt": "2026-12-01T08:00:27+09:00",
+   "tone": "중립",
+   "toneScore": 1.2,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:기대"
+   ],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [
+     "기대"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T16:31:06+09:00"
   }
  ]
 };
