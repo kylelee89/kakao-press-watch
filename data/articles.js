@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-17T13:24:01+09:00",
- "runCount": 5360,
+ "generatedAt": "2026-12-17T13:44:52+09:00",
+ "runCount": 5361,
  "price": {
-  "price": "28,725",
-  "pct": "-2.63",
-  "at": "2026-12-17T13:24:04+09:00"
+  "price": "28,700",
+  "pct": "-2.71",
+  "at": "2026-12-17T13:44:55+09:00"
  },
  "articles": [
   {
@@ -62558,6 +62558,32 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-17T13:24:01+09:00"
+  },
+  {
+   "id": "2f4b33a7a6423d39",
+   "title": "버드·톡톡박사 내놨지만 네이버·카카오 주가 5%대 급락",
+   "outlet": "재경일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5N0VxLWpveGdNQW1uMHdQV1JHWVozRnNoWFNQQXpZb3ZfUFlRUXJhdi1EZ1AzbVZSN21HNXhvYU9yaTFOVGlwWTZ4aw?oc=5",
+   "publishedAt": "2026-12-17T07:11:00+09:00",
+   "tone": "우려",
+   "toneScore": -6.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:지만",
+    "등락:5%대 급락"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "5%대 급락"
+    ]
+   },
+   "firstSeenAt": "2026-12-17T13:44:52+09:00"
   }
  ]
 };
