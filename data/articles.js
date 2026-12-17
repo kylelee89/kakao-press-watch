@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-16T22:34:52+09:00",
- "runCount": 5351,
+ "generatedAt": "2026-12-17T10:37:45+09:00",
+ "runCount": 5352,
  "price": {
-  "price": "29,700",
-  "pct": "-5.11",
-  "at": "2026-12-16T22:34:55+09:00"
+  "price": "28,850",
+  "pct": "-2.20",
+  "at": "2026-12-17T10:37:48+09:00"
  },
  "articles": [
   {
@@ -62411,6 +62411,80 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-16T19:06:14+09:00"
+  },
+  {
+   "id": "0755debf1191619c",
+   "title": "[단독] 인적분할 미룬 카카오, ‘메신저 통합’ 구상도 삐걱",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aM2gzbzAwRmJtWjhldXZMZUxzWXhiU3hhemZMSkc4WXp2UlJTcXNLR18xMVhOWk5BX0lnbjlheVF4VEhPS2E4SjJQQXJXRmF4MGlFbU9B?oc=5",
+   "publishedAt": "2026-12-17T08:53:45+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T10:37:45+09:00"
+  },
+  {
+   "id": "69fddb5a335a1b4b",
+   "title": "[IB토마토]카카오X, 주주환원 내걸었지만…결손금에 막힌 자회사 배당",
+   "outlet": "뉴스토마토",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wNWRuVVJGNktWcUZubk1KZ2JkeXoyOUZhekx4Q3g3UjVkUmc3V2ZPNXFVcC1RVXpXYXYydzlmUlNMYmUxNUYzemVtZmdOMDJCYWl5SG1KM1Q4STRQTnItTw?oc=5",
+   "publishedAt": "2026-12-15T17:20:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [
+    "역접:지만"
+   ],
+   "frames": [
+    "중복상장/주주가치",
+    "분할구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T10:37:45+09:00"
+  },
+  {
+   "id": "b2914f2731e07d4d",
+   "title": "[장중수급포착] 카카오, 외국인/기관 동시 순매수… 주가 +0.78%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrRU4wWEYtOU92RU16LVh4QmxONC1sNk1hQ2h3QUJKeUctb0RRbHJ5RzFhcW1EQWxVa2p2SnlXRHkwQTlDeTFIYldtZHg0UWdqWFg2NDlmdUNmMmFX?oc=5",
+   "publishedAt": "2026-11-11T17:00:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T10:37:45+09:00"
   }
  ]
 };
