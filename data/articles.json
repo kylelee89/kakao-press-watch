@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T13:03:14+09:00",
- "runCount": 5359,
+ "generatedAt": "2026-12-17T13:24:01+09:00",
+ "runCount": 5360,
  "price": {
-  "price": "28,700",
-  "pct": "-2.71",
-  "at": "2026-12-17T13:03:16+09:00"
+  "price": "28,725",
+  "pct": "-2.63",
+  "at": "2026-12-17T13:24:04+09:00"
  },
  "articles": [
   {
@@ -62535,6 +62535,29 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-17T12:21:55+09:00"
+  },
+  {
+   "id": "961c9ebb89412a4f",
+   "title": "인적분할 미룬 카카오, ‘메신저 운영 통합’ 구상도 흔들",
+   "outlet": "헤럴드경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5STlNFSDFsTXNFMVdvcy1jaTdRbDA3M2lma3hDd192RE9zTHEzSUd1ZC02Vmlac2lVaEVJSm1rWU9yMTczT08xVTRMZ1loVTJWQWZFZ1pR?oc=5",
+   "publishedAt": "2026-12-17T11:25:33+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T13:24:01+09:00"
   }
  ]
 }
