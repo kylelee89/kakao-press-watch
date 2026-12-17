@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T10:37:45+09:00",
- "runCount": 5352,
+ "generatedAt": "2026-12-17T10:58:36+09:00",
+ "runCount": 5353,
  "price": {
-  "price": "28,850",
-  "pct": "-2.20",
-  "at": "2026-12-17T10:37:48+09:00"
+  "price": "28,900",
+  "pct": "-2.03",
+  "at": "2026-12-17T10:58:38+09:00"
  },
  "articles": [
   {
@@ -62485,6 +62485,33 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-17T10:37:45+09:00"
+  },
+  {
+   "id": "ce8efe03b8574bb5",
+   "title": "네이버 주가 5% 가까이 하락…카카오 동반 급락 이유는?",
+   "outlet": "톱스타뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZjZDdzVhTlhmZ0xDUjhFc1BTOEp5bzEtaTVvV2pPcWNOdHN5VU9RQVAtQl9vdG5oN0lCYWV4Sk5ZY0ZReFh4QnNZTXFCZTg2dGhDSWZxaGpxZi1vZW83VG5EcjB0akVHSUx3bmlheTd5Zw?oc=5",
+   "publishedAt": "2026-12-16T12:14:43+09:00",
+   "tone": "우려",
+   "toneScore": -4.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "등락:5% 가까이 하락",
+    "물음표:?"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "5% 가까이 하락",
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-17T10:58:36+09:00"
   }
  ]
 }
