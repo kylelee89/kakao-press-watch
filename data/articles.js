@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-17T15:07:49+09:00",
- "runCount": 5365,
+ "generatedAt": "2026-12-17T15:28:38+09:00",
+ "runCount": 5366,
  "price": {
-  "price": "29,075",
-  "pct": "-1.44",
-  "at": "2026-12-17T15:07:52+09:00"
+  "price": "29,050",
+  "pct": "-1.53",
+  "at": "2026-12-17T15:28:41+09:00"
  },
  "articles": [
   {
@@ -62584,6 +62584,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-17T13:44:52+09:00"
+  },
+  {
+   "id": "7e2f2b1bf3b0b53a",
+   "title": "카카오, 카카오워크 본사 이관 연기…메신저 운영 일원화 차질",
+   "outlet": "연합뉴스",
+   "outletGroup": "통신사",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNDhfbms4ZElkVFVDSmY3eXd2VHpBWjMxRkJJdy16VWFHVUMtc3dDRkRxSnVrVllTdmktMHVTN2NzaEM0VHhPRURWMWJaaXhiWWFTUm04cXExd1HSAWBBVV95cUxPeFByWXJsNDd1R0V1UURtSWc5RkhLUkJKalBNSFdKRHZlbFgyQmJNTmM0UlMyX3dhaEt6RnNHZ19yUm1lZlNKUGFtVmNISzF4cnFzX2Q5bWRaU2Mtc2hTTEw?oc=5",
+   "publishedAt": "2026-12-17T15:12:42+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-17T15:28:38+09:00"
   }
  ]
 };
