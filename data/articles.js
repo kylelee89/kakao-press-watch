@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-21T13:43:03+09:00",
- "runCount": 5383,
+ "generatedAt": "2026-12-21T14:03:39+09:00",
+ "runCount": 5384,
  "price": {
   "price": "30,250",
   "pct": "+3.42",
-  "at": "2026-12-21T13:43:04+09:00"
+  "at": "2026-12-21T14:03:43+09:00"
  },
  "articles": [
   {
@@ -63123,6 +63123,33 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-21T10:58:20+09:00"
+  },
+  {
+   "id": "dc72a2ab7db788c5",
+   "title": "카카오 인적분할 심의 연회…거래소 미승인 우려",
+   "outlet": "재경일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qZFBUbkFqZXo0ZVJQcHZEaEdEMUxnR185QmR3NG9IX2MtRFM3WHliREIycUdGNHF2UkplWVU5N21qc1o2bFBEUG5Hbw?oc=5",
+   "publishedAt": "2026-12-21T13:50:46+09:00",
+   "tone": "중립",
+   "toneScore": -1.2,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:우려"
+   ],
+   "frames": [
+    "규제/거래소"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "우려"
+    ]
+   },
+   "firstSeenAt": "2026-12-21T14:03:39+09:00"
   }
  ]
 };
