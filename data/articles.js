@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-22T08:00:20+09:00",
- "runCount": 5413,
+ "generatedAt": "2026-12-22T08:20:48+09:00",
+ "runCount": 5414,
  "price": {
-  "price": "30,500",
+  "price": "30,350",
   "pct": "+0.00",
-  "at": "2026-12-22T08:00:21+09:00"
+  "at": "2026-12-22T08:20:49+09:00"
  },
  "articles": [
   {
@@ -63303,6 +63303,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-22T06:38:27+09:00"
+  },
+  {
+   "id": "d0cc4e488444d81e",
+   "title": "카카오, 3년간 계열사 40% 감축·인적분할로 경영 쇄신",
+   "outlet": "Dosya Haber",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYTm9QTndRUlNEVW1mdzRWcmRBQ0VtVVV5QjlJZllTbi1ab3JrTnpSMEhaRkdlV1ZycVRxS2x0YnphM0QxN0pSWnFtSTc3bGFNRTBHaC03bTVsODBjbElZbVU5V05raDQ?oc=5",
+   "publishedAt": "2026-12-13T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-22T08:20:48+09:00"
   }
  ]
 };
