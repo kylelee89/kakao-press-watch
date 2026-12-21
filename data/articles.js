@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-21T10:34:52+09:00",
- "runCount": 5374,
+ "generatedAt": "2026-12-21T10:58:20+09:00",
+ "runCount": 5375,
  "price": {
-  "price": "30,700",
-  "pct": "+4.96",
-  "at": "2026-12-21T10:34:55+09:00"
+  "price": "30,600",
+  "pct": "+4.62",
+  "at": "2026-12-21T10:58:23+09:00"
  },
  "articles": [
   {
@@ -63102,6 +63102,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-21T10:34:52+09:00"
+  },
+  {
+   "id": "04161154a47846bd",
+   "title": "시설 이용 요금의 기준 단위를 확인하는 화투 영어로",
+   "outlet": "ACTT",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2RjUVZoQTd6VkNFbUNBVm5OY1U2UTF6dWZ4NW9OM1NpdkJnekRnRjV4bGhBZm9fQ3Ywb05Sd3pZcDY5ZnktVjczb2VvazlCdzM3ZnlQYl9ERDIydTBMVlN4cUo2Qm9rZkdIMndldmlzeUI3aTBHVXBOSjVoNFZRaGpYV1BBMGhiM196aWZ3MlA0ZkdzMEE?oc=5",
+   "publishedAt": "2026-10-11T06:03:35+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-21T10:58:20+09:00"
   }
  ]
 };
