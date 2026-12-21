@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-22T06:17:59+09:00",
- "runCount": 5408,
+ "generatedAt": "2026-12-22T06:38:27+09:00",
+ "runCount": 5409,
  "price": {
   "price": "30,500",
   "pct": "+4.27",
-  "at": "2026-12-22T06:18:00+09:00"
+  "at": "2026-12-22T06:38:28+09:00"
  },
  "articles": [
   {
@@ -63282,6 +63282,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-22T06:17:59+09:00"
+  },
+  {
+   "id": "92bb574516e92464",
+   "title": "[리포트 브리핑]카카오게임즈, '27년 턴어라운드의 주인공' 목표가 17,000원 - 미래에셋증권",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydjJXdzllRWp1QVA2WGJOZVRYU0RkS1RyM3hkd1ZZQXNidnNOZGJjZXdrVHhtbllwQTBkRFI1Z0QxNzgwM0tpRHgxUnFuSWVOWHpjeFBMSldGUFJN?oc=5",
+   "publishedAt": "2026-12-01T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "밸류에이션"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-22T06:38:27+09:00"
   }
  ]
 };
