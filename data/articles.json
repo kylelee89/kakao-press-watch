@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T21:57:25+09:00",
- "runCount": 5407,
+ "generatedAt": "2026-12-22T06:17:59+09:00",
+ "runCount": 5408,
  "price": {
   "price": "30,500",
   "pct": "+4.27",
-  "at": "2026-12-21T21:57:26+09:00"
+  "at": "2026-12-22T06:18:00+09:00"
  },
  "articles": [
   {
@@ -63238,6 +63238,50 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-21T17:09:48+09:00"
+  },
+  {
+   "id": "0c5fb557345dbc94",
+   "title": "결손금 해소 눈앞 카카오모빌리티…TPG, 배당으로 출구 찾나",
+   "outlet": "이투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlajJTVjVLcXFWRGRyQzhGYlRNc2lZYWJIMHpOSktzaWRVbS03NlEtTjZYbXhiNXY5cUN5VXFEQnduYkQwZG1wbmNhQVI2UXozdUVjdw?oc=5",
+   "publishedAt": "2026-12-22T05:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-22T06:17:59+09:00"
+  },
+  {
+   "id": "aeb79118228b80c5",
+   "title": "카카오, 플랫폼·투자사업 둘로 나눈다…모빌리티 매출도 별도 계산",
+   "outlet": "토요경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwcGtnTGc1cGpqRzJqQUhsS0QxUnktemh1ZG5MeFQtMWNiZHMxSUFFZlgzckM0OGxEYnJPdW9hdEpsVTNoc1Yzc0NKdmhSa2tGb0U0NUNXTk1DTWs5dXBjUdIBb0FVX3lxTE15bE40ajQtd3FSLS1HcFBDUXhjSk54N1ZQblRPU2FER3BIdjZ6ZDR4RUFfVTlMTTVtVlpBbEtHMkIzaERpaTNLREdfU1pkbTBoVjhiQk1NZzBGZjJ5WEg4Q0FpV3ZtWGRUNkZfM0RDMA?oc=5",
+   "publishedAt": "2026-12-08T17:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-22T06:17:59+09:00"
   }
  ]
 }
