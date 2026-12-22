@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T09:42:43+09:00",
- "runCount": 5418,
+ "generatedAt": "2026-12-22T10:03:14+09:00",
+ "runCount": 5419,
  "price": {
-  "price": "30,725",
-  "pct": "+1.24",
-  "at": "2026-12-22T09:42:44+09:00"
+  "price": "30,800",
+  "pct": "+1.48",
+  "at": "2026-12-22T10:03:15+09:00"
  },
  "articles": [
   {
@@ -63326,6 +63326,51 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-22T08:20:48+09:00"
+  },
+  {
+   "id": "c251cb8853644167",
+   "title": "잇단 분할 연기·주가 부진 겹친 카카오, ‘AI 서비스’ 성과 입증 총력",
+   "outlet": "파이낸셜투데이",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DM3ZMOG5ENnRMdzdleUJwc3IzXzNsVnRfUVJfRko0NkhhUlM1Vmo2RHRCWmd5U2VuS0xLZFZoN1RtT0ZTNllTM2hzb1pmY1VDN1dCbHlENDVZbloxcUYzaGxZc3hhMkZHTkHSAW5BVV95cUxNajl0WlZVNTJVYW85c0VOdkozbUNjWXFYLTRDN1R3Vy1tb0VsY1lYVEdUa1Y0NzhvWWxzQzk1NVp1Q1cyTHNmTDg3YzZ0VUZPZ3Z1Z0lqYU9zbDRUYzE0RVIyeDgtd2lKX192bkM0Zw?oc=5",
+   "publishedAt": "2026-12-22T09:09:40+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응",
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-22T10:03:14+09:00"
+  },
+  {
+   "id": "a3a210855a89a933",
+   "title": "[단독] 인적분할 미룬 카카오, ‘메신저 운영 통합’ 구상도 삐걱",
+   "outlet": "헤럴드경제 미주판",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZEMxTWJRbGk4aWlKVXZ2WmF1eEdsR211dl9pdVlXdzJXcDRNU05heW9OT0E1QnVyVllwd19ydVNTTVdVOWdJeE1rVnpLNWh1NnlBV3hKd0pOZEhHZnhfOA?oc=5",
+   "publishedAt": "2026-12-16T16:34:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-22T10:03:14+09:00"
   }
  ]
 }
