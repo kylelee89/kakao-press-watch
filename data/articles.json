@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23T17:12:30+09:00",
- "runCount": 5463,
+ "generatedAt": "2026-12-23T17:33:27+09:00",
+ "runCount": 5464,
  "price": {
-  "price": "30,700",
-  "pct": "+0.99",
-  "at": "2026-12-23T17:12:33+09:00"
+  "price": "30,650",
+  "pct": "+0.82",
+  "at": "2026-12-23T17:33:29+09:00"
  },
  "articles": [
   {
@@ -63512,6 +63512,31 @@
     ]
    },
    "firstSeenAt": "2026-12-23T16:09:58+09:00"
+  },
+  {
+   "id": "c10dbbd9125570ea",
+   "title": "카카오엔터, 스토리부문 물적분할 후 日 계열사에 지분 매각",
+   "outlet": "한스경제",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UOUJyNm5hOFpXeTJsaW10ZmpGeGlFSlZ0ZXNvS25hTHVhaWVLNDVQVlVla3k5eU9sLUpSZndkS2hNMnFPT3FQa1R4VHltTzVuMXhFLW1FSDJDM0doQ2kySDQtcjRyOWJLTnJFdNIBb0FVX3lxTE9BUUZYZUV4TGpkMmhKZVNkb0M0ZkpMVVJBaThtalNpS0ZSWWw3aU90VnNpUmVRd0hpRkdfVG9PUHNZLTdvbUFQMkNaQ1lMVGRHcHh0SmlfN1NuRm8zdTVRVFFpMnYybHpLZ1FZb0NzQQ?oc=5",
+   "publishedAt": "2026-12-23T10:59:43+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "비판프레임",
+   "messages": [],
+   "signals": [
+    "적대어:물적분할"
+   ],
+   "frames": [
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "물적분할"
+    ]
+   },
+   "firstSeenAt": "2026-12-23T17:33:27+09:00"
   }
  ]
 }
