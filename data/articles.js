@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-23T14:25:56+09:00",
- "runCount": 5455,
+ "generatedAt": "2026-12-23T14:46:30+09:00",
+ "runCount": 5456,
  "price": {
-  "price": "30,650",
-  "pct": "+0.82",
-  "at": "2026-12-23T14:25:57+09:00"
+  "price": "30,550",
+  "pct": "+0.49",
+  "at": "2026-12-23T14:46:32+09:00"
  },
  "articles": [
   {
@@ -63462,6 +63462,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-23T10:34:19+09:00"
+  },
+  {
+   "id": "30f7d225c62d42e9",
+   "title": "카카오엔터, 출범 6년 만에 스토리 사업 분리…카카오픽코마로 넘긴다",
+   "outlet": "리더스팩트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LcDgwbkJ4TFpFVmtTaW1IRFJmdlJfc1V6OElzdDFIc1BreUdQb2U1LWhuc3hmY0xUam5TOC1pc3AxMDFIUm9uZkVHYWswc25Obnk0ZDJFbXlYS2dya2dQamtvSTBWYzZiUUlGVHZHSG8?oc=5",
+   "publishedAt": "2026-12-23T14:27:07+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-23T14:46:30+09:00"
   }
  ]
 };
