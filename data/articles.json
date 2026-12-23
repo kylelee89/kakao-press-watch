@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23T15:49:09+09:00",
- "runCount": 5459,
+ "generatedAt": "2026-12-23T16:09:58+09:00",
+ "runCount": 5460,
  "price": {
   "price": "30,700",
   "pct": "+0.99",
-  "at": "2026-12-23T15:49:11+09:00"
+  "at": "2026-12-23T16:10:01+09:00"
  },
  "articles": [
   {
@@ -63483,6 +63483,35 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-23T14:46:30+09:00"
+  },
+  {
+   "id": "05a32a5c60a1eda3",
+   "title": "'쪼개기 상장' 금지…기업 자금조달 위축 우려",
+   "outlet": "아시아타임즈",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LQTlqMlhjLUUweWVza0ZKNjUzeUVrLVZHNGVxM01IODg1VlFmektYVXdrU3lLaWZIY3d0WTRqcUNUeHg1ZHRxQVdoSXBoZlVTOVMtX0xsTm55UzdqV1E?oc=5",
+   "publishedAt": "2026-09-03T16:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -5.2,
+   "frame": "비판프레임",
+   "messages": [],
+   "signals": [
+    "적대어:쪼개기",
+    "적대어:우려",
+    "스케어쿼트:쪼개기 상장"
+   ],
+   "frames": [
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "쪼개기",
+     "우려",
+     "쪼개기 상장"
+    ]
+   },
+   "firstSeenAt": "2026-12-23T16:09:58+09:00"
   }
  ]
 }
