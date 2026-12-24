@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T16:56:56+09:00",
- "runCount": 5486,
+ "generatedAt": "2026-12-24T17:17:38+09:00",
+ "runCount": 5487,
  "price": {
   "price": "30,950",
   "pct": "+0.81",
-  "at": "2026-12-24T16:56:58+09:00"
+  "at": "2026-12-24T17:17:41+09:00"
  },
  "articles": [
   {
@@ -63745,6 +63745,39 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-24T16:15:17+09:00"
+  },
+  {
+   "id": "1fd9a0477923caf6",
+   "title": "몸값 높일 카드라더니 주가만 하락…정신아의 카카오 인적분할 난항",
+   "outlet": "일요신문",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CRk9ZWEEwbTVaRFF2ZElqMzV0RWtfaV9RMVZhZm00cU1sM3h0ZmxXcHJ2ZEtvV203NHQtMlBHWUU0UmE1STJhT21qdF9zRGV6MWs2b0gwd1FGLVNWdzNxM1lncWpEdw?oc=5",
+   "publishedAt": "2026-12-24T17:11:52+09:00",
+   "tone": "우려",
+   "toneScore": -7.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)",
+    "경영진 내정(정신아/김도영)"
+   ],
+   "signals": [
+    "등락:하락",
+    "적대어:라더니",
+    "적대어:난항"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "하락",
+     "라더니",
+     "난항"
+    ]
+   },
+   "firstSeenAt": "2026-12-24T17:17:38+09:00"
   }
  ]
 }
