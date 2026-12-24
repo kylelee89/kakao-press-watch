@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-24T13:49:26+09:00",
- "runCount": 5477,
+ "generatedAt": "2026-12-24T14:10:04+09:00",
+ "runCount": 5478,
  "price": {
-  "price": "31,050",
-  "pct": "+1.14",
-  "at": "2026-12-24T13:49:27+09:00"
+  "price": "30,950",
+  "pct": "+0.81",
+  "at": "2026-12-24T14:10:07+09:00"
  },
  "articles": [
   {
@@ -63699,6 +63699,27 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "f49abeb669b2f434",
+   "title": "묶는 네이버 vs 쪼개는 카카오…엇갈린 ‘AI 생존법’ [정지은의 테크킥]",
+   "outlet": "한국경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMEtvVnBWWGE0cVJndnVac1JPaERjWnZnci1Zek5welpBSjNORkVTVnprWTVQVUVmUlNKemlvdzg5d2VGMS1KaU9UZzVIN1NfLVYxVlN6Z3lLQQ?oc=5",
+   "publishedAt": "2026-12-24T14:03:36+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T14:10:04+09:00"
   }
  ]
 };
