@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-24T15:54:06+09:00",
- "runCount": 5483,
+ "generatedAt": "2026-12-24T16:15:17+09:00",
+ "runCount": 5484,
  "price": {
-  "price": "30,900",
-  "pct": "+0.65",
-  "at": "2026-12-24T15:54:09+09:00"
+  "price": "31,000",
+  "pct": "+0.98",
+  "at": "2026-12-24T16:15:20+09:00"
  },
  "articles": [
   {
@@ -63720,6 +63720,31 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-24T14:10:04+09:00"
+  },
+  {
+   "id": "3fc238802d57d08e",
+   "title": "[장중수급포착] 카카오, 외국인 5일 연속 순매수행진... 주가 +1.95%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1taFFXRmYzOWZDSklRMjV2RDF3dXNDaFYzQngxUUpUaE0yQkd1a1JYd1JpTU9kaEVVZnN4amdMV19QWkwzRC1SX0FZZkVqUlRpS0tLbWxRR3E5Ymxu?oc=5",
+   "publishedAt": "2026-12-24T10:15:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T16:15:17+09:00"
   }
  ]
 };
