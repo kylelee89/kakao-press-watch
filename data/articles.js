@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-23T18:35:50+09:00",
- "runCount": 5467,
+ "generatedAt": "2026-12-24T10:43:08+09:00",
+ "runCount": 5468,
  "price": {
-  "price": "30,600",
-  "pct": "+0.66",
-  "at": "2026-12-23T18:35:52+09:00"
+  "price": "31,450",
+  "pct": "+2.44",
+  "at": "2026-12-24T10:43:11+09:00"
  },
  "articles": [
   {
@@ -63537,6 +63537,168 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-23T17:33:27+09:00"
+  },
+  {
+   "id": "4098e027d10bee6b",
+   "title": "[2027 포털 전망] 'AI 수익화' 시험대…네이버·카카오, 에이전트 본게임",
+   "outlet": "파이낸셜포스트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqU3Z5ZWluS0dBMDN2WWl1ZnRhMWNOWjFTZlktREhMODBkb1p4X0V2MkRoXy1HQlhfWUkyV1o5dFNEQklCYUE3blVVMWN2U0IwNVFsSzY5SDFtOUxEeE55c2lDS29HUXRLUXp6MDFOYldUUVBy?oc=5",
+   "publishedAt": "2026-12-24T06:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "095b20f42fa15a75",
+   "title": "카카오엔터서 분리되는 스토리 사업, 픽코마 품으로",
+   "outlet": "바이라인네트워크",
+   "outletGroup": "IT전문",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oaXpaSndlWEVNSHpRX0xKaVpBX29BZlY4eUdacS10c0pjbTNTRERKOTNVZ3ZjaFp2LUI4Zm1VRnk5U2JlWnB6WXREeFdxUjQ?oc=5",
+   "publishedAt": "2026-12-24T01:03:41+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "1b95e7e251d52e65",
+   "title": "[2027 포털 전망] ’AI 수익화’ 시험대…네이버·카카오, 에이전트 본게임 By FinancialPost",
+   "outlet": "Investing.com 한국어",
+   "outletGroup": "증권투자",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OckFNQUlCc2lMcWFkbDRFR1gwTmpCM29TVTc4enZyVE8yUnZVdFFBcmxZYXRnM1FfZWFtWFpDU3M5b1B5TVZKTnJQcmpjS0dpWmxVQnlRRFVTTDV4cGNlTTZsNTFCRFpkR1p4VEYwM0k?oc=5",
+   "publishedAt": "2026-12-24T06:52:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "7ab2f992d51eafab",
+   "title": "[돋보기] 카카오엔터테인먼트 웹툰 매각…외부 투자자 돈 묶였다",
+   "outlet": "자본시장뉴스",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jQjFyUWVBRUROb2JOeFhVWDc2ZF9taTVNemhyU2VncHc3WmRfcmxyaENjb0J2eEVHZVhDNXZIVTQtLUN5c3A1U2JsZ2t0Y29tUDdPbGtiVF84ZU5fbGdKcENVMmxLVDBV?oc=5",
+   "publishedAt": "2026-12-24T09:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "fcbd8de57492c501",
+   "title": "[공시분석] 카카오와 카카오엔터, 투자자들 무덤 되어가고 있는가?",
+   "outlet": "https://www.moneystorm.kr/",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nOWJ4R0pLSVlPd0NLY2hCWFV2YUUzbXNrWXI2WmRxcnRaRXBBMTRkVkk4bi02MkNOcm04WEZwUUZRWlhDWGphZXZmdzZDQWlnQmtDcGlFUmxRb3NnWDlqNDBkNEwtR2wzX1E?oc=5",
+   "publishedAt": "2026-12-23T14:20:24+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "물음표:?"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "?"
+    ]
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "ba4159c92c6c9846",
+   "title": "카카오엔터, '카카오페이지' 물적분할해 픽코마에 3,100억 전량 매각…카카오 주가 0.99% 상승",
+   "outlet": "https://www.newscenterkorea.com/",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qZF9fUHRHWW9JN0xDb3BWc1E4Ukh1Zm9mRVh2MVhhOW1LLXRvM3NHSTdJc2w0ZVJ6TFJRRDBtdmhibDRvczg4SVBoOGZnc1B4NG1KLXZHT2xVUlpIa1hXdHJQYVBmQWttQl85alAxbkhCUQ?oc=5",
+   "publishedAt": "2026-12-23T22:17:09+09:00",
+   "tone": "긍정",
+   "toneScore": 2.0,
+   "frame": "비판프레임",
+   "messages": [],
+   "signals": [
+    "등락:0.99% 상승",
+    "적대어:물적분할"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "0.99% 상승"
+    ],
+    "neg": [
+     "물적분할"
+    ]
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
+  },
+  {
+   "id": "ece922b1a6095e3c",
+   "title": "카카오, 종속회사 분할 및 특수관계인 주식 처분 공시",
+   "outlet": "재경일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DelBhOUVXM05BX3hPMlYwZWdIRThLVFY0YmlnTlhFM0QzQllTdnVCd3hDY1lTaU5hdmZqTjU2bDVOUThtekpFRTZ6cw?oc=5",
+   "publishedAt": "2026-12-24T10:28:48+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-24T10:43:08+09:00"
   }
  ]
 };
