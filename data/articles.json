@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T06:12:30+09:00",
- "runCount": 5548,
+ "generatedAt": "2026-12-28T06:32:58+09:00",
+ "runCount": 5549,
  "price": {
   "price": "30,850",
   "pct": "+0.49",
-  "at": "2026-12-28T06:12:31+09:00"
+  "at": "2026-12-28T06:32:59+09:00"
  },
  "articles": [
   {
@@ -63805,6 +63805,27 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-28T06:12:30+09:00"
+  },
+  {
+   "id": "82a3998467e42be4",
+   "title": "[단독] 이병헌도 결별 수순… 카카오엔터 레이블 M&A 균열",
+   "outlet": "Chosunbiz",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTVFSFVOLUhHX3dmRlJaUnp5ckFwNXBsaEFKTWZXRDF1ZzBQRWROeVh5R2MxSy1jNWRYVzdYTjc0ZnlRSDFFUEN3Q051dG02cld1UGJJMUJWUkwyc0xkVHlHME9ua1J2dldlbHVuZ3NjLUlMcGpHWTFteU1HR3R0VGZlTnUteEU?oc=5",
+   "publishedAt": "2026-12-28T06:00:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-28T06:32:58+09:00"
   }
  ]
 }
