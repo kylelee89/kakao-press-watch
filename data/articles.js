@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-28T17:31:45+09:00",
- "runCount": 5581,
+ "generatedAt": "2026-12-28T17:52:14+09:00",
+ "runCount": 5582,
  "price": {
-  "price": "30,600",
-  "pct": "-0.97",
-  "at": "2026-12-28T17:31:45+09:00"
+  "price": "30,550",
+  "pct": "-1.13",
+  "at": "2026-12-28T17:52:15+09:00"
  },
  "articles": [
   {
@@ -63949,6 +63949,34 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-28T16:30:06+09:00"
+  },
+  {
+   "id": "81377114503a3b3d",
+   "title": "‘자사주 매입·소각’ 꺼낸 기업들, 급락장 속 선방했다",
+   "outlet": "부산파이낸셜뉴스",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVS2U3czRmTjY1Mi1IZmkwZk1fQXh6Z3dKWlZ0UnFEQWVLcHRDZjJiRVVfR1JuSkVlTUdfRmlvX1Y3RHNCSjJ2VExIaWgtRFhWYjh1dUtHeTNJVHMy?oc=5",
+   "publishedAt": "2026-11-08T17:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -3.0,
+   "frame": "중립전달",
+   "messages": [
+    "주주환원 정책"
+   ],
+   "signals": [
+    "등락:급락"
+   ],
+   "frames": [
+    "주가/시장반응",
+    "중복상장/주주가치"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "급락"
+    ]
+   },
+   "firstSeenAt": "2026-12-28T17:52:14+09:00"
   }
  ]
 };
