@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T10:18:17+09:00",
- "runCount": 5560,
+ "generatedAt": "2026-12-28T10:38:58+09:00",
+ "runCount": 5561,
  "price": {
-  "price": "31,300",
-  "pct": "+1.29",
-  "at": "2026-12-28T10:18:18+09:00"
+  "price": "31,100",
+  "pct": "+0.65",
+  "at": "2026-12-28T10:39:01+09:00"
  },
  "articles": [
   {
@@ -63826,6 +63826,27 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-28T06:32:58+09:00"
+  },
+  {
+   "id": "a677590f67a28563",
+   "title": "[특징주] 카카오 장중 3만1100원선 소폭 상승세",
+   "outlet": "재경일보",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VbGtKLTRITmx5RldPeFNWRTQzLXBHWG9Pek1wNWhpcFhrUGx6ai0tTjg5b0JyanA5MFJaMVN3c295Skl6Tk1JOVBVcw?oc=5",
+   "publishedAt": "2026-12-28T10:27:45+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-28T10:38:58+09:00"
   }
  ]
 }
