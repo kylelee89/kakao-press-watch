@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-29T06:59:40+09:00",
- "runCount": 5597,
+ "generatedAt": "2026-12-29T07:20:08+09:00",
+ "runCount": 5598,
  "price": {
   "price": "30,650",
   "pct": "-0.81",
-  "at": "2026-12-29T06:59:41+09:00"
+  "at": "2026-12-29T07:20:09+09:00"
  },
  "articles": [
   {
@@ -63998,6 +63998,29 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-28T18:33:11+09:00"
+  },
+  {
+   "id": "87fe5c77f42b844f",
+   "title": "[2027 산업전망④] 네카오·통신3사, 2027년 'AI 비서' 대전",
+   "outlet": "KB Think",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KVXk5bjZKUHJzSTNJemVRQ2g3ZU50dnozclZJQ0RnU0pSLU5rX1JaSGxLVXpBQWVXZlVzWjFIVmxMYlhHUG5kbUcwVGNrYjZ1cmo5aVl4MmtuUkUyQ1p2Z3ZxUnp0S1ZKbGdvZGtvdWRPQQ?oc=5",
+   "publishedAt": "2026-12-29T07:07:03+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [
+    "일정(12/17 주총, 27/1/27 재상장)"
+   ],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-29T07:20:08+09:00"
   }
  ]
 };
