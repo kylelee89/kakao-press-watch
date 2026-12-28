@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-28T18:12:41+09:00",
- "runCount": 5583,
+ "generatedAt": "2026-12-28T18:33:11+09:00",
+ "runCount": 5584,
  "price": {
-  "price": "30,600",
-  "pct": "-0.97",
-  "at": "2026-12-28T18:12:43+09:00"
+  "price": "30,650",
+  "pct": "-0.81",
+  "at": "2026-12-28T18:33:11+09:00"
  },
  "articles": [
   {
@@ -63977,6 +63977,27 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-28T17:52:14+09:00"
+  },
+  {
+   "id": "17a65ac4a2f0adea",
+   "title": "카카오엔터, 사업 구조 재편으로 글로벌 콘텐츠 시장 승부수",
+   "outlet": "위키리크스한국",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtZV9NZG8tRENMR2J1cVF3QzlLSktRZkp6S3h3QjNla0RtU1NVMF9zXzMtRXFNa2hubGZvT2g5dDhaLXFqNUNKWFB1enJxMlJsWWpMaENaZnVrQ2FwMjB6ak16ZFFYUXRQaEN1VlpGZU0?oc=5",
+   "publishedAt": "2026-12-28T18:12:50+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "회사프레임",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-28T18:33:11+09:00"
   }
  ]
 };
