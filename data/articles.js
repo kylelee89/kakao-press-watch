@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-28T10:59:47+09:00",
- "runCount": 5562,
+ "generatedAt": "2026-12-28T11:20:25+09:00",
+ "runCount": 5563,
  "price": {
-  "price": "31,100",
-  "pct": "+0.65",
-  "at": "2026-12-28T10:59:49+09:00"
+  "price": "31,150",
+  "pct": "+0.81",
+  "at": "2026-12-28T11:20:26+09:00"
  },
  "articles": [
   {
@@ -63847,6 +63847,61 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-28T10:38:58+09:00"
+  },
+  {
+   "id": "8453efe83a3d612b",
+   "title": "[장중수급포착] 카카오, 외국인 6일 연속 순매수행진... 주가 +1.46%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96b0ZoZWJSM25oLTN6MUg4R29EMnJvUkZUMHNWMEtqSlN4enNKbi1pa2FiR2l2SmVZTEEzWmdJRDVIOTljN0NXTExQcE1QdGtwaGw0VGhCTDlHcjJ4?oc=5",
+   "publishedAt": "2026-12-28T10:15:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-28T11:20:25+09:00"
+  },
+  {
+   "id": "4351ad7c32ad7dc7",
+   "title": "KB증권 \"카카오, AI 에이전트 사업 긍정적이지만 성과 확인 필요…목표가 32%↓\"",
+   "outlet": "이투데이",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VLUhHUzZwc2liWjUxc3FOemx1MVlkbEo1TlNLQnRScmlsZ3Q3OFNLbEstR3Z0cW1DblU3cWgxemdtaVdieUpQSUNnWnktNExkY3lXXw?oc=5",
+   "publishedAt": "2026-10-21T16:00:00+09:00",
+   "tone": "우려",
+   "toneScore": -7.1,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "역접:지만",
+    "호재어:긍정적",
+    "등락:32%↓",
+    "대형하락:32"
+   ],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [
+     "긍정적"
+    ],
+    "neg": [
+     "32%↓"
+    ]
+   },
+   "firstSeenAt": "2026-12-28T11:20:25+09:00"
   }
  ]
 };
