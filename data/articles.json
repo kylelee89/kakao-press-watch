@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T15:06:42+09:00",
- "runCount": 5574,
+ "generatedAt": "2026-12-28T15:27:20+09:00",
+ "runCount": 5575,
  "price": {
-  "price": "30,650",
-  "pct": "-0.81",
-  "at": "2026-12-28T15:06:45+09:00"
+  "price": "30,850",
+  "pct": "-0.16",
+  "at": "2026-12-28T15:27:21+09:00"
  },
  "articles": [
   {
@@ -63902,6 +63902,32 @@
     ]
    },
    "firstSeenAt": "2026-12-28T11:20:25+09:00"
+  },
+  {
+   "id": "8b79a36d24d872f5",
+   "title": "김범수 무죄 확정 뒤 남은 과제는 'AI·분할'",
+   "outlet": "톱데일리",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aYzYzTkpHaV9VbHBsV3RvRENmY2dpZmZKR1VQUnBYRzQtc1RpNGdOMC16TW1iMGZWSkpIVkZCNy1CUjlrYTMycTRXS3FhZEV2?oc=5",
+   "publishedAt": "2026-12-28T15:08:00+09:00",
+   "tone": "중립",
+   "toneScore": -1.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "적대어:과제"
+   ],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "과제"
+    ]
+   },
+   "firstSeenAt": "2026-12-28T15:27:20+09:00"
   }
  ]
 }
