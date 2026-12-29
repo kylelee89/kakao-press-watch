@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T17:38:12+09:00",
- "runCount": 5628,
+ "generatedAt": "2026-12-29T17:58:41+09:00",
+ "runCount": 5629,
  "price": {
-  "price": "31,300",
-  "pct": "+1.79",
-  "at": "2026-12-29T17:38:13+09:00"
+  "price": "31,250",
+  "pct": "+1.63",
+  "at": "2026-12-29T17:58:42+09:00"
  },
  "articles": [
   {
@@ -64046,6 +64046,27 @@
     ]
    },
    "firstSeenAt": "2026-12-29T17:38:12+09:00"
+  },
+  {
+   "id": "4b532c2eda6129a9",
+   "title": "카카오테크 부트캠프, \"AI시대 5기 실전형 개발자교육 시작\"",
+   "outlet": "게임톡",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15WTJsREl1cEwtWmNuelY5WkpLOEwwVlM0RENXZ1RyQnM1clV5dEViVk5jRUxidlFhcmFnZEI4bWFLYlltTVFET0gyRUx4bHJBYWJmdld3QnBiczZsSVBuSEY5NWxfV3lES1BJUw?oc=5",
+   "publishedAt": "2026-12-29T17:39:49+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-29T17:58:41+09:00"
   }
  ]
 }
