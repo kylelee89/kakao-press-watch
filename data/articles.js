@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-29T17:17:44+09:00",
- "runCount": 5627,
+ "generatedAt": "2026-12-29T17:38:12+09:00",
+ "runCount": 5628,
  "price": {
   "price": "31,300",
   "pct": "+1.79",
-  "at": "2026-12-29T17:17:44+09:00"
+  "at": "2026-12-29T17:38:13+09:00"
  },
  "articles": [
   {
@@ -64021,6 +64021,31 @@ window.KMW_DATA = {
     "neg": []
    },
    "firstSeenAt": "2026-12-29T07:20:08+09:00"
+  },
+  {
+   "id": "39f19fca0151c03e",
+   "title": "[데스크칼럼] 합쳐도, 쪼개도 시너지…카카오 늘 옳았나",
+   "outlet": "딜사이트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10OUJEdXFPUWEtdDZvNHROendjSlJzT0ZXVy12eXZFSmxZUHRLTHJKamVHTjVSaDRSOFpBOE1RVGY4cDNQdHU5MXEzdVFCX0k?oc=5",
+   "publishedAt": "2026-12-29T13:21:53+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "수사의문:쪼개도"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "쪼개도"
+    ]
+   },
+   "firstSeenAt": "2026-12-29T17:38:12+09:00"
   }
  ]
 };
