@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T10:51:58+09:00",
- "runCount": 5655,
+ "generatedAt": "2026-12-30T11:12:49+09:00",
+ "runCount": 5656,
  "price": {
-  "price": "31,900",
-  "pct": "+1.75",
-  "at": "2026-12-30T10:52:01+09:00"
+  "price": "31,800",
+  "pct": "+1.44",
+  "at": "2026-12-30T11:12:52+09:00"
  },
  "articles": [
   {
@@ -64092,6 +64092,28 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-30T09:08:54+09:00"
+  },
+  {
+   "id": "76257915e049f36d",
+   "title": "카카오인베, '큐엑스랩스' 설립... 김범수표 AI 스타트업 육성 가속 페달",
+   "outlet": "시장경제신문",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PV0J0NUJUaFF0MFlRVFFHVC11bnBuSW1QQVptbHRnSlllMnAzc29fdWJtMGtTaHdfWklUNUtBSWRYNFcxSmx1QmFqUFVuZWdlYkpiMGNRY2ZJcEZtYzMxSmVzWDZRQ3VTOFZySzRLbXU?oc=5",
+   "publishedAt": "2026-12-30T11:01:38+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략",
+    "지배구조"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-30T11:12:49+09:00"
   }
  ]
 }
