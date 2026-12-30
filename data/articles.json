@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T13:16:30+09:00",
- "runCount": 5662,
+ "generatedAt": "2026-12-30T13:37:08+09:00",
+ "runCount": 5663,
  "price": {
   "price": "31,650",
   "pct": "+0.96",
-  "at": "2026-12-30T13:16:30+09:00"
+  "at": "2026-12-30T13:37:11+09:00"
  },
  "articles": [
   {
@@ -64139,6 +64139,31 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-30T12:35:30+09:00"
+  },
+  {
+   "id": "5e40e0ebe57102db",
+   "title": "[데스크칼럼] 합쳐도, 쪼개도 시너지…카카오 늘 옳았나 : 네이버 블로그",
+   "outlet": "Naver Blog",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHBLdEJDSE05S1BZQ18xbkdwb3U5VEhmU3dEZENZa05iUTMyd1pHVzVLQTV1NWZIblpPaVZ1RWU2cHJ6U3ZmNTRMbVVPaFl0UkFDdVJLSU1CdHFOTktmbkVPMm9rdmhIQ2N6SkE1bTRrZE95VGk4SUFxWHFnWHRVMFlxamRkYlpPVG5ReXk0SQ?oc=5",
+   "publishedAt": "2026-12-30T13:25:39+09:00",
+   "tone": "우려",
+   "toneScore": -2.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "수사의문:쪼개도"
+   ],
+   "frames": [
+    "기타"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "쪼개도"
+    ]
+   },
+   "firstSeenAt": "2026-12-30T13:37:08+09:00"
   }
  ]
 }
