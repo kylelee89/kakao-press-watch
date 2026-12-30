@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T12:15:00+09:00",
- "runCount": 5659,
+ "generatedAt": "2026-12-30T12:35:30+09:00",
+ "runCount": 5660,
  "price": {
-  "price": "32,100",
-  "pct": "+2.39",
-  "at": "2026-12-30T12:15:01+09:00"
+  "price": "31,800",
+  "pct": "+1.44",
+  "at": "2026-12-30T12:35:31+09:00"
  },
  "articles": [
   {
@@ -64114,6 +64114,31 @@
     "neg": []
    },
    "firstSeenAt": "2026-12-30T11:12:49+09:00"
+  },
+  {
+   "id": "258647ca61ff832c",
+   "title": "[장중수급포착] 카카오, 외국인 8일 연속 순매수행진... 주가 +1.91%",
+   "outlet": "뉴스핌",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5reExqcGl6ZVJBMks5aWJKN2NTYXR3TFJXd18wLW5DZVNqZkxFallucGpPYnU2YU5OajVGMXhCeE9FZGF4b1lXTm9JUldXSjlLd0NNMzZCVm13LTZF?oc=5",
+   "publishedAt": "2026-12-30T10:15:00+09:00",
+   "tone": "긍정",
+   "toneScore": 1.5,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [
+    "호재어:순매수"
+   ],
+   "frames": [
+    "주가/시장반응"
+   ],
+   "hits": {
+    "pos": [
+     "순매수"
+    ],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-30T12:35:30+09:00"
   }
  ]
 }
