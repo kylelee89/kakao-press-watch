@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T15:42:15+09:00",
- "runCount": 5669,
+ "generatedAt": "2026-12-30T16:03:03+09:00",
+ "runCount": 5670,
  "price": {
   "price": "31,600",
   "pct": "+0.80",
-  "at": "2026-12-30T15:42:17+09:00"
+  "at": "2026-12-30T16:03:05+09:00"
  },
  "articles": [
   {
@@ -64195,6 +64195,27 @@
     ]
    },
    "firstSeenAt": "2026-12-30T15:00:40+09:00"
+  },
+  {
+   "id": "82a313d6a92259c9",
+   "title": "둘로 쪼개질 카카오, AI비서로 돈 벌수 있을까[주末머니]",
+   "outlet": "아시아경제",
+   "outletGroup": "경제지",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WX2FESGVURFYwLWlPd2xZdFdvX1hIWXN5ejQydkc1WFhleXQzQ0JSaUVjbnNLSEE0eC1TaFFrNlZORXZsSm1VMEdpQ21Ob1QtVkUxdGVwbDU1R2FMQWtZUVZn?oc=5",
+   "publishedAt": "2026-12-30T15:56:00+09:00",
+   "tone": "중립",
+   "toneScore": 0.0,
+   "frame": "중립전달",
+   "messages": [],
+   "signals": [],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": []
+   },
+   "firstSeenAt": "2026-12-30T16:03:03+09:00"
   }
  ]
 }
