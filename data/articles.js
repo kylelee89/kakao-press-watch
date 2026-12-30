@@ -1,10 +1,10 @@
 window.KMW_DATA = {
- "generatedAt": "2026-12-30T14:39:47+09:00",
- "runCount": 5666,
+ "generatedAt": "2026-12-30T15:00:40+09:00",
+ "runCount": 5667,
  "price": {
-  "price": "31,700",
-  "pct": "+1.12",
-  "at": "2026-12-30T14:39:50+09:00"
+  "price": "31,500",
+  "pct": "+0.48",
+  "at": "2026-12-30T15:00:43+09:00"
  },
  "articles": [
   {
@@ -64164,6 +64164,37 @@ window.KMW_DATA = {
     ]
    },
    "firstSeenAt": "2026-12-30T13:37:08+09:00"
+  },
+  {
+   "id": "e9493968bc3134f0",
+   "title": "“2%대 저성장에 발목 잡힌 인적분할…카카오, AI 비용 부담·수익화 검증 과제 산적”",
+   "outlet": "뉴스퀘스트",
+   "outletGroup": "기타",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45LWFRMWVxUW5Oc1MtYU5WT0RjdktqX3AtSHljeUU1c1MtVU45S1JlbjQtUC15aW52VXFFbFo1REw5NGdGY1RNaXAxVXd2a3p1MVk4YXVYcHdTQVAzTmF4U0pJdkRzVGlYYUlncFctZw?oc=5",
+   "publishedAt": "2026-12-30T14:44:53+09:00",
+   "tone": "우려",
+   "toneScore": -4.0,
+   "frame": "중립전달",
+   "messages": [
+    "인적분할 성격(물적분할 아님)"
+   ],
+   "signals": [
+    "적대어:부담",
+    "적대어:발목",
+    "적대어:과제"
+   ],
+   "frames": [
+    "AI전략"
+   ],
+   "hits": {
+    "pos": [],
+    "neg": [
+     "부담",
+     "발목",
+     "과제"
+    ]
+   },
+   "firstSeenAt": "2026-12-30T15:00:40+09:00"
   }
  ]
 };
